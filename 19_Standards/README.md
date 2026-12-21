@@ -39,6 +39,12 @@ flowchart TB
     end
 ```
 
+## Folders
+
+| Folder | What's in it |
+|---|---|
+| [CRA](CRA/README.md) | **CRA compliance checklist**: 87 items from scope to CE marking, with article references, a self-score table and a CSV tracker for Excel/Sheets |
+
 ## Standards list
 
 | Area | Standard | What it is for | Used by regulation | In this repo |
@@ -53,7 +59,7 @@ flowchart TB
 | Industrial / IoT | **IEC 62443** (-4-1 secure development, -4-2 component requirements, -3-3 system) | Security levels SL1–4, secure development lifecycle | NIS2, CRA evidence | – |
 | Consumer IoT | **ETSI EN 303 645** | 13 baseline provisions (no default passwords, updates, disclosure…) | UK PSTI, CRA evidence | – |
 | Radio | **EN 18031-1/-2/-3** | RED delegated act cybersecurity | RED (until Dec 2027) | [Regulatory](../20_Regulatory/README.md) |
-| CRA horizontal | **EN 40000-1-1** (vocabulary), **-1-2** (risk management, lifecycle), **-1-3** (vulnerability handling) | First CRA harmonised standards; -1-1 and -1-2 published Nov 2026, -1-3 delayed | CRA | [CRA implementation](../20_Regulatory/CRA/01-Implementation.md#6-conformity-assessment-and-standards) |
+| CRA horizontal | **EN 40000-1-1** (vocabulary), **-1-2** (risk management, lifecycle), **-1-3** (vulnerability handling) | First CRA harmonised standards; -1-1 and -1-2 published Nov 2026, -1-3 delayed | CRA | [CRA implementation](../20_Regulatory/CRA/01-Implementation.md#6-conformity-assessment-and-standards) · [CRA checklist](CRA/README.md) |
 | Security evaluation | **ISO/IEC 15408** Common Criteria, **EUCC** scheme | Evaluated assurance (EAL / AVA_VAN) for chips, OS, devices | CRA (critical products), EU certification | [Hardware attacks](../18_SoC-Hardware-Attacks/03-Papers-and-Study.md#standards-that-rate-hardware-attack-resistance) |
 | IoT / MCU certification | **SESIP** (EN 17927), **PSA Certified** | Lightweight evaluation of IoT platforms and MCUs | CRA evidence | – |
 | Crypto modules | **FIPS 140-3** / **ISO/IEC 19790** | Cryptographic module security levels 1–4 | US federal; HSM procurement | [NIST](../16_NIST-Cybersecurity/README.md) |

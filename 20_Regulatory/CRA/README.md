@@ -79,6 +79,8 @@ Up to **€15 million or 2.5 %** of worldwide annual turnover for breaching the 
 | [What you need to implement](01-Implementation.md) | Every requirement turned into tasks: Annex I Part I (product) and Part II (vulnerability handling), reporting, documentation, conformity assessment, standards, a 12-month plan, and how it maps to an embedded/automotive product |
 | [FAQ](02-FAQ.md) | Questions answered by the Commission, ENISA, chip vendors (NXP, ST, Infineon, Microchip, Nordic) and the automotive industry |
 
+Working checklist (87 items, CSV tracker): [19_Standards/CRA](../../19_Standards/CRA/README.md)
+
 ## References
 
 - Regulation (EU) 2024/2847 (consolidated text): https://eur-lex.europa.eu/eli/reg/2024/2847/oj
