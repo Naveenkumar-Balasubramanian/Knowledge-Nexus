@@ -47,16 +47,61 @@ flowchart TB
     G -- "Annex IV" --> C3["Critical<br/>EUCC certification where required"]
 ```
 
-### Product classes most relevant to your work
+## The four product classes compared
 
-| Class | Examples (Annex III / IV, simplified) | Relevance |
-|---|---|---|
-| **Default** | Most IoT devices, apps, sensors, simple controllers | Self-assessment against Annex I |
-| **Important class I** | Operating systems, boot managers, network interfaces, routers/modems, VPN, password managers, smart-home security devices, **microcontrollers and microprocessors with security-related functionalities**, ASICs/FPGAs with security functions | Your MCUs/SoCs with HSM, secure boot, TrustZone sold as components |
-| **Important class II** | Hypervisors and container runtimes, firewalls and intrusion detection/prevention systems, **tamper-resistant microprocessors and microcontrollers** | Hypervisors (QNX Hypervisor, Gunyah), tamper-resistant secure MCUs |
-| **Critical (Annex IV)** | Hardware devices with security boxes, smart-meter gateways, **smartcards and secure elements** | Secure elements, HSM-class devices |
+Classification decides **how you prove conformity** (self-assessment or a third party). It does **not** change the
+security requirements themselves: Annex I applies to every class. A product is classed by its **core functionality**;
+building an important component (e.g. a secure MCU) into your product does not by itself make your product important.
 
-The Commission has adopted technical descriptions of these categories in an implementing act (Art. 7(4)): check EUR-Lex for your exact category.
+| Aspect | **Default** | **Important Class I** | **Important Class II** | **Critical** |
+|---|---|---|---|---|
+| Where defined | Not listed in an annex | Annex III, Class I | Annex III, Class II | Annex IV |
+| Rough share of products | Large majority (the Commission's impact assessment estimated about 90 %) | Small | Very small | Very small |
+| Why it is listed | Ordinary risk | Core function is security-relevant (protects, controls access, runs other software, connects networks) | Same, but with higher risk or used in critical environments | Critical dependency for essential entities; failure could disrupt supply chains |
+| Security requirements | Annex I Part I and II | Same | Same | Same |
+| Conformity route (Art. 32) | Free choice: **Module A** (self-assessment), B+C, H, or an EU certification scheme | **Module A only if** harmonised standards, common specifications or an EU certification scheme (at least "substantial") are **fully** applied; otherwise **B+C or H** with a notified body | **B+C or H** with a notified body, or an EU certification scheme at least "substantial" | **European cybersecurity certificate** (e.g. EUCC) where a Commission delegated act requires it (Art. 8(1)); otherwise the Class II routes |
+| Notified body needed? | No | Only if no cited standard / scheme is applied in full (today: **yes in practice**, as no CRA standard is cited yet) | Yes (or certification body) | Yes (certification body) |
+| Role of harmonised standards | Optional; give presumption of conformity once cited | Decide whether self-assessment is allowed | Help the notified body, do not remove it | Certification scheme dominates |
+| CE marking | Yes | Yes | Yes (with notified-body number if Module H) | Yes |
+| Other obligations (support period, SBOM, reporting, documentation) | All apply | All apply | All apply | All apply |
+| Open-source exception | – | FOSS may use Module A if its technical documentation is public (Art. 32(5)) | Same | – |
+| Typical cost / time to show conformity | Internal effort only | Internal effort + notified-body fees and queue (months) if no standard applied | Notified-body fees and queue | Certification effort (often months), as for Common Criteria / EUCC |
+
+### Full list of categories (Annex III and IV, paraphrased)
+
+| Class | # | Category | Example in embedded / automotive work |
+|---|---|---|---|
+| Important I | 1 | Identity management and privileged-access management software and hardware, incl. authentication and access-control readers (incl. biometric) | Access-control readers, key-management tools |
+| Important I | 2 | Standalone and embedded browsers | Infotainment browser engine sold as a product |
+| Important I | 3 | Password managers | – |
+| Important I | 4 | Software that searches for, removes or quarantines malware | – |
+| Important I | 5 | Products with a VPN function | Telematics gateways with VPN |
+| Important I | 6 | Network management systems | Fleet / network management tools |
+| Important I | 7 | Security information and event management (SIEM) systems | Vehicle SOC / SIEM software |
+| Important I | 8 | Boot managers | Standalone bootloaders sold as products |
+| Important I | 9 | Public key infrastructure and digital certificate issuance software | PKI for device certificates |
+| Important I | 10 | Physical and virtual network interfaces | Ethernet / CAN-to-IP interface modules |
+| Important I | 11 | Operating systems | Embedded Linux distributions, RTOS sold as products |
+| Important I | 12 | Routers, internet-connected modems, switches | Cellular routers, Ethernet switches |
+| Important I | 13 | Microprocessors with security-related functionalities | SoCs with secure boot, TrustZone, crypto |
+| Important I | 14 | Microcontrollers with security-related functionalities | MCUs with HSM, secure boot (sold separately) |
+| Important I | 15 | ASICs and FPGAs with security-related functionalities | – |
+| Important I | 16 | General-purpose smart-home virtual assistants | – |
+| Important I | 17 | Smart-home security products (smart locks, security cameras, baby monitors, alarms) | – |
+| Important I | 18 | Internet-connected toys with social interaction or location tracking | – |
+| Important I | 19 | Personal wearables for health monitoring (not medical devices), or wearables for children | – |
+| Important II | 1 | Hypervisors and container runtime systems supporting virtualised execution | Automotive hypervisors (e.g. QNX Hypervisor, Gunyah) sold as products |
+| Important II | 2 | Firewalls and intrusion detection or prevention systems | IDS/IPS products, firewall gateways |
+| Important II | 3 | Tamper-resistant microprocessors | Secure processors evaluated against physical attacks |
+| Important II | 4 | Tamper-resistant microcontrollers | Secure MCUs with tamper resistance |
+| Critical | 1 | Hardware devices with security boxes | HSM appliances |
+| Critical | 2 | Smart-meter gateways and other devices for advanced security, incl. secure cryptoprocessing | Smart-meter gateways |
+| Critical | 3 | Smartcards or similar devices, incl. secure elements | Secure elements (e.g. eSE, SIM-class chips) |
+
+The Commission's implementing act under Art. 7(4) gives the **technical description** of each category: check it on
+EUR-Lex before you decide, because the short names above can mislead. For example, "microcontrollers with
+security-related functionalities" has a narrower meaning than "every MCU with a crypto block". Per-row obligations and
+the evidence expected for each route: [Requirements and expectations, rows R85–R88](06-Requirements-and-Expectations.md#h-article-32-conformity-assessment-routes-by-class).
 
 ## Who has which role
 
