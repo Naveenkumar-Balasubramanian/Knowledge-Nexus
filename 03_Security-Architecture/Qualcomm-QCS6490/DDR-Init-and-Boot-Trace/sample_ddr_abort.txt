@@ -1,0 +1,11 @@
+# DDR failure on a Dragon Q6A, lines copied from a PUBLIC Radxa forum post (Dec 2025).
+# Source: https://forum.radxa.com/t/radxa-dragon-q6a-with-ddr-problem/29863
+# Only the DDR lines the poster showed; sorted by time. The board never left XBL.
+S - Boot Interface: SPI
+S - Secure Boot: Off
+B -    663863 - Pre_DDR_clock_init, Start
+D -     12901 - sbl1_ddr_set_params
+B -    675575 - sbl1_ddr_init, Start
+B -    678991 - LP5 DDR detected
+B -    694027 - DDR_ABORT: REASON=NO_MEMORY_DEVICE_DETECTED,FREQ=DC,CHANNEL=0,CHIPSELECT=DC,BYTE=DC,BIT=DC,LIMIT=0x0,VALUE=0
+B -    699944 - Error code 84 at boot_platforminfo.c Line 76

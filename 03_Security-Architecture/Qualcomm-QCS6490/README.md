@@ -13,6 +13,7 @@ The QCS6490 is the Qualcomm IoT SoC on the Radxa Dragon Q6A. Its security featur
 |---|---|---|
 | [Secure-Boot](Secure-Boot/README.md) | Chain of trust, key generation, signing, fuse blower image ⛔ | ✅ |
 | [Firmware-and-Boot](Firmware-and-Boot/README.md) | Flash the firmware (EDL), read the boot log over UART, what you can build yourself, how the boot moves from ROM/internal SRAM to DDR, with a log-timeline script | ✅ |
+| [DDR-Init-and-Boot-Trace](DDR-Init-and-Boot-Trace/README.md) | How LPDDR5 init and training work, every DDR line of the XBL boot log explained, a script that traces DDR in your UART log, full-training vs restore labs, `DDR_ABORT` decoding, Linux view, security notes | ✅ |
 | [GlobalPlatform-TEE](GlobalPlatform-TEE/README.md) | GP TEE spec family and who implements it, how to write a client app and trusted app from scratch, QTEE mapping, and a QEMU lab with a non-trusted CA, a trusted-client TA and a service TA (29 checks pass) | ✅ |
 | [Storage-Benchmark](Storage-Benchmark/README.md) | Same fio tests on NVMe, UFS, microSD and USB, with link checks and a results table | ✅ scripts, results to fill |
 

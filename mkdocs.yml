@@ -126,6 +126,7 @@ nav:
           - 03_Security-Architecture/Qualcomm-QCS6490/README.md
           - Secure boot: 03_Security-Architecture/Qualcomm-QCS6490/Secure-Boot/README.md
           - Firmware flashing, boot log and boot flow: 03_Security-Architecture/Qualcomm-QCS6490/Firmware-and-Boot/README.md
+          - DDR init and boot trace: 03_Security-Architecture/Qualcomm-QCS6490/DDR-Init-and-Boot-Trace/README.md
           - GlobalPlatform TEE:
               - 03_Security-Architecture/Qualcomm-QCS6490/GlobalPlatform-TEE/README.md
               - Writing a CA and TA from scratch: 03_Security-Architecture/Qualcomm-QCS6490/GlobalPlatform-TEE/Writing-CA-and-TA-From-Scratch.md

@@ -42,6 +42,8 @@ flowchart TB
     end
 ```
 
+**Deep dive:** every DDR step, its log line and timing, and labs to watch full training versus restore are in [DDR-Init-and-Boot-Trace](../DDR-Init-and-Boot-Trace/README.md).
+
 **Why the split matters:** until `sbl1_ddr_init` and training finish, the only RAM is the small internal SRAM, so PBL and the first part of XBL must fit there. Everything big (QTEE, hypervisor, UEFI, Linux) can only be loaded after DDR works. A DDR problem therefore stops the board **inside XBL**, before anything appears on HDMI, and the UART log is the only way to see it (Radxa forum reports show `sbl1_ddr_init, Start` followed by a `DDR_ABORT` message on faulty boards [R14](https://forum.radxa.com/t/dragon-q6a-ddr-abort-only-rank-1-of-memory-device-detected-after-first-boot/31080)).
 
 | Stage | Image | Runs from | Exception level | Verifies next stage? | Source available? | Ref. |

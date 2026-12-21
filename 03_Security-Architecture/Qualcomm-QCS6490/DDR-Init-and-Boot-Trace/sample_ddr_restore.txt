@@ -1,0 +1,50 @@
+# DDR part of Qualcomm's PUBLIC sample PBL/XBL log (normal boot: training data restored).
+# Source: https://dragonwingdocs.qualcomm.com/System/Boot/troubleshoot-using-pbl-xbl-log
+# NOT a Dragon Q6A log: this board had LPDDR4 and booted from UFS. Lines kept in log order.
+Format: Log Type - Time(microsec) - Message - Optional Info
+Log Type: B - Since Boot(Power On Reset),  D - Delta,  S - Statistic
+S - PBL Patch Ver: 1
+S -     69043 - PBL, End
+B -     79574 - SBL1, Start
+S - Boot Interface: UFS
+B -    258640 - DTB  Found: [pre-ddr][7601f201000000][0]
+D -      4453 - boot_pre_ddr_dtb_load
+D -     16928 - sbl1_hw_platform_pre_ddr
+B -    410835 - SHRM -  Image Load, Start
+D -     12230 - SHRM -  Image Loaded, Delta - (35752 Bytes)
+D -       488 - boot_cdt_init
+B -    435540 - CDT -  Image Load, Start
+B -    438407 - CDT Version:3,Platform ID:32,Major ID:1,Minor ID:0,Subtype:2
+D -    339312 - sbl1_hw_pre_ddr_init
+D -      2928 - sbl1_load_ddr_training_data
+B -    803034 - Pre_DDR_clock_init, Start
+D -        61 - Pre_DDR_clock_init, Delta
+D -     12902 - sbl1_ddr_set_params
+B -    814746 - sbl1_ddr_init, Start
+B -    818162 - LP4 DDR detected
+B -    832772 - eCDT MRR - Data Starting Address: 0x09066D00
+D -     15250 - sbl1_ddr_init, Delta
+B -    838445 - DSF version = 262.0.46
+B -    841830 - Manufacturer ID = 1, Device Type = 7
+B -    845399 - Rank 0 size = 2048 MB, Rank 1 size = 4096 MB
+B -    850248 - Row Hamming DDR
+B -    855769 - Row Hammer Check : DRAM supports unlimited MAC Value : MR_RH[OP2:0 = 0] & MR_RH[OP3 = 1] for CH0 & CS0
+B -    864431 - Row Hammer Check : DRAM supports unlimited MAC Value : MR_RH[OP2:0 = 0] & MR_RH[OP3 = 1] for CH0 & CS1
+B -    875136 - Row Hammer Check : DRAM supports unlimited MAC Value : MR_RH[OP2:0 = 0] & MR_RH[OP3 = 1] for CH1 & CS0
+B -    885842 - Row Hammer Check : DRAM supports unlimited MAC Value : MR_RH[OP2:0 = 0] & MR_RH[OP3 = 1] for CH1 & CS1
+D -     81893 - sbl1_ddr_init
+D -        31 - boot_pre_ddi_entry
+B -    904325 - do_ddr_training, Start
+B -    945530 - DDR: Start of DDR Training Restore
+B -    949068 - Current DDR Freq = 1709 MHz
+B -    950166 - Max enabled DDR Freq = 2092 MHz
+B -    954192 - DDR: End of DDR Training Restore
+D -     51057 - do_ddr_training, Delta
+D -     58834 - sbl1_do_ddr_training
+D -       518 - boot_ddi_entry
+B -    996252 - DDR -  Image Load, Start
+B -   1001559 - DTB  Found: [post-ddr][7601f201000000][2001010000000000]
+D -      9486 - boot_post_ddr_dtb_load
+D -     22112 - sbl1_post_ddr_init
+B -   1394338 - SBL1, End
+D -   1318210 - SBL1, Delta
