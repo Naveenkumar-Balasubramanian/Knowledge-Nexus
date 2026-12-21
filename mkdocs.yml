@@ -293,6 +293,7 @@ nav:
   - Standards:
       - 19_Standards/README.md
       - CRA checklist: 19_Standards/CRA/README.md
+      - "CRA: 8 key challenges and industry views": 19_Standards/CRA/01-Key-Challenges-Industry-View.md
   - Regulatory:
       - 20_Regulatory/README.md
       - CRA (Cyber Resilience Act):

@@ -3,11 +3,27 @@
 > [!WARNING]
 > **Heads-up: how this content was made.** This checklist was written **with the help of Claude** (Anthropic's AI assistant) in **December 2026**. It paraphrases the regulation and is an engineering aid, **not legal advice**. Check every item against the official text (EUR-Lex) and the Commission guidance, and involve your legal/compliance team. Harmonised standards are named only; buy them from CEN/CENELEC or your national body.
 
-[← Standards](../README.md) · Background: [CRA explained](../../20_Regulatory/CRA/README.md) · [What to implement](../../20_Regulatory/CRA/01-Implementation.md) · [FAQ](../../20_Regulatory/CRA/02-FAQ.md)
+[← Standards](../README.md) · [8 key challenges and industry views](01-Key-Challenges-Industry-View.md) · Background: [CRA explained](../../20_Regulatory/CRA/README.md) · [What to implement](../../20_Regulatory/CRA/01-Implementation.md) · [FAQ](../../20_Regulatory/CRA/02-FAQ.md)
 
 Use the checklist below as a working copy for one product. Tick items in your fork. For a team, import
 **[CRA-Checklist.csv](CRA-Checklist.csv)** (the same 87 items with owner, status, due date and evidence columns)
 into Excel or Google Sheets.
+
+## The 8 things teams underestimate
+
+Details, plus what chip vendors, open-source foundations, labs, authorities and law firms say about each:
+**[01-Key-Challenges-Industry-View.md](01-Key-Challenges-Industry-View.md)**
+
+| # | Challenge | Do this | Items |
+|---|---|---|---|
+| 1 | Reporting started (11 Sep 2026) before the product rules (11 Dec 2027) | Register on the ENISA SRP, run a drill | 5.x |
+| 2 | "Actively exploited" needs an internal definition and evidence | Name who declares it and who submits within 24 h; keep a decision log | 5.3–5.8 |
+| 3 | Notified-body capacity tight in 2027 (Class I/II) | Classify now, contact a body early in 2027 | 8.1–8.3 |
+| 4 | Harmonised standards late (EN 40000-1-3 missed Nov 2026) | Show conformity directly against Annex I, using existing standards as evidence | 2.2, 3.15 |
+| 5 | Support period ≥ 5 years drives cost | Plan kernel/Yocto/Android/BSP maintenance for the whole period | 6.x, 10.2 |
+| 6 | SBOM required in the technical file (not public) | Generate it from the build for every release | 4.1, 7.3 |
+| 7 | Big OTA feature updates may be a substantial modification | Add a risk-based check to every feature release | 0.8, 2.4 |
+| 8 | Component due diligence and upstream reporting | Supplier clauses, selection criteria, report and share fixes upstream | 4.10, 10.x |
 
 ## Where things stand (December 2026)
 

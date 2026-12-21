@@ -43,7 +43,7 @@ flowchart TB
 
 | Folder | What's in it |
 |---|---|
-| [CRA](CRA/README.md) | **CRA compliance checklist**: 87 items from scope to CE marking, with article references, a self-score table and a CSV tracker for Excel/Sheets |
+| [CRA](CRA/README.md) | **CRA compliance checklist** and the [8 key challenges with vendor and expert views](CRA/01-Key-Challenges-Industry-View.md): 87 items from scope to CE marking, with article references, a self-score table and a CSV tracker for Excel/Sheets |
 
 ## Standards list
 
