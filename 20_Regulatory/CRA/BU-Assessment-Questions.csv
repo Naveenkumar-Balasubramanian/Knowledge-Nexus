@@ -1,0 +1,88 @@
+﻿ID,Phase,Question,Ask,Answer,Evidence (link),Status
+Q0.1,Phase 0: Mobilise (1 to 2 weeks),Who is the accountable executive sponsor for CRA in this BU?,BU head,,,Open
+Q0.2,Phase 0: Mobilise (1 to 2 weeks),"Who is the day-to-day CRA lead, and how much of their time is allocated?",BU head,,,Open
+Q0.3,Phase 0: Mobilise (1 to 2 weeks),"Is there a company-wide CRA programme we must align with (shared PSIRT, shared tools, legal positions)?",corporate compliance,,,Open
+Q0.4,Phase 0: Mobilise (1 to 2 weeks),"Which existing frameworks can we reuse: ISO/SAE 21434 CSMS, IEC 62443-4-1, ISO 27001, ISO 9001, a RED (EN 18031) programme?",quality / security,,,Open
+Q0.5,Phase 0: Mobilise (1 to 2 weeks),Which legal entity places each product on the EU market (manufacturer name on the label)?,legal,,,Open
+Q0.6,Phase 0: Mobilise (1 to 2 weeks),"Which other regulations already apply to our products (RED, NIS2, Machinery, MDR, type approval, AI Act, GDPR)?",legal / regulatory,,,Open
+Q0.7,Phase 0: Mobilise (1 to 2 weeks),What is the decision deadline for the roadmap and budget?,BU head / finance,,,Open
+Q1.1,Phase 1: Product inventory (2 to 4 weeks),"List every hardware product, firmware image, software product, mobile app, desktop tool, SDK, plug-in and cloud service the BU sells or gives away in the EU.",product management,,,Open
+Q1.2,Phase 1: Product inventory (2 to 4 weeks),"Which products are already on the market, which are in development, and which will launch after 11 Dec 2027?",product management,,,Open
+Q1.3,Phase 1: Product inventory (2 to 4 weeks),"Which products are end-of-sale or end-of-life, and when exactly?",product management,,,Open
+Q1.4,Phase 1: Product inventory (2 to 4 weeks),"How does each product reach the EU market: direct sales, distributors, importers, OEM customers, app stores, downloads?",sales / channel,,,Open
+Q1.5,Phase 1: Product inventory (2 to 4 weeks),"Does each product connect, directly or indirectly, to a device or network (Ethernet, Wi-Fi, Bluetooth, cellular, CAN/LIN gateway, USB, NFC, cloud)?",engineering,,,Open
+Q1.6,Phase 1: Product inventory (2 to 4 weeks),"Which remote data processing (cloud back-end, app server) is needed for the product to work?",engineering / cloud,,,Open
+Q1.7,Phase 1: Product inventory (2 to 4 weeks),"Is the product sold to consumers, businesses, or as a component to other manufacturers?",product management,,,Open
+Q1.8,Phase 1: Product inventory (2 to 4 weeks),Expected time in use by customers (years)?,product management / service,,,Open
+Q1.9,Phase 1: Product inventory (2 to 4 weeks),"Which products share a platform (same SoC, OS, BSP, firmware base, cloud)? Group them into product families.",engineering,,,Open
+Q1.10,Phase 1: Product inventory (2 to 4 weeks),Annual EU volumes and revenue per product: needed to prioritise.,finance / sales,,,Open
+Q2.1,"Phase 2: Scope, role and classification",For each product: does it meet the definition of a product with digital elements with a data connection? Write the reasoning.,CRA lead + engineering,,,Open
+Q2.2,"Phase 2: Scope, role and classification","Is it fully covered by an excluding law (vehicle type approval 2019/2144, MDR/IVDR, aviation, marine, defence)? If the vehicle is excluded, is this product sold separately (aftermarket, spare that is not identical, accessory, charger, diagnostic tool)?",legal,,,Open
+Q2.3,"Phase 2: Scope, role and classification","Is it a spare part identical to the original, made to the same specification?",engineering / legal,,,Open
+Q2.4,"Phase 2: Scope, role and classification","What is our role: manufacturer, importer, distributor, or open-source software steward? Do we rebrand someone else's product (then we are the manufacturer)?",legal,,,Open
+Q2.5,"Phase 2: Scope, role and classification","Does its core functionality match an Annex III Class I category (e.g. identity/access management software, browsers, password managers, VPN, network management, SIEM, boot managers, PKI, network interfaces, OS, routers/modems/switches, MCUs and MPUs with security functions, ASICs/FPGAs with security functions, smart-home security devices, connected toys, wearables)?",CRA lead,,,Open
+Q2.6,"Phase 2: Scope, role and classification","Does it match an Annex III Class II category (e.g. hypervisors and container runtimes, firewalls, IDS/IPS, tamper-resistant MCUs/MPUs)?",CRA lead,,,Open
+Q2.7,"Phase 2: Scope, role and classification","Does it match Annex IV critical (hardware devices with security boxes, smart-meter gateways, smartcards and secure elements)?",CRA lead,,,Open
+Q2.8,"Phase 2: Scope, role and classification",Does the Commission's implementing act describing the Annex III/IV categories change any decision?,legal,,,Open
+Q2.9,"Phase 2: Scope, role and classification",Is the product only a component of a product made by our customer? (It is still in scope when placed on the market separately.),product management,,,Open
+Q2.10,"Phase 2: Scope, role and classification",Will any product be substantially modified after 11 Dec 2027 (making it a new product)?,product management,,,Open
+Q3.1,Phase 3: Reporting readiness (do this first: it is already a legal duty),"Is the company registered on the ENISA Single Reporting Platform, and who in this BU has access?",PSIRT,,,Open
+Q3.2,Phase 3: Reporting readiness (do this first: it is already a legal duty),Which CSIRT is our coordinator (Member State of our main EU establishment)?,legal / PSIRT,,,Open
+Q3.3,Phase 3: Reporting readiness (do this first: it is already a legal duty),"How do we learn that a vulnerability is actively exploited: threat intelligence, customer reports, CISA KEV, vendor advisories, our own monitoring?",PSIRT,,,Open
+Q3.4,Phase 3: Reporting readiness (do this first: it is already a legal duty),"Who decides that we are ""aware"" (a reasonable degree of certainty after an initial assessment), and who is their backup at night and at weekends?",PSIRT lead,,,Open
+Q3.5,Phase 3: Reporting readiness (do this first: it is already a legal duty),"Who presses submit for the 24 h early warning, the 72 h notification and the final report (14 days after a fix for vulnerabilities, 1 month for severe incidents)?",PSIRT lead,,,Open
+Q3.6,Phase 3: Reporting readiness (do this first: it is already a legal duty),"Can we tell, within hours, which of our products and versions contain an affected component? (This needs SBOMs.)",engineering,,,Open
+Q3.7,Phase 3: Reporting readiness (do this first: it is already a legal duty),"How do we inform affected users, and in which format?",PSIRT / support,,,Open
+Q3.8,Phase 3: Reporting readiness (do this first: it is already a legal duty),"Do we also need to report the same event under NIS2, GDPR or other laws? Who coordinates?",legal,,,Open
+Q3.9,Phase 3: Reporting readiness (do this first: it is already a legal duty),"When did we last run a drill, from detection to submitting a report?",PSIRT,,,Open
+Q4.1,Phase 4: BU process gap assessment,Do we follow a documented secure development lifecycle on all teams?,quality / security,,,Open
+Q4.2,Phase 4: BU process gap assessment,Do we have a standard risk-assessment method and template covering every Annex I item?,security,,,Open
+Q4.3,Phase 4: BU process gap assessment,"Is there a PSIRT with CVD policy, contact address, security.txt, CSAF advisories and VEX?",PSIRT,,,Open
+Q4.4,Phase 4: BU process gap assessment,Is an SPDX/CycloneDX SBOM generated automatically for every release of every product?,engineering / DevOps,,,Open
+Q4.5,Phase 4: BU process gap assessment,"Is there regular security testing (SAST, SCA, fuzzing, pen tests) before each release?",engineering,,,Open
+Q4.6,Phase 4: BU process gap assessment,"Can every product receive signed, free security updates, separate from feature updates where feasible?",engineering,,,Open
+Q4.7,Phase 4: BU process gap assessment,Is there a policy for setting the support period (≥ 5 years) and showing its end date at purchase?,product management,,,Open
+Q4.8,Phase 4: BU process gap assessment,Can we keep every security update available for 10 years?,IT / DevOps,,,Open
+Q4.9,Phase 4: BU process gap assessment,Do we have Annex VII technical-file and Annex II user-information templates?,quality,,,Open
+Q4.10,Phase 4: BU process gap assessment,Does release management include a substantial-modification check?,product management / engineering,,,Open
+Q4.11,Phase 4: BU process gap assessment,"Can we produce an EU declaration of conformity and CE marking, including for software-only products?",quality / legal,,,Open
+Q4.12,Phase 4: BU process gap assessment,"Who answers a market surveillance request, and how fast can we hand over the technical file and SBOM?",quality / legal,,,Open
+Q4.13,Phase 4: BU process gap assessment,"Have engineering, product and support staff been trained on the CRA?",HR / CRA lead,,,Open
+Q4.14,Phase 4: BU process gap assessment,"Do our tools cover SBOM, vulnerability monitoring, advisories and evidence storage for all families?",engineering / IT,,,Open
+Q5.1,Phase 5: Product gap assessment (per product family),"Is there a current risk assessment for this family, and does it address each Annex I item?",engineering lead,,,Open
+Q5.2,Phase 5: Product gap assessment (per product family),"(a) Do we scan for known exploitable vulnerabilities before release, and are any open now?",engineering,,,Open
+Q5.3,Phase 5: Product gap assessment (per product family),"(b) Secure by default: unique or user-set credentials, debug locked, unused services off, reset to a secure state?",engineering,,,Open
+Q5.4,Phase 5: Product gap assessment (per product family),"(c) Security updates: signed, automatic by default with opt-out, user notified, postponable?",engineering,,,Open
+Q5.5,Phase 5: Product gap assessment (per product family),"(d) Authentication and access control on every interface (local, network, debug, service)?",engineering,,,Open
+Q5.6,Phase 5: Product gap assessment (per product family),"(e) Confidentiality: encryption at rest and in transit; where are keys stored (HSM, TEE, secure element)?",engineering,,,Open
+Q5.7,Phase 5: Product gap assessment (per product family),"(f) Integrity: secure boot, signed firmware and configuration, message authentication?",engineering,,,Open
+Q5.8,Phase 5: Product gap assessment (per product family),"(g) Data minimisation: what personal or other data is collected, and is it all needed?",engineering / privacy,,,Open
+Q5.9,Phase 5: Product gap assessment (per product family),"(h) Availability: resilience to denial of service, safe degraded mode?",engineering,,,Open
+Q5.10,Phase 5: Product gap assessment (per product family),"(i) Impact on other devices and networks: rate limits, no flooding?",engineering,,,Open
+Q5.11,Phase 5: Product gap assessment (per product family),"(j) Attack surface: open ports, debug shells, unused interfaces, image size?",engineering,,,Open
+Q5.12,Phase 5: Product gap assessment (per product family),"(k) Exploit mitigations: isolation, least privilege, MPU/MMU, stack protection, ASLR?",engineering,,,Open
+Q5.13,Phase 5: Product gap assessment (per product family),"(l) Security logging and monitoring, with user opt-out?",engineering,,,Open
+Q5.14,Phase 5: Product gap assessment (per product family),(m) Secure removal of all data and settings; secure data transfer?,engineering,,,Open
+Q5.15,Phase 5: Product gap assessment (per product family),"Is the hardware able to support the fixes (secure boot, crypto acceleration, key storage, flash for A/B updates), or is a redesign needed?",hardware lead,,,Open
+Q5.16,Phase 5: Product gap assessment (per product family),"What is the remaining upstream support for the OS, BSP, RTOS and main libraries, compared with the support period we must offer?",software lead,,,Open
+Q5.17,Phase 5: Product gap assessment (per product family),"Which existing evidence can be reused (IEC 62443-4-2 certificate, SESIP, PSA, Common Criteria, EN 18031 test report, pen-test reports)?",quality,,,Open
+Q6.1,Phase 6: Supply chain and open source,"Which suppliers provide software or firmware in our products (SoC BSPs, RTOS, stacks, crypto, modems, cloud SDKs)?",procurement / engineering,,,Open
+Q6.2,Phase 6: Supply chain and open source,"Does each supplier provide an SBOM, a PSIRT contact, advisories, a CVD policy and a committed support period?",procurement,,,Open
+Q6.3,Phase 6: Supply chain and open source,"Do our contracts require security updates for our whole support period, plus notification of vulnerabilities within agreed times?",procurement / legal,,,Open
+Q6.4,Phase 6: Supply chain and open source,"Which open-source components do we use, are they maintained, and is there an open-source software steward?",engineering,,,Open
+Q6.5,Phase 6: Supply chain and open source,"Who reports vulnerabilities we find in components to their maintainers (Art. 13(6)), and do we share fixes upstream?",PSIRT,,,Open
+Q6.6,Phase 6: Supply chain and open source,"Which components reach end of support before our products do? What is the plan (upgrade, extended maintenance, own backports)?",software lead,,,Open
+Q6.7,Phase 6: Supply chain and open source,"For hardware security parts (MCU, secure element, TPM, HSM), which certifications and security advisories does the vendor publish?",hardware lead,,,Open
+Q7.1,"Phase 7: Prioritise, budget and roadmap","Which products will still be placed on the market after 11 Dec 2027, and which can be phased out before then?",BU head / product management,,,Open
+Q7.2,"Phase 7: Prioritise, budget and roadmap","For each Red/Amber family: fix, redesign, replace, or exit the EU market?",BU head,,,Open
+Q7.3,"Phase 7: Prioritise, budget and roadmap","How much effort (person-months) and cost does each fix take, including notified-body fees and testing?",engineering / finance,,,Open
+Q7.4,"Phase 7: Prioritise, budget and roadmap","What does the support period cost per product per year (monitoring, backports, testing, releases, hosting updates for 10 years)?",finance / engineering,,,Open
+Q7.5,"Phase 7: Prioritise, budget and roadmap","Which notified body will we use, and when are the slots?",quality,,,Open
+Q7.6,"Phase 7: Prioritise, budget and roadmap",Should pricing or contracts change to reflect the support costs?,product management / sales,,,Open
+Q7.7,"Phase 7: Prioritise, budget and roadmap","Which risks will we accept and document, and who signs that off?",BU head,,,Open
+Q9.1,Phase 9: Steady state (after 11 Dec 2027),Is every product monitored for new vulnerabilities in its components for the whole support period?,PSIRT,,,Open
+Q9.2,Phase 9: Steady state (after 11 Dec 2027),Are risk assessments reviewed after major changes and when new threats appear?,engineering,,,Open
+Q9.3,Phase 9: Steady state (after 11 Dec 2027),Is a substantial-modification check done for each feature release?,product management,,,Open
+Q9.4,Phase 9: Steady state (after 11 Dec 2027),Are end-of-support notices sent to users in time?,product management / support,,,Open
+Q9.5,Phase 9: Steady state (after 11 Dec 2027),"Is the reporting drill repeated, and does a yearly internal audit of the CRA processes happen?",quality,,,Open
+Q9.6,Phase 9: Steady state (after 11 Dec 2027),Are new products started with the CRA requirements from the first design review (security by design)?,engineering,,,Open

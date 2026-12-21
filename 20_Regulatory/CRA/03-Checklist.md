@@ -3,7 +3,7 @@
 > [!WARNING]
 > **Heads-up: how this content was made.** This checklist was written **with the help of Claude** (Anthropic's AI assistant) in **December 2026**. It paraphrases the regulation and is an engineering aid, **not legal advice**. Check every item against the official text (EUR-Lex) and the Commission guidance, and involve your legal/compliance team. Harmonised standards are named only; buy them from CEN/CENELEC or your national body.
 
-[← CRA](README.md) · [What to implement](01-Implementation.md) · [FAQ](02-FAQ.md) · [8 key challenges and industry views](04-Key-Challenges-Industry-View.md) · Standards used as evidence: [19_Standards](../../19_Standards/README.md)
+[← CRA](README.md) · [What to implement](01-Implementation.md) · [FAQ](02-FAQ.md) · [8 key challenges and industry views](04-Key-Challenges-Industry-View.md) · [Business-unit assessment](05-Business-Unit-Assessment.md) · [Requirements and expectations](06-Requirements-and-Expectations.md) · Standards used as evidence: [19_Standards](../../19_Standards/README.md)
 
 Use the checklist below as a working copy for one product. Tick items in your fork. For a team, import
 **[CRA-Checklist.csv](CRA-Checklist.csv)** (the same 87 items with owner, status, due date and evidence columns)

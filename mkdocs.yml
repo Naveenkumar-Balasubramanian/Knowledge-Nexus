@@ -299,6 +299,8 @@ nav:
           - FAQ: 20_Regulatory/CRA/02-FAQ.md
           - Checklist: 20_Regulatory/CRA/03-Checklist.md
           - 8 key challenges and industry views: 20_Regulatory/CRA/04-Key-Challenges-Industry-View.md
+          - Business-unit assessment: 20_Regulatory/CRA/05-Business-Unit-Assessment.md
+          - Requirements and expectations: 20_Regulatory/CRA/06-Requirements-and-Expectations.md
       - RED Delegated Act: 20_Regulatory/RED-DA/README.md
   - AUTOSAR Stack:
       - 21_AUTOSAR-Stack/README.md

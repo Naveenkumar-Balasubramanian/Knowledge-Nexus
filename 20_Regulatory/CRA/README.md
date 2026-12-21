@@ -80,6 +80,8 @@ Up to **€15 million or 2.5 %** of worldwide annual turnover for breaching the 
 | [FAQ](02-FAQ.md) | Questions answered by the Commission, ENISA, chip vendors (NXP, ST, Infineon, Microchip, Nordic) and the automotive industry |
 | [Checklist](03-Checklist.md) | 87-item compliance checklist from scope to CE marking, with article references, a self-score table and a CSV tracker ([CRA-Checklist.csv](CRA-Checklist.csv)) |
 | [8 key challenges and industry views](04-Key-Challenges-Industry-View.md) | What teams underestimate (reporting already live, "actively exploited", notified bodies, late standards, support period, SBOM, OTA substantial modification, components), with paraphrased views from vendors, foundations, labs, authorities and law firms |
+| [Business-unit assessment](05-Business-Unit-Assessment.md) | Step-by-step CRA assessment for a whole business unit: 10 phases, 87 questions by role, requirements to check, RACI, gap scoring, roadmap, red flags; templates [BU-Product-Inventory-Template.csv](BU-Product-Inventory-Template.csv) and [BU-Assessment-Questions.csv](BU-Assessment-Questions.csv) |
+| [Requirements and expectations](06-Requirements-and-Expectations.md) | 99 rows taken from the regulation text (Art. 13, 14, 18–24, 28–32, 64; Annex I, II, III/IV, V, VII), each with the expected evidence; CSV: [CRA-Requirements-Expectations.csv](CRA-Requirements-Expectations.csv) |
 
 ## References
 

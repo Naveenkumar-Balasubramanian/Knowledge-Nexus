@@ -9,7 +9,7 @@
 
 | Folder | Content |
 |---|---|
-| [CRA](CRA/README.md) | **EU Cyber Resilience Act**: overview and timeline, [what to implement](CRA/01-Implementation.md), [checklist](CRA/03-Checklist.md), [8 key challenges and industry views](CRA/04-Key-Challenges-Industry-View.md), [FAQ from the Commission, ENISA, chip vendors and automotive](CRA/02-FAQ.md) |
+| [CRA](CRA/README.md) | **EU Cyber Resilience Act**: overview and timeline, [what to implement](CRA/01-Implementation.md), [checklist](CRA/03-Checklist.md), [8 key challenges and industry views](CRA/04-Key-Challenges-Industry-View.md), [business-unit assessment](CRA/05-Business-Unit-Assessment.md), [requirements and expectations](CRA/06-Requirements-and-Expectations.md), [FAQ from the Commission, ENISA, chip vendors and automotive](CRA/02-FAQ.md) |
 
 ## Which law applies to which product?
 
