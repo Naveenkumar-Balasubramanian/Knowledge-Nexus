@@ -60,7 +60,7 @@ On Ubuntu, Python 3 is already installed; add the rest with `sudo apt install py
 
    On Linux: `python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt`.
 4. **Ctrl+Shift+P → Python: Select Interpreter** → pick the `.venv` one.
-5. Open `lessons/l01_print_variables_types.py` and click **▷ Run** (top right), or press **F5** with *Run current lesson* selected in **Run and Debug**.
+5. Open any lesson and click **▷ Run** (top right), or press **F5** with *Run current lesson* selected in **Run and Debug** (the dropdown at the top of that panel). *Run current lesson* runs **whichever lesson tab is active**, so click the lesson's tab first, then press F5.
 6. **Learn with the debugger** (the fastest way to understand code):
    - Click left of a line number to set a red breakpoint, then press **F5**.
    - Use **F10** to run one line at a time and watch the **Variables** panel change.
@@ -74,7 +74,10 @@ On Ubuntu, Python 3 is already installed; add the rest with `sudo apt install py
 2. **File → Open → Project/Solution…** → select **[Python-For-Beginners.sln](Python-For-Beginners.sln)**. Open the **`.sln`**, not the `.pyproj`.
    - If the workload is still missing, the project shows as *(incompatible)*. Right-click it → **Install missing features**.
 3. **Solution Explorer** → right-click **Python Environments** → **Add Environment** → **Virtual environment** (requirements file: `requirements.txt`).
-4. To pick the lesson that **F5** runs, right-click it in Solution Explorer → **Set as Startup File**.
+4. **F5 always runs the startup file** (lesson 01 at first; it is shown in **bold** in Solution Explorer). To run another lesson:
+   - right-click the lesson in **Solution Explorer** → **Set as Startup File**, then press **F5**. The new file turns bold; or
+   - right-click the lesson → **Start with Debugging** / **Start without Debugging** to run it once without changing the startup file; or
+   - open the lesson, right-click inside the editor → **Run Python File in Terminal**.
 5. Use breakpoints and **F10** (step), and watch the **Locals** window. **Test Explorer** runs the checks.
 
 **No project file needed (alternative):**
