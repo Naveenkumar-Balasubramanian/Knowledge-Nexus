@@ -1,0 +1,16 @@
+{
+  "_note": "Fake garage for the MCP demo. VINs are made up. DTC texts are short paraphrases of generic OBD-II codes.",
+  "vehicles": {
+    "DEMA0000000000001": {"model": "Demo Hatch 1.2", "year": 2022, "battery_v": 12.6, "odometer_km": 31250, "stored_dtcs": ["P0301", "P0171"]},
+    "DEMA0000000000002": {"model": "Demo SUV 2.0",   "year": 2024, "battery_v": 11.8, "odometer_km": 8120,  "stored_dtcs": ["U0100"]},
+    "DEMA0000000000003": {"model": "Demo EV",        "year": 2025, "battery_v": 12.9, "odometer_km": 2400,  "stored_dtcs": []}
+  },
+  "dtcs": {
+    "P0171": {"system": "Powertrain", "meaning": "Fuel mixture too lean, bank 1", "common_causes": ["vacuum leak", "dirty MAF sensor", "weak fuel pump"], "severity": "medium"},
+    "P0300": {"system": "Powertrain", "meaning": "Misfires on random or several cylinders", "common_causes": ["worn spark plugs", "ignition coil", "fuel delivery"], "severity": "high"},
+    "P0301": {"system": "Powertrain", "meaning": "Misfire on cylinder 1", "common_causes": ["spark plug cyl 1", "ignition coil cyl 1", "injector cyl 1"], "severity": "high"},
+    "P0420": {"system": "Powertrain", "meaning": "Catalyst efficiency below limit, bank 1", "common_causes": ["ageing catalytic converter", "O2 sensor", "exhaust leak"], "severity": "medium"},
+    "U0100": {"system": "Network",    "meaning": "Lost communication with the engine ECU (ECM/PCM)", "common_causes": ["CAN wiring or connector", "ECU power or ground", "low battery voltage"], "severity": "high"},
+    "B1000": {"system": "Body",       "meaning": "Body control module internal fault (manufacturer-specific)", "common_causes": ["module software", "module hardware"], "severity": "low"}
+  }
+}

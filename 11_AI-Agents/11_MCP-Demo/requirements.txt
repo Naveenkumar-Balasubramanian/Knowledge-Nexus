@@ -1,0 +1,4 @@
+mcp==2.4.0
+pytest==9.1.1
+# only for: python agent.py --claude
+anthropic==2.23.0

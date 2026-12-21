@@ -17,6 +17,7 @@ Large language models, agents built on them, multi-agent systems, and how they a
 | [08_Tiny_LLM_Agent](08_Tiny_LLM_Agent/) | A miniature GPT written in numpy, used as the brain of a CAN-bus attack detector | [README](08_Tiny_LLM_Agent/README.md) |
 | [09_Backprop_Detection_MAS](09_Backprop_Detection_MAS/) | 20 backprop-trained detector agents voting on CAN-bus attacks | [README](09_Backprop_Detection_MAS/README.md) |
 | [10_MAS-Consensus-Attack-Lab](10_MAS-Consensus-Attack-Lab/) | Distributed consensus under Byzantine attack, with the W-MSR defense | [README](10_MAS-Consensus-Attack-Lab/README.md) |
+| [11_MCP-Demo](11_MCP-Demo/) | Small MCP demo: a fake "garage" server (tools, resources, prompt), a client, an agent with a rule-based or Claude brain, Claude Desktop and VS Code set-up, and the security lessons (input validation, allowlist, confirm-before-write, tool poisoning) | [README](11_MCP-Demo/README.md) |
 | [100_AI-Certifications](100_AI-Certifications/) | All major AI certifications (AWS, Microsoft, Google, NVIDIA, Databricks, Oracle, Anthropic, CompTIA, ISACA, IAPP) plus offensive AI red-teaming certs (TryHackMe, HTB, OffSec, SecOps Group, Practical DevSecOps, GIAC, EC-Council) with fees, exam length, study hours and a suggested path | [README](100_AI-Certifications/README.md) |
 
 Also here:

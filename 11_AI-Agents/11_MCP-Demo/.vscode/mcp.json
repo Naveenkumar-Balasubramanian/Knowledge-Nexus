@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "garage-demo": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["${workspaceFolder}/server.py"]
+    }
+  }
+}

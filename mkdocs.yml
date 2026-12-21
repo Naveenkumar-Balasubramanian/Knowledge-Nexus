@@ -264,6 +264,7 @@ nav:
       - '08 Tiny LLM Agent': 11_AI-Agents/08_Tiny_LLM_Agent/README.md
       - '09 Backprop Detection MAS': 11_AI-Agents/09_Backprop_Detection_MAS/README.md
       - '10 MAS Consensus Attack Lab': 11_AI-Agents/10_MAS-Consensus-Attack-Lab/README.md
+      - '11 MCP demo (server, client, agent)': 11_AI-Agents/11_MCP-Demo/README.md
       - '100 AI certifications incl. offensive (cost and hours)': 11_AI-Agents/100_AI-Certifications/README.md
       - Reading list: 11_AI-Agents/Basics.md
   - Cyberattacks: 12_Cyberattacks/README.md

@@ -1,0 +1,9 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {"name": "1 client: discover + call", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/client.py", "cwd": "${workspaceFolder}", "console": "integratedTerminal"},
+    {"name": "2 agent: rule-based chat", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/agent.py", "cwd": "${workspaceFolder}", "console": "integratedTerminal"},
+    {"name": "3 agent: Claude brain", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/agent.py", "args": ["--claude"], "cwd": "${workspaceFolder}", "console": "integratedTerminal"},
+    {"name": "4 tests", "type": "debugpy", "request": "launch", "module": "pytest", "args": ["-q"], "cwd": "${workspaceFolder}", "console": "integratedTerminal"}
+  ]
+}
