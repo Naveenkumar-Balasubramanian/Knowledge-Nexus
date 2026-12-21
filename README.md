@@ -58,15 +58,16 @@ Two Raspberry Pi 4 Model B boards (QNX, and hardened Linux + CAN/UDS tester), OP
 | [ProgramC](08_ProgramC/) | [ProgramC](08_ProgramC/) | • 26 topics: basics, types, operators, control flow, functions, arrays, pointers, strings<br>• Structs/unions, dynamic memory, scope/linkage, preprocessor, file I/O<br>• Linked list, stack/queue, sorting/searching, bit manipulation<br>• Error handling, secure coding (CWE/CERT), embedded C, C11/C17<br>• Standards: C89, C99, C11, C17, C23 (each buildable alone)<br>• Visual Studio solution + CMake; 145 self-checks | Course |
 | [ProgramC++](09_ProgramC++/) | [ProgramC++](09_ProgramC++/) | • 26 topics: basics, lambdas, classes, rule of 0/3/5, operators, polymorphism, templates/concepts<br>• STL containers, algorithms/ranges, strings/std::format, smart pointers/RAII, exceptions<br>• Move semantics, optional/variant, concurrency, filesystem, casts/constexpr, design patterns<br>• chrono/random, C++20, embedded and secure C++<br>• Standards: C++11, 14, 17, 20, 23 (each buildable alone)<br>• Visual Studio solution + CMake; 145 self-checks | Course |
 | [Coding Rules](10_Coding-Rules/) | [MISRA and CERT](10_Coding-Rules/) | • [MISRA C:2012/2023](10_Coding-Rules/MISRA-C.md): rule groups, deviations<br>• [CERT C](10_Coding-Rules/CERT-C.md): top security rules with fixes<br>• [C++ rules](10_Coding-Rules/CPP-Rules.md): MISRA C++:2023, AUTOSAR C++14, CERT C++<br>• [Secure coding guidelines](10_Coding-Rules/Secure-Coding-Guidelines.md): crypto, secrets, firmware rules + review checklist<br>• [MISRA vs CERT vs secure coding](10_Coding-Rules/MISRA-vs-CERT-vs-Secure-Coding.md): how they differ<br>• [Tools](10_Coding-Rules/Tools.md): cppcheck MISRA add-on, clang-tidy CERT, VS Code Analysis<br>• Compliant vs non-compliant code + real tool output | Guide + code |
-| [AI Agents](11_AI-Agents/) | [AI basics: project structure and neural networks](11_AI-Agents/01_AI-Basics-Neural-Networks/) | • AI project layout and life cycle<br>• Neuron, layers, forward pass, loss, backprop, gradient descent<br>• Runnable NumPy network (XOR) + VS Code / Visual Studio set-up | Start here |
-|  | [Lesson 1: PDF chatbot](11_AI-Agents/02_PDF-Chatbot-Own-Model-FirstLesson/) | • Downloaded model + RAG + LoRA, own GPT, MCP server, router<br>• Runnable `model_a/answer.py` | Lesson |
-|  | [Lesson 2: agents to multi-agent system](11_AI-Agents/03_PDF-Agents-To-MAS-SecondLesson/) | • Runnable tool-using agent<br>• Memory, MCP, orchestrator team, A2A, attacks | Lesson |
-|  | [LLM Engineering Path](11_AI-Agents/04_LLM-Engineering-Path/) | • How LLMs work: tokenization, embeddings, transformer, self-attention<br>• Training: pretraining, instruction tuning, fine-tuning, LoRA, QLoRA<br>• Serving: quantization, inference optimization, vLLM<br>• Apps: RAG, function calling, MCP, agentic workflows<br>• Shipping: evaluation, guardrails, production deployment | 19-step path |
-|  | [AI Agents From Zero](11_AI-Agents/05_AI-Agents-From-Zero/) | • [00 Python basics](11_AI-Agents/05_AI-Agents-From-Zero/00_python_basics/)<br>• [01 LLM basics](11_AI-Agents/05_AI-Agents-From-Zero/01_llm_basics/)<br>• [02 Fine-tuning](11_AI-Agents/05_AI-Agents-From-Zero/02_fine_tuning/)<br>• [03 First agent](11_AI-Agents/05_AI-Agents-From-Zero/03_first_agent/)<br>• [04 Agent memory](11_AI-Agents/05_AI-Agents-From-Zero/04_agent_memory/)<br>• [05 One attack](11_AI-Agents/05_AI-Agents-From-Zero/05_one_attack/)<br>• [06 Many attacks](11_AI-Agents/05_AI-Agents-From-Zero/06_many_attacks/)<br>• [07 Multi-agent system](11_AI-Agents/05_AI-Agents-From-Zero/07_multi_agent/)<br>• Slides (docs/) | Course |
-|  | [Simple MAS](11_AI-Agents/06_Simple%20MAS) | • Planner, Researcher, Writer, Reviewer<br>• A: demo mode · B: Claude API · C: local model | Project |
-|  | [Tiny LLM Agent](11_AI-Agents/07_Tiny_LLM_Agent/) | • TinyGPT in numpy, layer by layer<br>• CAN-bus attack detection agent | Project |
-|  | [Backprop Detection MAS](11_AI-Agents/08_Backprop_Detection_MAS/) | • 20 backprop-trained detector agents<br>• Coordinator voting on CAN-bus attacks | Project |
-|  | [MAS Consensus Attack Lab](11_AI-Agents/09_MAS-Consensus-Attack-Lab/) | • Single agent → consensus<br>• Byzantine attacks<br>• W-MSR defense, experiments | Project |
+| [AI Agents](11_AI-Agents/) | [Python for beginners](11_AI-Agents/01_Python-For-Beginners/) | • 23 runnable lessons, variables to classes, files, errors, testing, NumPy<br>• Pictures, C/C++ comparison, VS Code / Visual Studio set-up | Start here |
+|  | [AI basics: project structure and neural networks](11_AI-Agents/02_AI-Basics-Neural-Networks/) | • AI project layout and life cycle<br>• Neuron, layers, forward pass, loss, backprop, gradient descent<br>• Runnable NumPy network (XOR) + VS Code / Visual Studio set-up | Basics |
+|  | [Lesson 1: PDF chatbot](11_AI-Agents/03_PDF-Chatbot-Own-Model-FirstLesson/) | • Downloaded model + RAG + LoRA, own GPT, MCP server, router<br>• Runnable `model_a/answer.py` | Lesson |
+|  | [Lesson 2: agents to multi-agent system](11_AI-Agents/04_PDF-Agents-To-MAS-SecondLesson/) | • Runnable tool-using agent<br>• Memory, MCP, orchestrator team, A2A, attacks | Lesson |
+|  | [LLM Engineering Path](11_AI-Agents/05_LLM-Engineering-Path/) | • How LLMs work: tokenization, embeddings, transformer, self-attention<br>• Training: pretraining, instruction tuning, fine-tuning, LoRA, QLoRA<br>• Serving: quantization, inference optimization, vLLM<br>• Apps: RAG, function calling, MCP, agentic workflows<br>• Shipping: evaluation, guardrails, production deployment | 19-step path |
+|  | [AI Agents From Zero](11_AI-Agents/06_AI-Agents-From-Zero/) | • [00 Python basics](11_AI-Agents/06_AI-Agents-From-Zero/00_python_basics/)<br>• [01 LLM basics](11_AI-Agents/06_AI-Agents-From-Zero/01_llm_basics/)<br>• [02 Fine-tuning](11_AI-Agents/06_AI-Agents-From-Zero/02_fine_tuning/)<br>• [03 First agent](11_AI-Agents/06_AI-Agents-From-Zero/03_first_agent/)<br>• [04 Agent memory](11_AI-Agents/06_AI-Agents-From-Zero/04_agent_memory/)<br>• [05 One attack](11_AI-Agents/06_AI-Agents-From-Zero/05_one_attack/)<br>• [06 Many attacks](11_AI-Agents/06_AI-Agents-From-Zero/06_many_attacks/)<br>• [07 Multi-agent system](11_AI-Agents/06_AI-Agents-From-Zero/07_multi_agent/)<br>• Slides (docs/) | Course |
+|  | [Simple MAS](11_AI-Agents/07_Simple%20MAS) | • Planner, Researcher, Writer, Reviewer<br>• A: demo mode · B: Claude API · C: local model | Project |
+|  | [Tiny LLM Agent](11_AI-Agents/08_Tiny_LLM_Agent/) | • TinyGPT in numpy, layer by layer<br>• CAN-bus attack detection agent | Project |
+|  | [Backprop Detection MAS](11_AI-Agents/09_Backprop_Detection_MAS/) | • 20 backprop-trained detector agents<br>• Coordinator voting on CAN-bus attacks | Project |
+|  | [MAS Consensus Attack Lab](11_AI-Agents/10_MAS-Consensus-Attack-Lab/) | • Single agent → consensus<br>• Byzantine attacks<br>• W-MSR defense, experiments | Project |
 |  | [AI certifications](11_AI-Agents/100_AI-Certifications/) | • Cloud, NVIDIA, Anthropic, security and offensive AI certs<br>• Fees, exam length, study hours | Guide |
 |  | [Reading list](11_AI-Agents/Basics.md) | • Transformer and GPT explainers<br>• Key papers | Notes |
 | [Cyberattacks](12_Cyberattacks/) | [Cyberattacks](12_Cyberattacks/) | • Attack types<br>• Automotive and AI attacks<br>• MITRE ATT&CK, TARA | Notes + diagram |
@@ -129,15 +130,16 @@ Knowledge-Nexus/
 ├── 09_ProgramC++/
 ├── 10_Coding-Rules/
 ├── 11_AI-Agents/
-│   ├── 01_AI-Basics-Neural-Networks/
-│   ├── 02_PDF-Chatbot-Own-Model-FirstLesson/
-│   ├── 03_PDF-Agents-To-MAS-SecondLesson/
-│   ├── 04_LLM-Engineering-Path/
-│   ├── 05_AI-Agents-From-Zero/
-│   ├── 06_Simple MAS/
-│   ├── 07_Tiny_LLM_Agent/
-│   ├── 08_Backprop_Detection_MAS/
-│   ├── 09_MAS-Consensus-Attack-Lab/
+│   ├── 01_Python-For-Beginners/
+│   ├── 02_AI-Basics-Neural-Networks/
+│   ├── 03_PDF-Chatbot-Own-Model-FirstLesson/
+│   ├── 04_PDF-Agents-To-MAS-SecondLesson/
+│   ├── 05_LLM-Engineering-Path/
+│   ├── 06_AI-Agents-From-Zero/
+│   ├── 07_Simple MAS/
+│   ├── 08_Tiny_LLM_Agent/
+│   ├── 09_Backprop_Detection_MAS/
+│   ├── 10_MAS-Consensus-Attack-Lab/
 │   └── 100_AI-Certifications/
 ├── 12_Cyberattacks/
 ├── 13_Ethical-Hacking-Lab/

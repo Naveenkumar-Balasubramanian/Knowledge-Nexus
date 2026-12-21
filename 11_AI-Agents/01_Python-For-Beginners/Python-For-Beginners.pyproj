@@ -1,0 +1,64 @@
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <!-- Visual Studio (Python development workload): File > Open > Project/Solution > this file.
+       To run another lesson: right-click it in Solution Explorer > Set as Startup File, then F5. -->
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{3a9e5d21-7c4b-4e88-a1f2-6b0d9c3e7f15}</ProjectGuid>
+    <ProjectHome>.</ProjectHome>
+    <StartupFile>lessons\l01_print_variables_types.py</StartupFile>
+    <SearchPath>.</SearchPath>
+    <WorkingDirectory>lessons</WorkingDirectory>
+    <OutputPath>.</OutputPath>
+    <Name>Python-For-Beginners</Name>
+    <RootNamespace>Python-For-Beginners</RootNamespace>
+    <TestFramework>pytest</TestFramework>
+    <UnitTestPattern>test*.py</UnitTestPattern>
+    <UnitTestRootDirectory>tests</UnitTestRootDirectory>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="lessons\l01_print_variables_types.py" />
+    <Compile Include="lessons\l02_numbers_operators.py" />
+    <Compile Include="lessons\l03_strings.py" />
+    <Compile Include="lessons\l04_input_conversion.py" />
+    <Compile Include="lessons\l05_if_else.py" />
+    <Compile Include="lessons\l06_loops.py" />
+    <Compile Include="lessons\l07_lists.py" />
+    <Compile Include="lessons\l08_tuples_sets.py" />
+    <Compile Include="lessons\l09_dictionaries.py" />
+    <Compile Include="lessons\l10_functions.py" />
+    <Compile Include="lessons\l11_comprehensions_lambda.py" />
+    <Compile Include="lessons\l12_modules_packages.py" />
+    <Compile Include="lessons\l13_files.py" />
+    <Compile Include="lessons\l14_errors_exceptions.py" />
+    <Compile Include="lessons\l15_classes_objects.py" />
+    <Compile Include="lessons\l16_inheritance.py" />
+    <Compile Include="lessons\l17_iterators_generators.py" />
+    <Compile Include="lessons\l18_decorators_context.py" />
+    <Compile Include="lessons\l19_dataclasses_typing.py" />
+    <Compile Include="lessons\l20_standard_library.py" />
+    <Compile Include="lessons\l21_testing.py" />
+    <Compile Include="lessons\l22_numpy_bridge_to_ai.py" />
+    <Compile Include="lessons\l23_mini_project.py" />
+    <Compile Include="tests\test_lessons.py" />
+    <Compile Include="make_visuals.py" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="lessons\" />
+    <Folder Include="tests\" />
+    <Folder Include="images\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="README.md" />
+    <Content Include="requirements.txt" />
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
+</Project>

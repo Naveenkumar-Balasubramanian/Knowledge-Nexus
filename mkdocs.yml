@@ -238,29 +238,30 @@ nav:
       - Tools: 10_Coding-Rules/Tools.md
   - AI Agents:
       - 11_AI-Agents/README.md
-      - '01 AI basics: project structure and neural networks': 11_AI-Agents/01_AI-Basics-Neural-Networks/README.md
-      - '02 Lesson 1: PDF chatbot with your own model': 11_AI-Agents/02_PDF-Chatbot-Own-Model-FirstLesson/README.md
-      - '03 Lesson 2: from agent to multi-agent system': 11_AI-Agents/03_PDF-Agents-To-MAS-SecondLesson/README.md
-      - '04 LLM Engineering Path': 11_AI-Agents/04_LLM-Engineering-Path/README.md
-      - '05 AI Agents From Zero':
-          - 11_AI-Agents/05_AI-Agents-From-Zero/README.md
-          - 00 Python basics: 11_AI-Agents/05_AI-Agents-From-Zero/00_python_basics/README.md
-          - 01 LLM basics: 11_AI-Agents/05_AI-Agents-From-Zero/01_llm_basics/README.md
-          - 02 Fine-tuning: 11_AI-Agents/05_AI-Agents-From-Zero/02_fine_tuning/README.md
-          - 03 First agent: 11_AI-Agents/05_AI-Agents-From-Zero/03_first_agent/README.md
-          - 04 Agent memory: 11_AI-Agents/05_AI-Agents-From-Zero/04_agent_memory/README.md
-          - 05 One attack: 11_AI-Agents/05_AI-Agents-From-Zero/05_one_attack/README.md
-          - 06 Many attacks: 11_AI-Agents/05_AI-Agents-From-Zero/06_many_attacks/README.md
-          - 07 Multi-agent system: 11_AI-Agents/05_AI-Agents-From-Zero/07_multi_agent/README.md
-      - '06 Simple MAS':
-          - 11_AI-Agents/06_Simple MAS/README.md
-          - How to run: 11_AI-Agents/06_Simple MAS/HOW_TO_RUN.md
-          - A Demo Mode: 11_AI-Agents/06_Simple MAS/A_Demo_Mode/README.md
-          - B Claude API: 11_AI-Agents/06_Simple MAS/B_Claude_API/README.md
-          - C Local Model: 11_AI-Agents/06_Simple MAS/C_Local_Model/README.md
-      - '07 Tiny LLM Agent': 11_AI-Agents/07_Tiny_LLM_Agent/README.md
-      - '08 Backprop Detection MAS': 11_AI-Agents/08_Backprop_Detection_MAS/README.md
-      - '09 MAS Consensus Attack Lab': 11_AI-Agents/09_MAS-Consensus-Attack-Lab/README.md
+      - '01 Python for beginners': 11_AI-Agents/01_Python-For-Beginners/README.md
+      - '02 AI basics: project structure and neural networks': 11_AI-Agents/02_AI-Basics-Neural-Networks/README.md
+      - '03 Lesson 1: PDF chatbot with your own model': 11_AI-Agents/03_PDF-Chatbot-Own-Model-FirstLesson/README.md
+      - '04 Lesson 2: from agent to multi-agent system': 11_AI-Agents/04_PDF-Agents-To-MAS-SecondLesson/README.md
+      - '05 LLM Engineering Path': 11_AI-Agents/05_LLM-Engineering-Path/README.md
+      - '06 AI Agents From Zero':
+          - 11_AI-Agents/06_AI-Agents-From-Zero/README.md
+          - 00 Python basics: 11_AI-Agents/06_AI-Agents-From-Zero/00_python_basics/README.md
+          - 01 LLM basics: 11_AI-Agents/06_AI-Agents-From-Zero/01_llm_basics/README.md
+          - 02 Fine-tuning: 11_AI-Agents/06_AI-Agents-From-Zero/02_fine_tuning/README.md
+          - 03 First agent: 11_AI-Agents/06_AI-Agents-From-Zero/03_first_agent/README.md
+          - 04 Agent memory: 11_AI-Agents/06_AI-Agents-From-Zero/04_agent_memory/README.md
+          - 05 One attack: 11_AI-Agents/06_AI-Agents-From-Zero/05_one_attack/README.md
+          - 06 Many attacks: 11_AI-Agents/06_AI-Agents-From-Zero/06_many_attacks/README.md
+          - 07 Multi-agent system: 11_AI-Agents/06_AI-Agents-From-Zero/07_multi_agent/README.md
+      - '07 Simple MAS':
+          - 11_AI-Agents/07_Simple MAS/README.md
+          - How to run: 11_AI-Agents/07_Simple MAS/HOW_TO_RUN.md
+          - A Demo Mode: 11_AI-Agents/07_Simple MAS/A_Demo_Mode/README.md
+          - B Claude API: 11_AI-Agents/07_Simple MAS/B_Claude_API/README.md
+          - C Local Model: 11_AI-Agents/07_Simple MAS/C_Local_Model/README.md
+      - '08 Tiny LLM Agent': 11_AI-Agents/08_Tiny_LLM_Agent/README.md
+      - '09 Backprop Detection MAS': 11_AI-Agents/09_Backprop_Detection_MAS/README.md
+      - '10 MAS Consensus Attack Lab': 11_AI-Agents/10_MAS-Consensus-Attack-Lab/README.md
       - '100 AI certifications incl. offensive (cost and hours)': 11_AI-Agents/100_AI-Certifications/README.md
       - Reading list: 11_AI-Agents/Basics.md
   - Cyberattacks: 12_Cyberattacks/README.md
