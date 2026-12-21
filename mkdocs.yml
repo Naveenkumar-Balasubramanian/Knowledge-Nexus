@@ -260,6 +260,7 @@ nav:
       - '06 Tiny LLM Agent': 11_AI-Agents/06_Tiny_LLM_Agent/README.md
       - '07 Backprop Detection MAS': 11_AI-Agents/07_Backprop_Detection_MAS/README.md
       - '08 MAS Consensus Attack Lab': 11_AI-Agents/08_MAS-Consensus-Attack-Lab/README.md
+      - '100 AI certifications (cost and hours)': 11_AI-Agents/100_AI-Certifications/README.md
       - Reading list: 11_AI-Agents/Basics.md
   - Cyberattacks: 12_Cyberattacks/README.md
   - Ethical Hacking Lab:

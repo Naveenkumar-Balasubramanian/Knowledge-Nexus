@@ -15,6 +15,7 @@ Large language models, agents built on them, multi-agent systems, and how they a
 | [06_Tiny_LLM_Agent](06_Tiny_LLM_Agent/) | A miniature GPT written in numpy, used as the brain of a CAN-bus attack detector | [README](06_Tiny_LLM_Agent/README.md) |
 | [07_Backprop_Detection_MAS](07_Backprop_Detection_MAS/) | 20 backprop-trained detector agents voting on CAN-bus attacks | [README](07_Backprop_Detection_MAS/README.md) |
 | [08_MAS-Consensus-Attack-Lab](08_MAS-Consensus-Attack-Lab/) | Distributed consensus under Byzantine attack, with the W-MSR defense | [README](08_MAS-Consensus-Attack-Lab/README.md) |
+| [100_AI-Certifications](100_AI-Certifications/) | All major AI certifications (AWS, Microsoft, Google, NVIDIA, Databricks, Oracle, Anthropic, CompTIA, ISACA, IAPP) with fees, exam length, study hours and a suggested path | [README](100_AI-Certifications/README.md) |
 
 Also here:
 
