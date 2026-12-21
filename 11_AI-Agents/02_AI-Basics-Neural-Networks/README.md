@@ -225,14 +225,16 @@ configurations) and [.vscode/settings.json](.vscode/settings.json) (uses a local
 
 ### C2. In Visual Studio 2022 / 2026 (Windows)
 
-1. In the **Visual Studio Installer**, add the **Python development** workload (Modify → Workloads).
+1. **Install the Python workload first (required).** **Visual Studio Installer** → **Modify** → tick **Python development** → **Modify**.
+   Without it, Visual Studio says *"The selected file cannot be opened as a solution or project"*.
 2. Choose one of two ways to open the code:
 
-   **Option A, project file (easiest):** **File → Open → Project/Solution…** → select
-   [AI-Basics-Neural-Networks.pyproj](AI-Basics-Neural-Networks.pyproj) in this folder.
+   **Option A, solution file (easiest):** **File → Open → Project/Solution…** → select
+   [AI-Basics-Neural-Networks.sln](AI-Basics-Neural-Networks.sln). Open the `.sln`, not the `.pyproj`.
 
    - It starts `nn_from_scratch.py` with `--explain`.
    - To change the arguments, go to **Project → Properties → Debug → Script Arguments**, for example `--hidden 1` or `--seed 0`.
+   - If the project shows *(incompatible)*, right-click it → **Install missing features**.
 
    **Option B, open folder:** **File → Open → Folder…** → choose this folder → in **Solution Explorer**, right-click
    `nn_from_scratch.py` → **Set as Startup Item**.

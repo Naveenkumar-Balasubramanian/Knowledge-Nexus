@@ -68,11 +68,18 @@ On Ubuntu, Python 3 is already installed; add the rest with `sudo apt install py
 
 ### Run the lessons in Visual Studio 2022 / 2026
 
-1. **Visual Studio Installer** → **Modify** → tick the **Python development** workload.
-2. **File → Open → Project/Solution…** → [Python-For-Beginners.pyproj](Python-For-Beginners.pyproj).
+1. **Install the Python workload first (required).** Open **Visual Studio Installer** → **Modify** on your Visual Studio → tick **Python development** → **Modify**, and wait for it to finish.
+   - Without this workload, Visual Studio shows *"The selected file cannot be opened as a solution or project"* for the `.pyproj` file.
+   - A sign that it's missing: Windows Explorer lists the file as plain *"PYPROJ File"*.
+2. **File → Open → Project/Solution…** → select **[Python-For-Beginners.sln](Python-For-Beginners.sln)**. Open the **`.sln`**, not the `.pyproj`.
+   - If the workload is still missing, the project shows as *(incompatible)*. Right-click it → **Install missing features**.
 3. **Solution Explorer** → right-click **Python Environments** → **Add Environment** → **Virtual environment** (requirements file: `requirements.txt`).
 4. To pick the lesson that **F5** runs, right-click it in Solution Explorer → **Set as Startup File**.
 5. Use breakpoints and **F10** (step), and watch the **Locals** window. **Test Explorer** runs the checks.
+
+**No project file needed (alternative):**
+1. **File → Open → Folder…** → choose `01_Python-For-Beginners`.
+2. Open any lesson, right-click it in Solution Explorer → **Set as Startup Item**, then press **F5**. This also needs the Python development workload.
 
 ### Or in a terminal
 
