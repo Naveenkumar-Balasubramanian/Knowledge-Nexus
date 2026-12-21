@@ -42,10 +42,10 @@ The QCS6490 is the Qualcomm IoT SoC on your Radxa Dragon Q6A. Its secure boot is
 
 ## Related
 
-- [Dragon Q6A secure boot and APDP](../../02_Development-Boards/Dragon-Q6A-QCS6490/Secure-Boot-and-APDP/)
-- [Dragon Q6A board page](../../02_Development-Boards/Dragon-Q6A-QCS6490/)
-- [SA8255 secure boot](../Qualcomm-SA8255-Secure-Boot/)
-- [All chips compared](../README.md#secure-boot-across-chips)
+- [Dragon Q6A secure boot and APDP](../../../02_Development-Boards/Dragon-Q6A-QCS6490/Secure-Boot-and-APDP/)
+- [Dragon Q6A board page](../../../02_Development-Boards/Dragon-Q6A-QCS6490/)
+- [SA8255 secure boot](../../Qualcomm-SA8255-Secure-Boot/)
+- [All chips compared](../../README.md#secure-boot-across-chips)
 
 ## References
 

@@ -43,7 +43,7 @@ The SA8775P is a high-end Qualcomm automotive SoC for cockpit and driver-assista
 
 ## Related
 
-- [QCS6490 secure boot](../Qualcomm-QCS6490-Secure-Boot/)
+- [QCS6490 secure boot](../Qualcomm-QCS6490/Secure-Boot/)
 - [NVIDIA Orin secure boot](../NVIDIA-Orin-Secure-Boot/)
 - [Root of trust and fuses](../Security-Concepts/Root-of-Trust.md)
 - [All chips compared](../README.md#secure-boot-across-chips)
