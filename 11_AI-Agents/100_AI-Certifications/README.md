@@ -52,7 +52,33 @@ Notes:
 | IAPP | Artificial Intelligence Governance Professional (AIGP) | Governance, law (EU AI Act), risk | 649 member / 799 non-member; retake 475 / 625 | check handbook | none | 40 to 80 | [S19] |
 | Cloud Security Alliance | Trusted AI Safety Expert (TAISE) | Training-led AI safety and governance | about 795 (training + exam) | training + exam | none | check page | [S16] |
 
-## 3. Course certificates (learning, not proctored exams)
+## 3. Offensive AI security: AI red teaming and LLM/agent pentesting
+
+Practical exams where you attack AI systems: prompt injection, jailbreaks, RAG and data poisoning,
+agent/MCP tool abuse, model extraction and evasion. ⛔ Practise only in the provider's labs or on
+systems you own or are authorised to test.
+
+| Provider | Certification | Fee (USD) | Exam | Course / study hours | Valid | Source |
+|---|---|---|---|---|---|---|
+| TryHackMe | ⭐ AI1 (AI Security) | 399, includes 1 free retake and 3 months Premium | 48-hour window, non-proctored, 13 hands-on scenarios; about 6 to 8 h of work | AI Security path; about 30 to 50 h (est.) | check page | [S22], [S23] |
+| The SecOps Group | Certified AI/ML Pentester (C-AI/MLPen) | base about £250 (about $330); frequent large discounts; India about ₹12,000 to 15,000 | practical CTF-style exam against several LLM apps | exam only, self-study; 15 to 30 h (est.) | check page | [S24], [S25] |
+| The SecOps Group | Certified Agentic AI Pentester (C-AgAIPen) | similar to C-AI/MLPen | practical, agentic and multi-agent attack surfaces | self-study; 20 to 40 h (est.) | check page | [S25] |
+| Learn Prompting | AI Red Teaming Professional (AIRTP+) | 299 exam only; 1,199 with on-demand course (2 attempts) | 24-hour hands-on exam: prompt injection, jailbreaking, defences | course optional; 20 to 40 h (est.) | check page | [S26] |
+| ⭐ Hack The Box | Certified Offensive AI Expert (HTB COAE) | path + voucher via subscription (Silver Annual about $490 to 550 includes a voucher); path alone about 970 cubes (about $194) | 7-day practical engagement on an AI-driven environment, plus a report | must finish the 12-module AI Red Teamer path (built with Google): 80 to 120 h (est.) | check page | [S27], [S28] |
+| Practical DevSecOps | ⭐ Certified AI Security Professional (CAISP) | list 1,099 (often discounted), includes 60 days of browser labs | 6-hour practical exam (5 challenges) + 24 h to submit a report | 50+ hands-on exercises; 40 to 60 h (est.) | lifetime | [S29] |
+| Practical DevSecOps | Certified MCP Security Expert (CMCPSE) / Agentic AI Security Expert (CAASE) | list 699 / 899 | 6-hour practical + report | 30+ exercises each; 30 to 50 h (est.) | lifetime | [S29] |
+| OffSec | OffSec AI Red Teamer (OSAI / OSAI+), course AI-300 | from 1,749 (one attempt); Learn One 2,749/year | 24-hour practical red-team exam against an AI-enabled enterprise | 65 h of content; most learners spend 50 to 100 h | check page | [S30] |
+| EC-Council | Certified Offensive AI Security Professional (COASP), exam 312-52 | through training partners; varies by region | 6 hours, 70 questions (65 multiple choice + 5 practical) | partner training | check page | [S31] |
+| SANS / GIAC | GIAC AI Penetration Tester (GAIPT), course SEC536 | GIAC exams typically 949 to 999; SEC536 course thousands of USD. GAIPT general sale from 9 Feb 2027 | proctored, multiple choice + CyberLive labs | SEC536: 15 hands-on labs | 4 years (GIAC standard) | [S32], [S33] |
+| SANS / GIAC | GIAC AI Platform Security (GAIPS), course SEC545 (defensive counterpart) | 999 exam; retake 899 | 2 hours, multiple choice + CyberLive | SEC545 | 4 years | [S33] |
+
+Which one first?
+
+- **Cheapest hands-on start:** TryHackMe AI1, or C-AI/MLPen when it is on discount.
+- **Best match for your MAS-security research:** C-AgAIPen or CAASE / CMCPSE (agents and MCP), then HTB COAE (deep adversarial ML, built with Google).
+- **Strongest CV signal for consulting and red-team jobs:** OffSec OSAI+ or GIAC GAIPT, usually employer-funded.
+
+## 4. Course certificates (learning, not proctored exams)
 
 These give a certificate of completion. Good for learning; employers weigh them less than proctored exams.
 
@@ -67,7 +93,7 @@ These give a certificate of completion. Good for learning; employers weigh them 
 | NVIDIA DLI self-paced courses | NVIDIA | from about $30; many aligned courses about $90 | 6 to 8 h each | [S21] |
 | AWS Skill Builder exam prep (AIF-C01) | AWS | free tier; subscription for labs | about 10 to 20 h | [S1] |
 
-## 4. A suggested path for you
+## 5. A suggested path for you
 
 ```mermaid
 flowchart LR
@@ -76,6 +102,7 @@ flowchart LR
   C --> D{"Hold CISM or CISSP?"}
   D -- "yes" --> E["ISACA AAISM<br/>($459-599)"]
   D -- "no" --> F["IAPP AIGP<br/>($649-799)"]
+  C --> H["Offensive track: TryHackMe AI1 →<br/>CAISP or C-AgAIPen →<br/>HTB COAE or OffSec OSAI+"]
   B --> G["Builder track: Microsoft AI-103,<br/>NVIDIA NCP-AAI (agentic),<br/>or Claude Developer if your employer is a partner"]
 ```
 
@@ -84,7 +111,8 @@ flowchart LR
 | Show AI basics quickly | AIF-C01 or AI-901 | 99 to 100 | 20 to 30 h |
 | LLM + agents engineer | NCA-GENL → AI-103 or NCP-AAI | 290 to 325 | 60 to 140 h |
 | AI security (matches the PhD) | SecAI+ → AAISM (with CISM/CISSP) or AIGP | 818 to 1,158 | 80 to 140 h |
-| All of the ⭐ ones | AIF-C01, AI-103, NCA-GENL, SecAI+, AAISM | about 1,350 to 1,500 | 160 to 270 h |
+| AI red teaming / offensive | AI1 → CAISP (or C-AgAIPen) → HTB COAE (or OSAI+) | about 1,300 to 3,300 | 150 to 230 h |
+| All of the ⭐ defensive/builder ones | AIF-C01, AI-103, NCA-GENL, SecAI+, AAISM | about 1,350 to 1,500 | 160 to 270 h |
 
 Money-saving tips:
 
@@ -120,3 +148,15 @@ Checked December 2026. Confirm on these pages before booking.
 | S19 | IAPP AIGP exam store and candidate handbook: https://store.iapp.org/aigp-exam/ · https://iapp.org/certify/aigp-candidate-handbook |
 | S20 | Coursera: Generative AI with LLMs https://www.coursera.org/learn/generative-ai-with-llms · course comparison with hours: https://www.dataquest.io/blog/best-generative-ai-courses |
 | S21 | NVIDIA Deep Learning Institute: https://www.nvidia.com/en-us/training/ |
+| S22 | TryHackMe AI1 exam guide: https://help.tryhackme.com/en/articles/15301082-ai1-exam-guide |
+| S23 | TryHackMe, GIAC and TryHackMe certifications (AI1 price $399, bundles): https://tryhackme.com/resources/blog/giac-tryhackme-certifications-teams |
+| S24 | C-AI/MLPen review with base price: https://infosecwriteups.com/certified-ai-ml-pentester-c-ai-mlpen-review-f465bcdef8ef · The SecOps Group: https://secops.group/ |
+| S25 | AI pentesting certifications in India 2026 (C-AI/MLPen, C-AgAIPen INR ranges): https://www.macksofytrainings.com/ai-penetration-testing-certifications-india-2026/ |
+| S26 | Learn Prompting AIRTP+: https://learnprompting.org/certificates/ai-red-teaming-associate-certification |
+| S27 | Hack The Box, HTB COAE announcement and changelog: https://www.hackthebox.com/blog/htb-coae-announcement · https://roadmap.hackthebox.com/changelog/introducing-the-new-htb-certified-offensive-ai-expert-htb-coae |
+| S28 | HTB Academy pricing 2026: https://www.hackthebox.com/blog/new-academy-pricing · path cost review: https://ch3ngo.github.io/posts/ai_red_teaming_htb/ |
+| S29 | Practical DevSecOps AI security learning path and prices: https://www.practical-devsecops.com/ai-security-learning-path/ |
+| S30 | OffSec AI-300 / OSAI: https://offsec.com/courses/ai-300 |
+| S31 | EC-Council COASP: https://www.eccouncil.org/certified-offensive-ai-security-professional-coasp/ |
+| S32 | GIAC GAIPT: https://www.giac.org/certifications/offensive-ai-penetration-tester-gaipt · SANS: https://www.sans.org/cyber-security-certifications/offensive-ai-penetration-tester-gaipt |
+| S33 | GIAC pricing: https://www.giac.org/certifications/pricing |
