@@ -259,7 +259,8 @@ nav:
       - Backprop Detection MAS: 11_AI-Agents/Backprop_Detection_MAS/README.md
       - MAS Consensus Attack Lab: 11_AI-Agents/MAS-Consensus-Attack-Lab/README.md
       - Reading list: 11_AI-Agents/Basics.md
-      - PDF chatbot with your own model: 11_AI-Agents/PDF-Chatbot-Own-Model/README.md
+      - 'Lesson 1: PDF chatbot with your own model': 11_AI-Agents/PDF-Chatbot-Own-Model-FirstLesson/README.md
+      - 'Lesson 2: from agent to multi-agent system': 11_AI-Agents/PDF-Agents-To-MAS-SecondLesson/README.md
   - Cyberattacks: 12_Cyberattacks/README.md
   - Ethical Hacking Lab:
       - 13_Ethical-Hacking-Lab/README.md

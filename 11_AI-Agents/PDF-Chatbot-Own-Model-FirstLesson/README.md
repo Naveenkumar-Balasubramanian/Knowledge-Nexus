@@ -1,4 +1,4 @@
-# PDF chatbot with your own model: download-and-train, build-from-scratch, and MCP
+# Lesson 1. PDF chatbot with your own model: download-and-train, build-from-scratch, and MCP
 
 > [!WARNING]
 > **Heads-up: how this content was made.** This page was written **with the help of Claude** (Anthropic's AI assistant). It is a **step list only**: you write and test the code yourself. Library and model names change quickly, so check each tool's current docs before you pin a version.
@@ -42,7 +42,7 @@ small models. Fine-tuning A is faster on a free cloud GPU (Colab or Kaggle); the
 ## Phase 0. Set up the project (half a day)
 
 1. In the Ubuntu VM, install Python 3.11+, `git`, and `uv` (or `venv` + `pip`).
-2. Create this folder layout inside `11_AI-Agents/PDF-Chatbot-Own-Model/`:
+2. Create this folder layout inside `11_AI-Agents/PDF-Chatbot-Own-Model-FirstLesson/`:
 
    | Folder | Holds |
    |---|---|
@@ -184,6 +184,10 @@ Follow your [Tiny_LLM_Agent](../Tiny_LLM_Agent/) and [LLM-Engineering-Path](../L
 | 4 | Phase 3b | A1 recorded and compared with A0 |
 | 5 | Phase 4 | your own GPT trains, generates, and is scored as B |
 | 6 | Phase 6 (smart router) + 8 | auto-routing works; injection tests pass |
+
+## Next lesson
+
+[Lesson 2: from the PDF chatbot to agents and a multi-agent system](../PDF-Agents-To-MAS-SecondLesson/README.md)
 
 ## References
 
