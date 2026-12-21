@@ -13,6 +13,8 @@ The QCS6490 is the Qualcomm IoT SoC on the Radxa Dragon Q6A. Its security featur
 |---|---|---|
 | [Secure-Boot](Secure-Boot/README.md) | Chain of trust, key generation, signing, fuse blower image ⛔ | ✅ |
 | [Firmware-and-Boot](Firmware-and-Boot/README.md) | Flash the firmware (EDL), read the boot log over UART, what you can build yourself, how the boot moves from ROM/internal SRAM to DDR, with a log-timeline script | ✅ |
+| [GlobalPlatform-TEE](GlobalPlatform-TEE/README.md) | GP TEE spec family and who implements it, how to write a client app and trusted app from scratch, QTEE mapping, and a QEMU lab with a non-trusted CA, a trusted-client TA and a service TA (29 checks pass) | ✅ |
+| [Storage-Benchmark](Storage-Benchmark/README.md) | Same fio tests on NVMe, UFS, microSD and USB, with link checks and a results table | ✅ scripts, results to fill |
 
 ## All security features of the QCS6490 and what you can test on the Dragon Q6A
 
@@ -35,7 +37,7 @@ The QCS6490 is the Qualcomm IoT SoC on the Radxa Dragon Q6A. Its security featur
 |---|---|---|---|---|---|---|
 | B1 | **Qualcomm TEE (QTEE)** | TrustZone OS: hardware-protected memory, secure PIL, fuse management, sandboxed trusted applications | `ls /dev/tee0`, `dmesg \| grep -i qcomtee`; XBL log shows `QSEE Image Load` | Both (driver) / QLI (services) | 🌐 | ✅ |
 | B2 | **QCOMTEE driver + Mink IPC** | Mainline Linux TEE driver; objects invoked through SMC (`QCOM_SCM_SMCINVOKE_*`); user space via `libqcomtee` (quic-teec) | Build/run the open-source `quic-teec` client tests against `/dev/tee0` | Both | 🌐 kernel + GitHub | ✅ |
-| B3 | **QTEE trusted applications (TAs) + GlobalPlatform client API** | Your own secure-world apps, called from Linux client apps | Running Qualcomm-provided TAs (e.g. via PKCS#11) is possible on QLI; **developing your own TAs needs the licensed addendum** | QLI | 🔒 for TA development | ✅ |
+| B3 | **QTEE trusted applications (TAs) + GlobalPlatform client API** | Your own secure-world apps, called from Linux client apps | Running Qualcomm-provided TAs (e.g. via PKCS#11) is possible on QLI; **developing your own TAs needs the licensed addendum**. Learn the same GP API with OP-TEE in QEMU: [GlobalPlatform-TEE](GlobalPlatform-TEE/README.md) | QLI | 🔒 for TA development | ✅ |
 | B4 | **PKCS#11 key management** | `libckqteec` keeps keys inside the TEE | Generate a key, try to export it (must fail) | QLI (UFS) | 🌐 | ✅ |
 | B5 | **Secure File System (SFS)** | Per-TA encryption + HMAC keys, anti-rollback | Check SFS files on disk are ciphertext | QLI (UFS) | 🌐 | ✅ |
 | B6 | **RPMB** | Replay-protected storage, only accessed from QTEE; key provisioned once | Status only (`rpmb_client -p`, option 2) | QLI (UFS/eMMC) | 🌐 | ✅ status · ⛔ provisioning |
