@@ -3,7 +3,7 @@
 > [!WARNING]
 > **Heads-up: how this content was made.** This page was researched and written **with the help of Claude** (Anthropic's AI assistant) in **December 2026**. Statements from vendors, law firms and other organisations are **paraphrased**, not quoted; follow the links for their exact words. It is not legal advice. The Commission guidance is non-binding, and courts and market-surveillance authorities have the final say.
 
-[← CRA checklist](README.md) · Background: [20_Regulatory/CRA](../../20_Regulatory/CRA/README.md)
+[← CRA](README.md) · [CRA checklist](03-Checklist.md) · [What to implement](01-Implementation.md)
 
 ## 1. The challenges at a glance
 

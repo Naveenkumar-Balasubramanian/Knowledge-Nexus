@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Regenerate CRA-Checklist.csv from the checklist in README.md (run after editing README.md)."""
+"""Regenerate CRA-Checklist.csv from the checklist in 03-Checklist.md (run after editing it)."""
 import csv
 import re
 from pathlib import Path
@@ -7,7 +7,7 @@ from pathlib import Path
 here = Path(__file__).resolve().parent
 section = ""
 rows = []
-for line in (here / "README.md").read_text(encoding="utf-8").splitlines():
+for line in (here / "03-Checklist.md").read_text(encoding="utf-8").splitlines():
     h = re.match(r"^## (\d+)\. (.+)", line)
     if h:
         section = f"{h.group(1)} {h.group(2)}".replace("**", "")

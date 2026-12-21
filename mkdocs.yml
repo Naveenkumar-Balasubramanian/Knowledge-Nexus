@@ -290,16 +290,15 @@ nav:
       - Real-world attacks: 18_SoC-Hardware-Attacks/02-Real-World-Attacks.md
       - Papers and study path: 18_SoC-Hardware-Attacks/03-Papers-and-Study.md
       - Countermeasures and lab: 18_SoC-Hardware-Attacks/04-Countermeasures-and-Lab.md
-  - Standards:
-      - 19_Standards/README.md
-      - CRA checklist: 19_Standards/CRA/README.md
-      - "CRA: 8 key challenges and industry views": 19_Standards/CRA/01-Key-Challenges-Industry-View.md
+  - Standards: 19_Standards/README.md
   - Regulatory:
       - 20_Regulatory/README.md
       - CRA (Cyber Resilience Act):
           - 20_Regulatory/CRA/README.md
           - What you need to implement: 20_Regulatory/CRA/01-Implementation.md
           - FAQ: 20_Regulatory/CRA/02-FAQ.md
+          - Checklist: 20_Regulatory/CRA/03-Checklist.md
+          - 8 key challenges and industry views: 20_Regulatory/CRA/04-Key-Challenges-Industry-View.md
       - RED Delegated Act: 20_Regulatory/RED-DA/README.md
   - AUTOSAR Stack:
       - 21_AUTOSAR-Stack/README.md
