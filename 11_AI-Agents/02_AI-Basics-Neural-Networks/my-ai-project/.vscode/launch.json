@@ -1,0 +1,12 @@
+{
+    // Run and Debug (Ctrl+Shift+D): pick a step, press F5.
+    "version": "0.2.0",
+    "configurations": [
+        { "name": "1. data (download, clean, split)", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/run.py", "args": ["data"], "cwd": "${workspaceFolder}", "console": "integratedTerminal" },
+        { "name": "2. train", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/run.py", "args": ["train"], "cwd": "${workspaceFolder}", "console": "integratedTerminal" },
+        { "name": "3. evaluate", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/run.py", "args": ["evaluate"], "cwd": "${workspaceFolder}", "console": "integratedTerminal" },
+        { "name": "4. predict (hot engine, low oil)", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/run.py", "args": ["predict", "--engine_temp_c", "118", "--oil_pressure_bar", "1.8", "--vibration_g", "2.4"], "cwd": "${workspaceFolder}", "console": "integratedTerminal" },
+        { "name": "All steps", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/run.py", "args": ["all"], "cwd": "${workspaceFolder}", "console": "integratedTerminal" },
+        { "name": "Tests (pytest)", "type": "debugpy", "request": "launch", "module": "pytest", "args": ["-q"], "cwd": "${workspaceFolder}", "console": "integratedTerminal" }
+    ]
+}

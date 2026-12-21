@@ -1,0 +1,6 @@
+# requirements.txt - exact library versions, so the project runs the same on every machine.
+# Install:  pip install -r requirements.txt
+numpy==2.5.3        # arrays and maths (the model is written in plain NumPy)
+PyYAML==6.0.3       # reads configs/train.yaml
+matplotlib==3.11.2  # draws the loss curve and confusion matrix
+pytest==9.1.1       # runs the tests in tests/

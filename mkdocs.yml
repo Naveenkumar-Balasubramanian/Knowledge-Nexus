@@ -239,7 +239,9 @@ nav:
   - AI Agents:
       - 11_AI-Agents/README.md
       - '01 Python for beginners': 11_AI-Agents/01_Python-For-Beginners/README.md
-      - '02 AI basics: project structure and neural networks': 11_AI-Agents/02_AI-Basics-Neural-Networks/README.md
+      - '02 AI basics':
+          - 11_AI-Agents/02_AI-Basics-Neural-Networks/README.md
+          - 'Example project (every file explained)': 11_AI-Agents/02_AI-Basics-Neural-Networks/my-ai-project/README.md
       - '03 Lesson 1: PDF chatbot with your own model': 11_AI-Agents/03_PDF-Chatbot-Own-Model-FirstLesson/README.md
       - '04 Lesson 2: from agent to multi-agent system': 11_AI-Agents/04_PDF-Agents-To-MAS-SecondLesson/README.md
       - '05 LLM Engineering Path': 11_AI-Agents/05_LLM-Engineering-Path/README.md

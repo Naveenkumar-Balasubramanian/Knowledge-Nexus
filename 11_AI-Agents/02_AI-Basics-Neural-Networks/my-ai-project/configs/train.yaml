@@ -1,0 +1,56 @@
+# configs/train.yaml - EVERY number the project uses lives here, nowhere else in the code.
+# Change a value here, run again, and the result is logged with this config: that is reproducibility.
+
+project:
+  name: ecu-fault-predictor       # used in file names and logs
+  seed: 42                        # random seed: same seed + same config = same result
+
+paths:                            # all paths are relative to the project folder
+  raw: data/raw/sensor_readings.csv            # original data, never edited
+  interim: data/interim/sensor_clean.csv       # after cleaning (missing values, outliers removed)
+  processed_dir: data/processed                # train.csv / val.csv / test.csv
+  model: models/model.npz                      # trained weights + scaler
+  history: reports/train_history.csv           # loss per epoch
+  metrics: reports/metrics.json                # final test metrics
+  figures: reports/figures                     # loss curve, confusion matrix
+
+data:
+  n_samples: 2000                 # how many rows the simulated "download" creates
+  target: fault                   # the column we want to predict (0 = OK, 1 = fault)
+  features:                       # input columns the model sees
+    - engine_temp_c
+    - rpm
+    - vibration_g
+    - battery_v
+    - oil_pressure_bar
+  valid_ranges:                   # rows outside these physical limits are sensor errors -> dropped
+    engine_temp_c: [-40, 150]
+    rpm: [0, 8000]
+    vibration_g: [0, 10]
+    battery_v: [8, 16]
+    oil_pressure_bar: [0, 8]
+  split:                          # fractions must add up to 1.0
+    train: 0.70                   # used to learn the weights
+    val: 0.15                     # used to pick hyper-parameters and stop training early
+    test: 0.15                    # used ONCE at the end to report the real score
+  stratify: true                  # keep the same fault ratio in every split
+
+features:
+  scaling: standard               # standard = (x - mean) / std, computed on TRAIN only
+  add_ratio_feature: true         # engineered feature: temp per 1000 rpm
+
+model:
+  hidden_units: 16                # neurons in the hidden layer
+  activation: relu                # relu or tanh
+  init_scale: 0.5                 # size of the random starting weights
+
+train:
+  epochs: 200                     # maximum passes over the training data
+  batch_size: 64                  # rows per gradient step
+  learning_rate: 0.05             # step size of gradient descent
+  l2: 0.0001                      # weight decay (regularisation) against overfitting
+  early_stopping_patience: 20     # stop if validation loss hasn't improved for this many epochs
+  log_every: 20                   # print progress every N epochs
+
+evaluate:
+  threshold: 0.5                  # probability above this = predict "fault"

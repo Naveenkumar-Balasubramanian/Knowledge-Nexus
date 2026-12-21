@@ -60,6 +60,8 @@ my-ai-project/
 └── Makefile               make data / make train / make eval / make test
 ```
 
+**See it filled in and running:** [my-ai-project/](my-ai-project/README.md) is this exact layout as a small runnable project (ECU fault prediction with NumPy), with a table explaining every file and every value in it.
+
 | Rule | Why |
 |---|---|
 | Never edit `data/raw/` | you can always rebuild everything from it |

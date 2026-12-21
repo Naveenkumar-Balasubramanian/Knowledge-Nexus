@@ -1,0 +1,13 @@
+# Data and trained models are outputs, not source code: never commit them.
+data/raw/*
+data/interim/*
+data/processed/*
+models/*
+reports/figures/*
+reports/*.csv
+reports/*.json
+!**/.gitkeep
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
