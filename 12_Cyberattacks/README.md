@@ -58,7 +58,7 @@ A map of attack types, how they are described (frameworks and scoring), and how 
 - [Ethical Hacking Lab](../13_Ethical-Hacking-Lab/): exploitation and IoT research guides.
 - [Home Lab guide 5](../01_Home-Lab/05-CAN-and-Automotive-Network.md): CAN replay/flooding, the weak 0x27 bypass and its fixes, network attacks on the lab subnet.
 - [Cryptography labs](../06_Cryptography/labs/): padding oracle, nonce reuse, length extension, ECDSA key recovery.
-- [MAS Consensus Attack Lab](../11_AI-Agents/MAS-Consensus-Attack-Lab/): Byzantine attacks on multi-agent systems.
+- [MAS Consensus Attack Lab](../11_AI-Agents/08_MAS-Consensus-Attack-Lab/): Byzantine attacks on multi-agent systems.
 
 ## References
 

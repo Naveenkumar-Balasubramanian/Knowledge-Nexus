@@ -58,12 +58,12 @@ Two Raspberry Pi 4 Model B boards (QNX, and hardened Linux + CAN/UDS tester), OP
 | [ProgramC](08_ProgramC/) | [ProgramC](08_ProgramC/) | • 26 topics: basics, types, operators, control flow, functions, arrays, pointers, strings<br>• Structs/unions, dynamic memory, scope/linkage, preprocessor, file I/O<br>• Linked list, stack/queue, sorting/searching, bit manipulation<br>• Error handling, secure coding (CWE/CERT), embedded C, C11/C17<br>• Standards: C89, C99, C11, C17, C23 (each buildable alone)<br>• Visual Studio solution + CMake; 145 self-checks | Course |
 | [ProgramC++](09_ProgramC++/) | [ProgramC++](09_ProgramC++/) | • 26 topics: basics, lambdas, classes, rule of 0/3/5, operators, polymorphism, templates/concepts<br>• STL containers, algorithms/ranges, strings/std::format, smart pointers/RAII, exceptions<br>• Move semantics, optional/variant, concurrency, filesystem, casts/constexpr, design patterns<br>• chrono/random, C++20, embedded and secure C++<br>• Standards: C++11, 14, 17, 20, 23 (each buildable alone)<br>• Visual Studio solution + CMake; 145 self-checks | Course |
 | [Coding Rules](10_Coding-Rules/) | [MISRA and CERT](10_Coding-Rules/) | • [MISRA C:2012/2023](10_Coding-Rules/MISRA-C.md): rule groups, deviations<br>• [CERT C](10_Coding-Rules/CERT-C.md): top security rules with fixes<br>• [C++ rules](10_Coding-Rules/CPP-Rules.md): MISRA C++:2023, AUTOSAR C++14, CERT C++<br>• [Secure coding guidelines](10_Coding-Rules/Secure-Coding-Guidelines.md): crypto, secrets, firmware rules + review checklist<br>• [MISRA vs CERT vs secure coding](10_Coding-Rules/MISRA-vs-CERT-vs-Secure-Coding.md): how they differ<br>• [Tools](10_Coding-Rules/Tools.md): cppcheck MISRA add-on, clang-tidy CERT, VS Code Analysis<br>• Compliant vs non-compliant code + real tool output | Guide + code |
-| [AI Agents](11_AI-Agents/) | [AI Agents From Zero](11_AI-Agents/AI-Agents-From-Zero/) | • [00 Python basics](11_AI-Agents/AI-Agents-From-Zero/00_python_basics/)<br>• [01 LLM basics](11_AI-Agents/AI-Agents-From-Zero/01_llm_basics/)<br>• [02 Fine-tuning](11_AI-Agents/AI-Agents-From-Zero/02_fine_tuning/)<br>• [03 First agent](11_AI-Agents/AI-Agents-From-Zero/03_first_agent/)<br>• [04 Agent memory](11_AI-Agents/AI-Agents-From-Zero/04_agent_memory/)<br>• [05 One attack](11_AI-Agents/AI-Agents-From-Zero/05_one_attack/)<br>• [06 Many attacks](11_AI-Agents/AI-Agents-From-Zero/06_many_attacks/)<br>• [07 Multi-agent system](11_AI-Agents/AI-Agents-From-Zero/07_multi_agent/)<br>• Slides (docs/) | Course |
-|  | [LLM Engineering Path](11_AI-Agents/LLM-Engineering-Path/) | • How LLMs work: tokenization, embeddings, transformer, self-attention<br>• Training: pretraining, instruction tuning, fine-tuning, LoRA, QLoRA<br>• Serving: quantization, inference optimization, vLLM<br>• Apps: RAG, function calling, MCP, agentic workflows<br>• Shipping: evaluation, guardrails, production deployment | 19-step path |
-|  | [Simple MAS](11_AI-Agents/Simple%20MAS) | • Planner, Researcher, Writer, Reviewer<br>• A: demo mode · B: Claude API · C: local model | Project |
-|  | [Tiny LLM Agent](11_AI-Agents/Tiny_LLM_Agent/) | • TinyGPT in numpy, layer by layer<br>• CAN-bus attack detection agent | Project |
-|  | [Backprop Detection MAS](11_AI-Agents/Backprop_Detection_MAS/) | • 20 backprop-trained detector agents<br>• Coordinator voting on CAN-bus attacks | Project |
-|  | [MAS Consensus Attack Lab](11_AI-Agents/MAS-Consensus-Attack-Lab/) | • Single agent → consensus<br>• Byzantine attacks<br>• W-MSR defense, experiments | Project |
+| [AI Agents](11_AI-Agents/) | [AI Agents From Zero](11_AI-Agents/04_AI-Agents-From-Zero/) | • [00 Python basics](11_AI-Agents/04_AI-Agents-From-Zero/00_python_basics/)<br>• [01 LLM basics](11_AI-Agents/04_AI-Agents-From-Zero/01_llm_basics/)<br>• [02 Fine-tuning](11_AI-Agents/04_AI-Agents-From-Zero/02_fine_tuning/)<br>• [03 First agent](11_AI-Agents/04_AI-Agents-From-Zero/03_first_agent/)<br>• [04 Agent memory](11_AI-Agents/04_AI-Agents-From-Zero/04_agent_memory/)<br>• [05 One attack](11_AI-Agents/04_AI-Agents-From-Zero/05_one_attack/)<br>• [06 Many attacks](11_AI-Agents/04_AI-Agents-From-Zero/06_many_attacks/)<br>• [07 Multi-agent system](11_AI-Agents/04_AI-Agents-From-Zero/07_multi_agent/)<br>• Slides (docs/) | Course |
+|  | [LLM Engineering Path](11_AI-Agents/03_LLM-Engineering-Path/) | • How LLMs work: tokenization, embeddings, transformer, self-attention<br>• Training: pretraining, instruction tuning, fine-tuning, LoRA, QLoRA<br>• Serving: quantization, inference optimization, vLLM<br>• Apps: RAG, function calling, MCP, agentic workflows<br>• Shipping: evaluation, guardrails, production deployment | 19-step path |
+|  | [05_Simple MAS](11_AI-Agents/05_Simple%20MAS) | • Planner, Researcher, Writer, Reviewer<br>• A: demo mode · B: Claude API · C: local model | Project |
+|  | [Tiny LLM Agent](11_AI-Agents/06_Tiny_LLM_Agent/) | • TinyGPT in numpy, layer by layer<br>• CAN-bus attack detection agent | Project |
+|  | [Backprop Detection MAS](11_AI-Agents/07_Backprop_Detection_MAS/) | • 20 backprop-trained detector agents<br>• Coordinator voting on CAN-bus attacks | Project |
+|  | [MAS Consensus Attack Lab](11_AI-Agents/08_MAS-Consensus-Attack-Lab/) | • Single agent → consensus<br>• Byzantine attacks<br>• W-MSR defense, experiments | Project |
 |  | [Reading list](11_AI-Agents/Basics.md) | • Transformer and GPT explainers<br>• Key papers | Notes |
 | [Cyberattacks](12_Cyberattacks/) | [Cyberattacks](12_Cyberattacks/) | • Attack types<br>• Automotive and AI attacks<br>• MITRE ATT&CK, TARA | Notes + diagram |
 | [Ethical Hacking Lab](13_Ethical-Hacking-Lab/) | [Ethical Hacking Lab](13_Ethical-Hacking-Lab/) | • Methodology and legal boundaries<br>• [Exploitation](13_Ethical-Hacking-Lab/EXPLOITATION.md)<br>• [IoT security research guide](13_Ethical-Hacking-Lab/IoT_Security_Research_Guide.md) | Guide |
@@ -125,12 +125,12 @@ Knowledge-Nexus/
 ├── 09_ProgramC++/
 ├── 10_Coding-Rules/
 ├── 11_AI-Agents/
-│   ├── AI-Agents-From-Zero/
-│   ├── LLM-Engineering-Path/
-│   ├── Simple MAS/
-│   ├── Tiny_LLM_Agent/
-│   ├── Backprop_Detection_MAS/
-│   └── MAS-Consensus-Attack-Lab/
+│   ├── 04_AI-Agents-From-Zero/
+│   ├── 03_LLM-Engineering-Path/
+│   ├── 05_Simple MAS/
+│   ├── 06_Tiny_LLM_Agent/
+│   ├── 07_Backprop_Detection_MAS/
+│   └── 08_MAS-Consensus-Attack-Lab/
 ├── 12_Cyberattacks/
 ├── 13_Ethical-Hacking-Lab/
 ├── 14_New-Trends/
