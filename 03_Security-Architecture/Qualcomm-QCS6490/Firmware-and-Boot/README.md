@@ -143,7 +143,56 @@ Rules:
 - From a running Radxa OS you can also update the firmware with `rsetup`, or with `edl-ng --hostdev-as-target /dev/mtd0 …` (Radxa docs).
 - Keep a copy of the exact zip you flashed: it is your rollback.
 
-### 4.3 Flash an OS image (for completeness)
+### 4.3 Where PBL, XBL, XBL config, SHRM, AOP, QTEE, devcfg, CPUCP and the hypervisor come from
+
+**Short answer:** you don't build or collect them one by one. **Radxa's firmware snapshot (`flat_build` zip) already contains all of them**, built and configured for the Dragon Q6A, and `edl-ng` writes them into the SPI NOR. PBL is the only one you never get: it is in the SoC's ROM.
+
+| Boot stage | File in Radxa's `flat_build/spinor/dragon-q6a/` | Partition label | Where it really comes from | Can you replace it? |
+|---|---|---|---|---|
+| **PBL** | none | none | Boot ROM inside the QCS6490 | ❌ never |
+| **XBL** | `xbl.elf` | `XBL` | Qualcomm binary, Radxa build | ❌ (only re-sign for secure boot) |
+| **XBL config** | `xbl_config.elf` | `XBL_CONFIG` | Qualcomm binary + **board-specific** config (PMIC, clocks, DDR) | ❌ |
+| **SHRM** | `shrm.elf` | `SHRM` | Qualcomm binary (DDR / shared-resource manager) | ❌ |
+| **AOP** | `aop.mbn` | `AOP` | Qualcomm binary (always-on processor) | ❌ |
+| **QTEE (TrustZone)** | `tz.mbn` | `TZ` | Qualcomm binary | ❌ |
+| **devcfg** | `devcfg.mbn` | `DEVCFG` | Qualcomm binary (QTEE device configuration) | ❌ |
+| **CPUCP** | `cpucp.elf` | `CPUCP` | Qualcomm binary (CPU control processor) | ❌ |
+| **Hypervisor** | `hypvm.mbn` | `HYP` | Qualcomm binary | ❌ |
+| QUP firmware | `qupv3fw.elf` | `QUP` | Qualcomm binary (UART/SPI/I2C engines) | ❌ |
+| **UEFI** | `uefi.elf` (+ `imagefv.elf`) | `UEFI`, `ImageFv` | Radxa-modified EDK II build | ⚠️ U-Boot instead (section 5.2) |
+| DDR training data | (written by XBL) | `ddr` | Created on the board at first boot | Erase to force retraining |
+| UEFI variables | – | `VarStore` | UEFI writes it (boot entries, secure-boot keys) | Erase to reset UEFI settings |
+| Board identity | `smbios.bin`, `Fat12.bin` | `SMBIOS`, `PLAT` | Radxa | ❌ |
+| Firehose programmer | `prog_firehose_ddr.elf` | (not flashed) | Signed loader that PBL runs in EDL to write the flash | ❌ |
+
+File and label names are taken from Radxa's documented flashing logs; check the `rawprogram0.xml` of your snapshot, since names can change between releases.
+
+**Steps to get and boot them:**
+
+1. Download the firmware snapshot only from Radxa's [download page](https://docs.radxa.com/en/dragon/q6a/download) or the official [firmware snapshot thread](https://forum.radxa.com/t/radxa-dragon-q6a-firmware-snapshot/28886). Match it to your OS (Ubuntu 24.04 → 260120, Ubuntu 26.04 → 260916). Avoid third-party mirrors: on an unfused board, whatever you flash becomes your chain of trust.
+2. Unzip and look inside before flashing, with [list_rawprogram.py](list_rawprogram.py):
+
+    ```bash
+    unzip dragon-q6a_flat_build_*.zip
+    python3 list_rawprogram.py flat_build/spinor/dragon-q6a/rawprogram0.xml
+    # label  file  start  size KiB  role / check  (+ SHA-256 of each file, keep it as your record)
+    # exits with an error if any entry would write sec.elf to secdata (fuse blowing)
+    ```
+
+    Tested on a small example XML; the output columns are label, file, start sector, size, boot role and SHA-256.
+
+3. Optional: inspect a file, e.g. `readelf -l xbl.elf` (ELF program headers = the segments PBL loads and hash-checks) or `strings tz.mbn | grep -m3 QC_IMAGE_VERSION`.
+4. Enter EDL and flash all of them in one go (section 4.2): `sudo edl-ng --memory=spinor --loader=prog_firehose_ddr.elf rawprogram rawprogram0.xml patch0.xml`.
+5. Power-cycle with UART connected and check each one in the boot log: `XBL Config`, `SHRM`, `AOP`, `QSEE Dev Config`, `QSEE`, `CPUCPFW`, `QHEE`, `APPSBL` → `Image Load, Start` … `Image Loaded` (section 3.3), then run [parse_boot_log.py](parse_boot_log.py).
+
+**Why not take them from somewhere else?**
+
+- **Qualcomm Linux (`meta-qcom`)** has a boot-firmware recipe for the QCS6490 (`firmware-qcom-boot-qcs6490`), but it targets Qualcomm's **RB3 Gen 2** kit. XBL config, the CDT and DDR settings are **board-specific**, and the Dragon boots from SPI NOR with Radxa's UEFI. RB3 Gen 2 binaries are therefore not expected to boot the Dragon; at best you learn from comparing the two packages. On an unfused board a failed experiment is recoverable through EDL by re-flashing Radxa's zip.
+- **linux-firmware** contains the *subsystem* firmware (DSPs etc., loaded later by Linux through secure PIL), not the boot chain.
+- **Building them:** not possible; Qualcomm doesn't publish their source. What you *can* do with them is **sign** them with your own keys for secure boot (Qualcomm SecTools, licensed guides; see [Secure-Boot](../Secure-Boot/README.md)) ⛔ once fused.
+- **Don't commit these binaries to Git**: they are Qualcomm/Radxa proprietary files under their licences. Keep the zip and your SHA-256 list locally.
+
+### 4.4 Flash an OS image (for completeness)
 
 - **microSD / USB:** write the `.img.xz` with balenaEtcher or `xzcat … | sudo dd of=/dev/sdX bs=4M`.
 - **UFS module** (via EDL): `edl-ng --loader prog_firehose_ddr.elf --memory ufs write-sector 0 <image>_4096.img` (UFS images use 4096-byte sectors, the others 512).
