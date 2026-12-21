@@ -17,7 +17,7 @@ Security concepts, designs and features for automotive ECUs and SoCs.
 | [Qualcomm-SA8255-Secure-JTAG](Qualcomm-SA8255-Secure-JTAG/) | Locking and re-opening debug access on SA8255 | Overview + diagram |
 | [Qualcomm-SA8295P-Secure-Boot](Qualcomm-SA8295P-Secure-Boot/) | Snapdragon Cockpit Gen 4 premium: many VMs and firmware images, storage encryption | Overview + diagram |
 | [Qualcomm-SA8775P-Secure-Boot](Qualcomm-SA8775P-Secure-Boot/) | High-end cockpit / ADAS: fuse-based secure boot + UEFI Secure Boot | Overview + diagram |
-| [Qualcomm-QCS6490](Qualcomm-QCS6490/README.md) | Your Dragon Q6A, one subfolder per feature: [Secure-Boot](Qualcomm-QCS6490/Secure-Boot/README.md) (publicly documented SecTools / QFPROM flow ⛔) | Feature folders |
+| [Qualcomm-QCS6490](Qualcomm-QCS6490/README.md) | Your Dragon Q6A, one subfolder per feature: full security-feature catalogue (what you can test), [Secure-Boot](Qualcomm-QCS6490/Secure-Boot/README.md) (publicly documented SecTools / QFPROM flow ⛔), [Firmware-and-Boot](Qualcomm-QCS6490/Firmware-and-Boot/README.md) (EDL flashing, UART boot log, ROM → SRAM → DDR) | Feature folders |
 | [Renesas-R-Car-Gen3-Secure-Boot](Renesas-R-Car-Gen3-Secure-Boot/) | R-Car H3/M3/E3/D3/V3x: boot ROM → TF-A BL2 → BL31/OP-TEE/U-Boot → OS | Overview + diagram |
 | [Renesas-R-Car-Gen4-Secure-Boot](Renesas-R-Car-Gen4-Secure-Boot/) | R-Car S4 / V4H / V4M: ICUMX security CPU first, firewalls, SHIP-S | Overview + diagram |
 | [RH850-Secure-Boot](RH850-Secure-Boot/) | Secure boot on Renesas RH850 with the HSM core (ICU-M) | Overview + diagram |

@@ -1,5 +1,7 @@
 # What else you can verify on the Dragon Q6A (QCS6490)
 
+> Full feature catalogue (what each feature is, public vs licensed, what you can test) and the boot-flow / firmware-flashing page: [03_Security-Architecture/Qualcomm-QCS6490](../../../03_Security-Architecture/Qualcomm-QCS6490/README.md)
+
 [← Secure Boot and APDP](README.md)
 
 Secure boot and APDP are two features. Qualcomm lists many more security features for the QCS6490, and most of them can be **checked without changing anything on the board**. This page lists each one, what it protects, how to check it, and what you should see.

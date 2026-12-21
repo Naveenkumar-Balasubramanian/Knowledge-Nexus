@@ -1,0 +1,27 @@
+Format: Log Type - Time(microsec) - Message - Optional Info
+Log Type: B - Since Boot(Power On Reset),  D - Delta,  S - Statistic
+S - PBL Patch Ver: 1
+S -     69043 - PBL, End
+B -     79574 - SBL1, Start
+S - Boot Interface: UFS
+S - Secure Boot: Off
+B -    239455 - SMSS - Image Load, Start
+B -    254522 - XBL Config - Image Load, Start
+B -    410835 - SHRM - Image Load, Start
+B -    435540 - CDT - Image Load, Start
+B -    814746 - sbl1_ddr_init, Start
+D -     81893 - sbl1_ddr_init
+B -    904325 - do_ddr_training, Start
+B -    945530 - DDR Training Restore, Start
+B -    954192 - DDR Training Restore, End
+D -     51057 - do_ddr_training
+B -    996252 - DDR - Image Load, Start
+B -   1092906 - OEM_MISC - Image Load, Start
+B -   1126883 - AOP - Image Load, Start
+B -   1143292 - QSEE Dev Config - Image Load, Start
+B -   1165344 - QSEE - Image Load, Start
+B -   1271758 - CPUCPFW - Image Load, Start
+B -   1328793 - QHEE - Image Load, Start
+B -   1359781 - APPSBL - Image Load, Start
+B -   1394338 - SBL1, End
+D -   1318210 - SBL1, Delta

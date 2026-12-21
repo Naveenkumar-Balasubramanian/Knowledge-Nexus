@@ -115,6 +115,7 @@ nav:
       - Qualcomm QCS6490 (Dragon Q6A):
           - 03_Security-Architecture/Qualcomm-QCS6490/README.md
           - Secure boot: 03_Security-Architecture/Qualcomm-QCS6490/Secure-Boot/README.md
+          - Firmware flashing, boot log and boot flow: 03_Security-Architecture/Qualcomm-QCS6490/Firmware-and-Boot/README.md
       - Renesas R-Car Gen3 secure boot: 03_Security-Architecture/Renesas-R-Car-Gen3-Secure-Boot/README.md
       - Renesas R-Car Gen4 secure boot (S4, V4H, V4M): 03_Security-Architecture/Renesas-R-Car-Gen4-Secure-Boot/README.md
       - Infineon AURIX TC3xx secure boot (TriCore + HSM): 03_Security-Architecture/Infineon-AURIX-TC3xx-Secure-Boot/README.md
