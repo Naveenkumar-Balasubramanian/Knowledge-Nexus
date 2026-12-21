@@ -88,7 +88,7 @@ On Windows use PuTTY or Tabby (Serial, COMx, 115200) with session logging on. Ra
 | `JTAG ID`, `OEM ID`, serial number | Identity values; also why a production UART must be closed (information leak) | `xbl.elf` | [Qualcomm verify page](https://dragonwingdocs.qualcomm.com/System/Security/verify-the-security-configurations-of-qualcomm-linux) |
 | `PBL, End` → `SBL1, Start` | Hand-over from ROM to XBL | PBL → `xbl.elf` | [R6](https://dragonwingdocs.qualcomm.com/System/Boot/troubleshoot-using-pbl-xbl-log) |
 | `sbl1_ddr_init, Start` … `do_ddr_training` / `DDR Training Restore` | DDR bring-up; first boot after flashing trains fully, later boots restore saved data | `xbl.elf`, `xbl_config.elf`, `shrm.elf`, `ddr` partition | [R6](https://dragonwingdocs.qualcomm.com/System/Boot/troubleshoot-using-pbl-xbl-log) · restore vs full training: **G** |
-| `<NAME> - Image Load, Start` … `Image Loaded` | XBL loading + authenticating each image (QSEE = QTEE, QHEE = hypervisor, APPSBL = UEFI, APDP = debug policy) | see the image table in 4.3 | [R6](https://dragonwingdocs.qualcomm.com/System/Boot/troubleshoot-using-pbl-xbl-log) [R22](https://dragonwingdocs.qualcomm.com/System/Security/debug-qualcomm-tee-and-secure-devices) |
+| `<NAME> - Image Load, Start` … `Image Loaded` | XBL loading + authenticating each image (QSEE = QTEE, QHEE = hypervisor, APPSBL = UEFI, APDP = debug policy) | see the image table in 4.4 | [R6](https://dragonwingdocs.qualcomm.com/System/Boot/troubleshoot-using-pbl-xbl-log) [R22](https://dragonwingdocs.qualcomm.com/System/Security/debug-qualcomm-tee-and-secure-devices) |
 | `SBL1, End` | XBL hands over to QTEE | `xbl.elf` → `tz.mbn` | [R6](https://dragonwingdocs.qualcomm.com/System/Boot/troubleshoot-using-pbl-xbl-log) [R8](https://dragonwingdocs.qualcomm.com/System/Boot/apss-cold-boot-flow) |
 | UEFI / systemd-boot / `Booting Linux on physical CPU` | Normal-world boot | `uefi.elf` → OS disk | [R8](https://dragonwingdocs.qualcomm.com/System/Boot/apss-cold-boot-flow) |
 
@@ -121,7 +121,48 @@ Total until last XBL event: 1394.3 ms
 
 The PBL itself provides EDL, so an **unfused** Dragon can always be recovered this way.
 
-### 4.2 Flash Radxa's firmware snapshot
+### 4.2 Download Ubuntu (Radxa OS) and the matching firmware
+
+The Ubuntu image and the SPI boot firmware are a **pair**: Radxa states which firmware each image needs, and firmware 260916 does **not** work with Ubuntu 24.04. Download both together.
+
+| OS | Release tag | Image for microSD / USB / eMMC / NVMe (512-byte sectors) | Image for UFS (4096-byte sectors) | Required firmware zip | Ref. |
+|---|---|---|---|---|---|
+| **Ubuntu 26.04** (Radxa OS r8, GNOME) | `rsdk-r8` | [`radxa-dragon-midstream_resolute_gnome_r8.output_512.img.xz`](https://github.com/radxa-build/radxa-dragon-midstream/releases/download/rsdk-r8/radxa-dragon-midstream_resolute_gnome_r8.output_512.img.xz) | [`radxa-dragon-midstream_resolute_gnome_r8.output_4096.img.xz`](https://github.com/radxa-build/radxa-dragon-midstream/releases/download/rsdk-r8/radxa-dragon-midstream_resolute_gnome_r8.output_4096.img.xz) | [`dragon-q6a_flat_build_wp_260916.zip`](https://dl.radxa.com/dragon/q6a/images/dragon-q6a_flat_build_wp_260916.zip) | [R15](https://docs.radxa.com/en/dragon/q6a/download) |
+| **Ubuntu 24.04** (Radxa OS r2, GNOME) | `rsdk-r2` | [`radxa-dragon-q6a_noble_gnome_r2.output_512.img.xz`](https://github.com/radxa-build/radxa-dragon-q6a/releases/download/rsdk-r2/radxa-dragon-q6a_noble_gnome_r2.output_512.img.xz) | [`radxa-dragon-q6a_noble_gnome_r2.output_4096.img.xz`](https://github.com/radxa-build/radxa-dragon-q6a/releases/download/rsdk-r2/radxa-dragon-q6a_noble_gnome_r2.output_4096.img.xz) | [`dragon-q6a_flat_build_wp_260120.zip`](https://dl.radxa.com/dragon/q6a/images/dragon-q6a_flat_build_wp_260120.zip) | [R15](https://docs.radxa.com/en/dragon/q6a/download) |
+
+Tools from the same page: **edl-ng v1.6.0** ([GitHub](https://github.com/strongtz/edl-ng/releases/tag/v1.6.0) or [Radxa mirror](https://dl.radxa.com/q6a/images/edl-ng-dist-v1.6.0.zip)) and, on Windows, the [Qualcomm USB driver](https://dl.radxa.com/dragon/q6a/images/QUD_CustomInst_1.00.91.7.zip). Release notes: [Radxa OS](https://dl.radxa.com/dragon/q6a/images/radxa-q6a-radxaos-release-notes.md) · [BIOS changelog](https://dl.radxa.com/dragon/q6a/images/dragon-q6a-bios-changelog.md). The table reflects Radxa's download page on 21 Dec 2026: check it for newer releases.
+
+**Which image file?** `_512` for microSD, USB drive, eMMC module and NVMe; `_4096` **only** for the UFS module (UFS uses 4096-byte sectors).
+
+**Steps (Linux host; on Windows download the same files in a browser):**
+
+```bash
+mkdir -p ~/dragon-q6a && cd ~/dragon-q6a
+
+# 1. Ubuntu 26.04 image (microSD / USB / eMMC / NVMe variant)
+wget https://github.com/radxa-build/radxa-dragon-midstream/releases/download/rsdk-r8/radxa-dragon-midstream_resolute_gnome_r8.output_512.img.xz
+
+# 2. The firmware that belongs to it
+wget https://dl.radxa.com/dragon/q6a/images/dragon-q6a_flat_build_wp_260916.zip
+
+# 3. edl-ng (Linux build inside the Radxa mirror zip; or take the release from GitHub)
+wget https://dl.radxa.com/q6a/images/edl-ng-dist-v1.6.0.zip
+unzip -q edl-ng-dist-v1.6.0.zip -d edl-ng && ls edl-ng
+
+# 4. Record what you downloaded (Radxa publishes no checksums: keep your own;
+#    if the GitHub release page shows a SHA-256 for the asset, compare it)
+sha256sum *.img.xz *.zip | tee SHA256SUMS.txt
+
+# 5. Check the archive is intact before flashing
+xz -t radxa-dragon-midstream_resolute_gnome_r8.output_512.img.xz && echo "image OK"
+unzip -q dragon-q6a_flat_build_wp_260916.zip && ls flat_build/spinor/dragon-q6a/
+```
+
+For Ubuntu 24.04 use the `rsdk-r2` image and `dragon-q6a_flat_build_wp_260120.zip` from the table instead.
+
+**Order:** flash the **firmware first** (sections 4.1 + 4.3), then the **Ubuntu image** (section 4.5), then boot with UART connected (section 3).
+
+### 4.3 Flash Radxa's firmware snapshot
 
 ```bash
 # 1. Download the firmware snapshot (flat_build zip) and edl-ng from Radxa's download page.
@@ -136,7 +177,7 @@ sudo edl-ng --memory=spinor --loader=prog_firehose_ddr.elf rawprogram rawprogram
 | `prog_firehose_ddr.elf` | **Firehose programmer**: PBL loads it over USB and runs it; it then writes the flash. Signed by Qualcomm/Radxa | [R5](https://docs.radxa.com/en/dragon/q6a/low-level-dev/spi-fw) [R4](https://forum.radxa.com/t/bluescreen-followed-by-endless-boot-loop-on-armbian/30782) · signing: **G** |
 | `rawprogram0.xml` | Partition list: label, start sector, size, file name for each SPI NOR partition | [R5](https://docs.radxa.com/en/dragon/q6a/low-level-dev/spi-fw) · fields: **G** |
 | `patch0.xml` | Fix-ups (e.g. GPT CRCs, sizes) applied after writing | [R5](https://docs.radxa.com/en/dragon/q6a/low-level-dev/spi-fw) [R1](https://docs.radxa.com/en/dragon/q6a/getting-started/install-system/usb-system/usb-microsd) · content: **G** |
-| `*.elf`, `*.mbn`, `*.bin` | The firmware images (full list in 4.3) | [R1](https://docs.radxa.com/en/dragon/q6a/getting-started/install-system/usb-system/usb-microsd) [R2](https://docs.radxa.com/en/dragon/q6a/getting-started/install-system/usb-system/usb-ufs) [R4](https://forum.radxa.com/t/bluescreen-followed-by-endless-boot-loop-on-armbian/30782) |
+| `*.elf`, `*.mbn`, `*.bin` | The firmware images (full list in 4.4) | [R1](https://docs.radxa.com/en/dragon/q6a/getting-started/install-system/usb-system/usb-microsd) [R2](https://docs.radxa.com/en/dragon/q6a/getting-started/install-system/usb-system/usb-ufs) [R4](https://forum.radxa.com/t/bluescreen-followed-by-endless-boot-loop-on-armbian/30782) |
 
 Rules:
 
@@ -145,7 +186,7 @@ Rules:
 - From a running Radxa OS you can also update the firmware with `rsetup`, or with `edl-ng --hostdev-as-target /dev/mtd0 …` (Radxa docs).
 - Keep a copy of the exact zip you flashed: it is your rollback.
 
-### 4.3 Where PBL, XBL, XBL config, SHRM, AOP, QTEE, devcfg, CPUCP and the hypervisor come from
+### 4.4 Where PBL, XBL, XBL config, SHRM, AOP, QTEE, devcfg, CPUCP and the hypervisor come from
 
 **Short answer:** you don't build or collect them one by one. **Radxa's firmware snapshot (`flat_build` zip) already contains all of them**, built and configured for the Dragon Q6A, and `edl-ng` writes them into the SPI NOR. PBL is the only one you never get: it is in the SoC's ROM.
 
@@ -194,7 +235,7 @@ File and label names are taken from Radxa's documented flashing logs; check the 
 
 **Steps to get and boot them:**
 
-1. Download the firmware snapshot only from Radxa's [download page](https://docs.radxa.com/en/dragon/q6a/download) or the official [firmware snapshot thread](https://forum.radxa.com/t/radxa-dragon-q6a-firmware-snapshot/28886). Match it to your OS (Ubuntu 24.04 → 260120, Ubuntu 26.04 → 260916). Avoid third-party mirrors: on an unfused board, whatever you flash becomes your chain of trust.
+1. Download the firmware snapshot only from Radxa's [download page](https://docs.radxa.com/en/dragon/q6a/download) or the official [firmware snapshot thread](https://forum.radxa.com/t/radxa-dragon-q6a-firmware-snapshot/28886). Match it to your OS (Ubuntu 24.04 → 260120, Ubuntu 26.04 → 260916): exact links and commands in [section 4.2](#42-download-ubuntu-radxa-os-and-the-matching-firmware). Avoid third-party mirrors: on an unfused board, whatever you flash becomes your chain of trust.
 2. Unzip and look inside before flashing, with [list_rawprogram.py](list_rawprogram.py):
 
     ```bash
@@ -207,7 +248,7 @@ File and label names are taken from Radxa's documented flashing logs; check the 
     Tested on a small example XML; the output columns are label, file, start sector, size, boot role and SHA-256.
 
 3. Optional: inspect a file, e.g. `readelf -l xbl.elf` (ELF program headers = the segments PBL loads and hash-checks) or `strings tz.mbn | grep -m3 QC_IMAGE_VERSION`.
-4. Enter EDL and flash all of them in one go (section 4.2): `sudo edl-ng --memory=spinor --loader=prog_firehose_ddr.elf rawprogram rawprogram0.xml patch0.xml`.
+4. Enter EDL and flash all of them in one go (section 4.3): `sudo edl-ng --memory=spinor --loader=prog_firehose_ddr.elf rawprogram rawprogram0.xml patch0.xml`.
 5. Power-cycle with UART connected and check each one in the boot log: `XBL Config`, `SHRM`, `AOP`, `QSEE Dev Config`, `QSEE`, `CPUCPFW`, `QHEE`, `APPSBL` → `Image Load, Start` … `Image Loaded` (section 3.3), then run [parse_boot_log.py](parse_boot_log.py).
 
 **Why not take them from somewhere else?**
@@ -217,10 +258,24 @@ File and label names are taken from Radxa's documented flashing logs; check the 
 - **Building them:** not possible; Qualcomm doesn't publish their source. What you *can* do with them is **sign** them with your own keys for secure boot (Qualcomm SecTools, licensed guides; see [Secure-Boot](../Secure-Boot/README.md)) ⛔ once fused.
 - **Don't commit these binaries to Git**: they are Qualcomm/Radxa proprietary files under their licences. Keep the zip and your SHA-256 list locally.
 
-### 4.4 Flash an OS image (for completeness)
+### 4.5 Flash the Ubuntu image to your boot media
 
-- **microSD / USB:** write the `.img.xz` with balenaEtcher or `xzcat … | sudo dd of=/dev/sdX bs=4M`.
-- **UFS module** (via EDL): `edl-ng --loader prog_firehose_ddr.elf --memory ufs write-sector 0 <image>_4096.img` (UFS images use 4096-byte sectors, the others 512).
+| Boot media | Image variant | How | Ref. |
+|---|---|---|---|
+| **microSD card** or **USB drive** (from a PC) | `_512` | balenaEtcher (accepts `.img.xz` directly), or the commands below | [R15](https://docs.radxa.com/en/dragon/q6a/download) |
+| **eMMC / NVMe / microSD** from a running Dragon | `_512` | Radxa's guides write the image with `edl-ng` on the board itself | [R1](https://docs.radxa.com/en/dragon/q6a/getting-started/install-system/usb-system/usb-microsd) · [R3](https://docs.radxa.com/en/dragon/q6a/getting-started/install-system/usb-system/usb-emmc) |
+| **NVMe** via EDL from a PC | `_512` | `edl-ng --loader prog_firehose_ddr.elf --memory nvme write-sector 0 <image>_512.img` | [Radxa NVMe guide](https://docs.radxa.com/en/dragon/q6a/getting-started/install-system/usb-system/usb-nvme) |
+| **UFS module** via EDL from a PC | `_4096` | `edl-ng --loader prog_firehose_ddr.elf --memory ufs write-sector 0 <image>_4096.img` | [R2](https://docs.radxa.com/en/dragon/q6a/getting-started/install-system/usb-system/usb-ufs) |
+
+microSD from a Linux PC (double-check the device name: `dd` overwrites whatever you point it at):
+
+```bash
+lsblk                                   # find the card, e.g. /dev/sdX (NOT your PC's disk)
+xzcat radxa-dragon-midstream_resolute_gnome_r8.output_512.img.xz | sudo dd of=/dev/sdX bs=4M conv=fsync status=progress
+sync
+```
+
+For the EDL `write-sector` commands, extract the image first (`xz -dk <image>.img.xz`), use `prog_firehose_ddr.elf` from the matching firmware zip, and enter EDL as in section 4.1. Insert the media, power on, and the first boot expands the root filesystem. Login details are in Radxa's getting-started guide and release notes for your image.
 
 ## 5. Build it yourself: what is possible
 
@@ -272,7 +327,7 @@ To run it on the Dragon you must put it where UEFI normally sits (a partition in
 | # | Experiment | What you learn | Images involved | Ref. |
 |---|---|---|---|---|
 | 1 | Capture two cold-boot logs: **right after flashing** and **a later boot**; run the script on both | Full DDR training vs training restore (time difference) | `xbl.elf`, `xbl_config.elf`, `shrm.elf`, `ddr` partition | [R6](https://dragonwingdocs.qualcomm.com/System/Boot/troubleshoot-using-pbl-xbl-log) |
-| 2 | Note every `Image Load` line | Which firmware images exist and in which order XBL authenticates them | all of 4.3 | [R6](https://dragonwingdocs.qualcomm.com/System/Boot/troubleshoot-using-pbl-xbl-log) |
+| 2 | Note every `Image Load` line | Which firmware images exist and in which order XBL authenticates them | all of 4.4 | [R6](https://dragonwingdocs.qualcomm.com/System/Boot/troubleshoot-using-pbl-xbl-log) |
 | 3 | `sudo cat /proc/iomem` and `ls /sys/firmware/devicetree/base/reserved-memory/` | DDR regions Linux may **not** touch: carve-outs for QTEE, hypervisor, DSPs, modem-like subsystems (memory isolation in practice) | `tz.mbn`, `hypvm.mbn` | [R9](https://dragonwingdocs.qualcomm.com/System/Security/security-features) · carve-out naming: **G** |
 | 4 | `dmesg \| grep -iE 'psci\|scm\|qcomtee\|remoteproc'` | Linux talking to the secure world (PSCI, SCM/SMC calls, QTEE driver, secure PIL) | `tz.mbn` | [R8](https://dragonwingdocs.qualcomm.com/System/Boot/apss-cold-boot-flow) [R9](https://dragonwingdocs.qualcomm.com/System/Security/security-features) |
 | 5 | `systemd-analyze` + total XBL time from the script | Full boot-time budget: ROM → XBL → UEFI → kernel → user space | all | [R6](https://dragonwingdocs.qualcomm.com/System/Boot/troubleshoot-using-pbl-xbl-log) [R8](https://dragonwingdocs.qualcomm.com/System/Boot/apss-cold-boot-flow) |
