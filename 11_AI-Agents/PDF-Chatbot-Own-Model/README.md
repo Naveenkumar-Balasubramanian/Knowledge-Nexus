@@ -91,7 +91,15 @@ before any training.
 ### 3a. Run a downloaded model (no training yet)
 
 1. Install **Ollama** in the VM (or llama.cpp). Pull a small instruct model that fits CPU RAM: 1B to 4B parameters, 4-bit quantised (for example a Llama 3.2, Qwen, Gemma or Phi small instruct model; check the licence of the one you choose).
-2. Write `model_a/answer.py`: build a prompt = system rule ("answer only from the context, cite file and page, say 'not in the documents' if missing") + retrieved chunks + question; call the model; return answer + sources.
+2. **Sample code is ready: [model_a/answer.py](model_a/answer.py)** (copy and run; tested). It works even before Phases 1 and 2: it reads `data/pdfs/` directly, finds passages with BM25, and asks Ollama.
+
+   ```bash
+   ollama pull llama3.2:3b && pip install pymupdf
+   python3 model_a/answer.py "your question" --pdf-dir data/pdfs --show-context   # one question
+   python3 model_a/answer.py --pdf-dir data/pdfs                                   # chat loop
+   ```
+
+   What it does (so you can extend it): build a prompt = system rule ("answer only from the context, cite file and page, say 'not in the documents' if missing") + retrieved chunks + question; call the model; return answer + sources.
 3. Run `eval/` on `qa_test.jsonl` and save the score as **baseline A0**.
 
 ### 3b. Fine-tune it on your PDFs (LoRA)
