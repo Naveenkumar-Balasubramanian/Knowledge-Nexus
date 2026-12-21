@@ -39,7 +39,7 @@ Radxa lists Android among the OS images for the Dragon Q6A (check its download p
 
 1. Follow Radxa's / Qualcomm's AI guides for the QCS6490 to install the **Qualcomm AI runtime** (QNN / LiteRT with the QNN delegate) on your image.
 2. Run a ready model (image classification or YOLO) first on the **CPU**, then on the **NPU (Hexagon / HTP)**, and record inference time and power/temperature (`cat /sys/class/thermal/thermal_zone*/temp`).
-3. Connect it to [AI-Agents](../11_AI-Agents/): run a small quantised LLM with llama.cpp on the CPU (4–8 GB boards: 1–3B parameter models in 4-bit) and use it from the [Tiny LLM Agent](../11_AI-Agents/06_Tiny_LLM_Agent/).
+3. Connect it to [AI-Agents](../11_AI-Agents/): run a small quantised LLM with llama.cpp on the CPU (4–8 GB boards: 1–3B parameter models in 4-bit) and use it from the [Tiny LLM Agent](../11_AI-Agents/07_Tiny_LLM_Agent/).
 
 ## Results
 

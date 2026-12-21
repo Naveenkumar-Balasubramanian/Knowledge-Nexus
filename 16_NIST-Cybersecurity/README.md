@@ -144,7 +144,7 @@ Status: ✅ final · 📝 draft · 🔄 being revised (final version still valid
 |---|---|---|---|---|---|
 | 60 | **AI 100-1** | AI Risk Management Framework (AI RMF 1.0) | ✅ 2023 | Govern, Map, Measure, Manage; characteristics of trustworthy AI (valid, safe, secure, accountable, explainable, privacy-enhanced, fair) | AI governance |
 | 61 | **AI 600-1** | Generative AI Profile | ✅ Jul 2024 | Applies the AI RMF to GenAI; lists 12 risks (e.g. confabulation, information security, data privacy, harmful content) with suggested actions | LLM agents |
-| 62 | **AI 100-2 E2025** | Adversarial machine learning taxonomy | ✅ 2025 | Taxonomy of attacks on AI: evasion, poisoning, privacy attacks, and attacks on GenAI (prompt injection, jailbreaks) with mitigations | [MAS attack labs](../11_AI-Agents/08_MAS-Consensus-Attack-Lab/), your PhD |
+| 62 | **AI 100-2 E2025** | Adversarial machine learning taxonomy | ✅ 2025 | Taxonomy of attacks on AI: evasion, poisoning, privacy attacks, and attacks on GenAI (prompt injection, jailbreaks) with mitigations | [MAS attack labs](../11_AI-Agents/09_MAS-Consensus-Attack-Lab/), your PhD |
 | 63 | **IR 8596** (draft) | Cyber AI Profile | 📝 Preliminary draft (Dec 2025) | Uses CSF 2.0 for AI in three focus areas: **securing AI systems**, **AI-enabled cyber defence**, **thwarting AI-enabled attacks** | Multi-agent system security research |
 
 ## Top 10 takeaways for an automotive / embedded security engineer

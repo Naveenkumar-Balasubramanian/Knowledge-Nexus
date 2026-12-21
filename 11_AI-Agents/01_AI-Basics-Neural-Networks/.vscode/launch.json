@@ -1,0 +1,50 @@
+{
+    // Run and Debug (Ctrl+Shift+D): pick one of these, then press F5.
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Train XOR (default)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/nn_from_scratch.py",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Train XOR + explain one example",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/nn_from_scratch.py",
+            "args": ["--explain"],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Experiment: 1 hidden neuron (fails)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/nn_from_scratch.py",
+            "args": ["--hidden", "1"],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Experiment: seed 0 (local minimum)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/nn_from_scratch.py",
+            "args": ["--seed", "0"],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Run tests (pytest)",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "pytest",
+            "args": ["-q"],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        }
+    ]
+}
