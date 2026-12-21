@@ -96,12 +96,12 @@ flowchart LR
 
 | Block | Role |
 |---|---|
-| **PBL + QFPROM** | Root of trust: immutable first code + fused OEM root-certificate hash ([secure boot](../../03_Security-Architecture/Qualcomm-SA8255-Secure-Boot/)) |
+| **PBL + QFPROM** | Root of trust: immutable first code + fused OEM root-certificate hash ([secure boot](../../03_Security-Architecture/Qualcomm-SA8255/Secure-Boot/)) |
 | **Hardware-unique key / key derivation** | Keys bound to the chip, used to seal data for this device only |
 | **Crypto engine** | Hardware AES/SHA/HMAC; reachable from QTEE and, for non-secret workloads, from the Linux kernel crypto driver |
 | **Inline crypto engine (ICE)** | Encrypts/decrypts storage traffic in the UFS path without CPU copies; keys programmed from the secure side |
 | **Hardware RNG** | Seeds keys and nonces |
-| **Debug policy** | Debug-disable fuses + OEM-signed debug policy ([secure JTAG](../../03_Security-Architecture/Qualcomm-SA8255-Secure-JTAG/)) |
+| **Debug policy** | Debug-disable fuses + OEM-signed debug policy ([secure JTAG](../../03_Security-Architecture/Qualcomm-SA8255/Secure-JTAG/)) |
 | **Subsystem firmware** | DSP, GPU, audio, safety cores each load signed firmware, verified in the boot chain |
 
 ### Secure Processing Unit (SPU), a separate secure element
@@ -186,7 +186,7 @@ flowchart TB
 
 - [Generic deep dive and comparison with RH850](README.md#5-comparison-how-each-chip-does-it) · [RH850 ICU-S / ICU-M](RH850-ICU-Hardware.md)
 - [QTEE](../QTEE/) · [TEE](../TEE/) · [OP-TEE](../OP-TEE/)
-- Secure boot per chip: [SA8155P](../../03_Security-Architecture/Qualcomm-SA8155P-Secure-Boot/) · [SA8255](../../03_Security-Architecture/Qualcomm-SA8255-Secure-Boot/) · [SA8775P](../../03_Security-Architecture/Qualcomm-SA8775P-Secure-Boot/)
+- Secure boot per chip: [SA8155P](../../03_Security-Architecture/Qualcomm-SA8155P/Secure-Boot/) · [SA8255](../../03_Security-Architecture/Qualcomm-SA8255/Secure-Boot/) · [SA8775P](../../03_Security-Architecture/Qualcomm-SA8775P/Secure-Boot/)
 - [IVI unit architecture](../../17_Automotive-IVI-Unit/01-Architecture.md)
 
 ## References

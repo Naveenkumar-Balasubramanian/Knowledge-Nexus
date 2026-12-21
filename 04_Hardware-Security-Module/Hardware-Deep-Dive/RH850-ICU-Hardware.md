@@ -113,12 +113,12 @@ sequenceDiagram
 ## 4. Where RH850 fits next to SoCs
 
 - In an [IVI unit](../../17_Automotive-IVI-Unit/01-Architecture.md), an RH850 (or AURIX / S32K) often is the **safety MCU** next to a Qualcomm SoC: it owns CAN, SecOC keys, power and the SoC watchdog.
-- Renesas also builds ICU-M class security into R-Car SoCs (ICUMX on Gen4): see [R-Car Gen4 secure boot](../../03_Security-Architecture/Renesas-R-Car-Gen4-Secure-Boot/).
+- Renesas also builds ICU-M class security into R-Car SoCs (ICUMX on Gen4): see [R-Car Gen4 secure boot](../../03_Security-Architecture/Renesas-R-Car-Gen4/Secure-Boot/).
 
 ## Related
 
 - [Generic deep dive and comparison](README.md#5-comparison-how-each-chip-does-it)
-- [RH850 secure boot](../../03_Security-Architecture/RH850-Secure-Boot/) · [HSM concept](../../03_Security-Architecture/HSM-Concept/) · [HSM](../HSM/) · [SHE](../SHE/)
+- [RH850 secure boot](../../03_Security-Architecture/Renesas-RH850/Secure-Boot/) · [HSM concept](../../03_Security-Architecture/HSM-Concept/) · [HSM](../HSM/) · [SHE](../SHE/)
 
 ## References
 

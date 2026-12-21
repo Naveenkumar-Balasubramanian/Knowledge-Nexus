@@ -26,7 +26,7 @@ A hardware security module (HSM) is a separate secure core inside the microcontr
 
 - [SHE implementation](../../04_Hardware-Security-Module/SHE/)
 - [HSM topic page](../../04_Hardware-Security-Module/HSM/)
-- [RH850 secure boot](../RH850-Secure-Boot/)
+- [RH850 secure boot](../Renesas-RH850/Secure-Boot/)
 - [Diagnostic sessions (0x27/0x29)](../Diagnostic-Sessions/)
 
 Diagram source: [diagram-sources](diagram-sources/)

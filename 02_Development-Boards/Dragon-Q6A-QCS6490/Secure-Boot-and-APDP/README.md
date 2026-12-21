@@ -18,7 +18,7 @@ How secure boot and the APDP debug policy work on the Qualcomm QCS6490, the SoC 
 ## Where this fits
 
 - Concepts and the differences across Qualcomm generations: [Security Concepts](../../../03_Security-Architecture/Security-Concepts/) ([Secure Boot](../../../03_Security-Architecture/Security-Concepts/Secure-Boot.md), [Secure JTAG](../../../03_Security-Architecture/Security-Concepts/Secure-JTAG.md), [Root of Trust](../../../03_Security-Architecture/Security-Concepts/Root-of-Trust.md))
-- The same ideas on the automotive SA8255: [Qualcomm-SA8255-Secure-Boot](../../../03_Security-Architecture/Qualcomm-SA8255-Secure-Boot/) and [Qualcomm-SA8255-Secure-JTAG](../../../03_Security-Architecture/Qualcomm-SA8255-Secure-JTAG/)
+- The same ideas on the automotive SA8255: [Qualcomm-SA8255-Secure-Boot](../../../03_Security-Architecture/Qualcomm-SA8255/Secure-Boot/) and [Qualcomm-SA8255-Secure-JTAG](../../../03_Security-Architecture/Qualcomm-SA8255/Secure-JTAG/)
 - The board itself: [Dragon Q6A overview](../README.md) and [comparison](../Comparison.md)
 
 ## Glossary

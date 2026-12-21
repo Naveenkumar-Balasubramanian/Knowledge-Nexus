@@ -98,7 +98,7 @@ The automotive SoCs below are the ones most often met in cockpit and ADAS projec
 | SA8155P | Snapdragon Automotive Cockpit (Gen 3) | TrustZone, hypervisor-based cockpit | Check SecTools docs | |
 | SA8195P | Snapdragon Automotive Cockpit (Gen 3, premium) | — | Check SecTools docs | |
 | SA8295P | Snapdragon Automotive Cockpit (Gen 4) | — | Check SecTools docs | |
-| SA8255P | Automotive infotainment SoC, **Lemans family** | Same hardware as SA8775P / QCS9100, but clocks, regulators and interconnects are managed by a **firmware VM via SCMI**, so more of the platform sits inside the verified firmware | Check SecTools docs | See [SA8255 secure boot](../Qualcomm-SA8255-Secure-Boot/) |
+| SA8255P | Automotive infotainment SoC, **Lemans family** | Same hardware as SA8775P / QCS9100, but clocks, regulators and interconnects are managed by a **firmware VM via SCMI**, so more of the platform sits inside the verified firmware | Check SecTools docs | See [SA8255 secure boot](../Qualcomm-SA8255/Secure-Boot/) |
 | SA8775P | Snapdragon Ride Flex, **Lemans family** | Its IoT sibling QCS9100 has public secure-boot docs (SecTools v2, QFPROM fuses, debug policy, UEFI secure boot for Linux) | Check SecTools docs | |
 | SA8540P / SA8650P | Snapdragon Ride (ADAS) | — | Check SecTools docs | |
 

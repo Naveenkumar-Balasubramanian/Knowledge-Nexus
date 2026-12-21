@@ -12,7 +12,7 @@ The same algorithms as in the rest of this guide, placed where they are actually
 
 | Use case | Algorithms | Where the key lives | In this repo |
 |---|---|---|---|
-| **Secure boot** | RSA-PSS or ECDSA P-256/P-384, SHA-256/384 | Hash of the root public key in **OTP fuses**; private key in the OEM's signing HSM | [Secure Boot](../../03_Security-Architecture/Security-Concepts/Secure-Boot.md), [RH850](../../03_Security-Architecture/RH850-Secure-Boot/), [Dragon Q6A flow](../../02_Development-Boards/Dragon-Q6A-QCS6490/Secure-Boot-and-APDP/Secure-Boot-Flow.md), [lab 10](../labs/10_certificate_chain.py) |
+| **Secure boot** | RSA-PSS or ECDSA P-256/P-384, SHA-256/384 | Hash of the root public key in **OTP fuses**; private key in the OEM's signing HSM | [Secure Boot](../../03_Security-Architecture/Security-Concepts/Secure-Boot.md), [RH850](../../03_Security-Architecture/Renesas-RH850/Secure-Boot/), [Dragon Q6A flow](../../02_Development-Boards/Dragon-Q6A-QCS6490/Secure-Boot-and-APDP/Secure-Boot-Flow.md), [lab 10](../labs/10_certificate_chain.py) |
 | **Secure debug / JTAG** | ECDSA or RSA challenge–response; signed debug policy | Fuses + OEM signing HSM | [Secure JTAG](../../03_Security-Architecture/Security-Concepts/Secure-JTAG.md), [APDP flow](../../02_Development-Boards/Dragon-Q6A-QCS6490/Secure-Boot-and-APDP/APDP-Debug-Policy-Flow.md) |
 | **SHE key update** | AES-128, AES-CMAC, Miyaguchi–Preneel KDF (M1–M5) | SHE key slots | [SHE project](../../04_Hardware-Security-Module/SHE/) |
 | **In-vehicle messages (SecOC)** | AES-128-CMAC truncated to 24–64 bits + freshness counter | SHE/HSM key slot per message group | [lab 04](../labs/04_cmac_secoc.py), `cmac.c` / `cmac.cpp` |

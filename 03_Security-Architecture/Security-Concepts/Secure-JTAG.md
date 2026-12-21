@@ -107,7 +107,7 @@ The automotive SoCs below are the ones most often met in cockpit and ADAS projec
 | SA8155P | — | Apps, TEE, subsystems, EUD | |
 | SA8195P | — | Apps, TEE, subsystems, EUD | |
 | SA8295P | — | Apps, TEE, subsystems, EUD | |
-| SA8255P | Lemans family; platform resources run in a firmware VM, so check that VM's debug settings too | Apps, TEE, firmware VM, subsystems, EUD | See [SA8255 secure JTAG](../Qualcomm-SA8255-Secure-JTAG/) |
+| SA8255P | Lemans family; platform resources run in a firmware VM, so check that VM's debug settings too | Apps, TEE, firmware VM, subsystems, EUD | See [SA8255 secure JTAG](../Qualcomm-SA8255/Secure-JTAG/) |
 | SA8775P | Lemans family; IoT sibling QCS9100 has public debug-fuse and debug-policy docs | Apps, TEE, subsystems, EUD | |
 | SA8540P / SA8650P | — | Apps, TEE, subsystems, EUD | |
 

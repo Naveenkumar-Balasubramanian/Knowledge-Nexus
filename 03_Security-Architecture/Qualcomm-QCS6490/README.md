@@ -139,7 +139,7 @@ Links from inside a feature folder go **two levels up** to reach the rest of `03
 
 - [Security concepts: Secure Boot, Secure JTAG, Root of Trust](../Security-Concepts/README.md)
 - [Secure flashing and anti-rollback storage](../Secure-Flashing/README.md)
-- [Other Qualcomm chips: SA8155P](../Qualcomm-SA8155P-Secure-Boot/) · [SA8255](../Qualcomm-SA8255-Secure-Boot/) · [SA8295P](../Qualcomm-SA8295P-Secure-Boot/) · [SA8775P](../Qualcomm-SA8775P-Secure-Boot/)
+- [Other Qualcomm chips: SA8155P](../Qualcomm-SA8155P/Secure-Boot/) · [SA8255](../Qualcomm-SA8255/Secure-Boot/) · [SA8295P](../Qualcomm-SA8295P/Secure-Boot/) · [SA8775P](../Qualcomm-SA8775P/Secure-Boot/)
 - [Run the AUTOSAR examples on the Dragon Q6A](../../21_AUTOSAR-Stack/08-Run-on-Raspberry-Pi-and-Dragon.md)
 
 ## References

@@ -20,7 +20,7 @@ An **HSM** is dedicated, tamper-resistant hardware that **generates, stores and 
 | EVITA **light** | Symmetric crypto for sensors/actuators | Small ECUs |
 | EVITA **medium** | + own core, faster, optional asymmetric | Body/powertrain ECUs |
 | EVITA **full** | + high-performance ECC/RSA | V2X units, gateways |
-| Vendor HSMs | Infineon AURIX HSM, Renesas RH850 ICU-M, NXP S32 HSE, ST Stellar HSM | ([RH850 secure boot](../../03_Security-Architecture/RH850-Secure-Boot/), [HSM concept](../../03_Security-Architecture/HSM-Concept/)) |
+| Vendor HSMs | Infineon AURIX HSM, Renesas RH850 ICU-M, NXP S32 HSE, ST Stellar HSM | ([RH850 secure boot](../../03_Security-Architecture/Renesas-RH850/Secure-Boot/), [HSM concept](../../03_Security-Architecture/HSM-Concept/)) |
 
 **Typical automotive uses:** secure and authenticated boot, SecOC MACs, UDS 0x29 authentication, secure key update, V2X signing, debug unlock, secure logging.
 
