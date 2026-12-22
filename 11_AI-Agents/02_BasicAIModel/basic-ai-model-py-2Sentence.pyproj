@@ -24,9 +24,11 @@
   <ItemGroup>
     <Compile Include="basic_model_2sentence.py" />
     <Compile Include="test_basic_model.py" />
+    <Compile Include="show_parameters.py" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="README.md" />
+    <Content Include="PARAMETERS.md" />
   </ItemGroup>
   <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
 </Project>

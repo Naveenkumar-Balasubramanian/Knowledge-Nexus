@@ -243,6 +243,7 @@ nav:
       - 'AI trends (newsletters)': 11_AI-Agents/AI-Trends.md
       - '01 Python for beginners': 11_AI-Agents/01_Python-For-Beginners/README.md
       - '02 Basic AI model (5 sentences, line by line)': 11_AI-Agents/02_BasicAIModel/README.md
+      - '02 Parameters: where the 56 numbers come from': 11_AI-Agents/02_BasicAIModel/PARAMETERS.md
       - '03 AI basics':
           - 11_AI-Agents/03_AI-Basics-Neural-Networks/README.md
           - 'Example project (every file explained)': 11_AI-Agents/03_AI-Basics-Neural-Networks/my-ai-project/README.md

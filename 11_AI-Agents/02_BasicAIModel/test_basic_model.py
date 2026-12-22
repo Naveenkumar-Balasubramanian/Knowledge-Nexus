@@ -115,6 +115,16 @@ def test_2sentence_c_version():
     assert all(probs[w] in (32, 33, 34) for w in ("car", "driver", "oil"))
 
 
+def test_show_parameters_counts_56_and_one_step_changes_32():
+    """PARAMETERS.md: 56 parameters; one step changes the 4 numbers of 'the' in E and all 28 in W."""
+    import subprocess, sys
+    here = Path(__file__).parent
+    out = subprocess.run([sys.executable, str(here / "show_parameters.py")], cwd=here,
+                         capture_output=True, text=True, check=True).stdout
+    assert out.count("total parameters: 56") == 2
+    assert "changed 4 numbers in E" in out and "and 28 in W" in out and "32 of 56" in out
+
+
 if __name__ == "__main__":
     tests = [f for name, f in sorted(globals().items()) if name.startswith("test_")]
     for t in tests:

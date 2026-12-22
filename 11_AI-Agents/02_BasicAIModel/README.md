@@ -1,7 +1,7 @@
 # 02 Basic AI model: 5 sentences, tokens, training and inference, line by line
 
 > [!WARNING]
-> **Heads-up: how this content was made.** This project was written **with the help of Claude** (Anthropic's AI assistant). The code was run, its 11 tests pass (they cover both versions, and compile and check the C files), and every output on this page is copied from a real run. The C version compiles without warnings with GCC and Clang (`-Wall -Wextra -Wpedantic -Wconversion`) and for Windows with MinGW, and is clean under AddressSanitizer and UndefinedBehaviorSanitizer.
+> **Heads-up: how this content was made.** This project was written **with the help of Claude** (Anthropic's AI assistant). The code was run, its 12 tests pass (they cover both versions, and compile and check the C files), and every output on this page is copied from a real run. The C version compiles without warnings with GCC and Clang (`-Wall -Wextra -Wpedantic -Wconversion`) and for Windows with MinGW, and is clean under AddressSanitizer and UndefinedBehaviorSanitizer.
 
 [← AI agents](../README.md) · No technical background? Read [AI explained simply](../AI-Explained-Simply.md) first · Before: [01 Python for beginners](../01_Python-For-Beginners/README.md) · Next: [03 AI basics: neural networks](../03_AI-Basics-Neural-Networks/README.md)
 
@@ -9,7 +9,7 @@
 
 - It's **pure Python**: no NumPy, no PyTorch, **nothing to install**, and it runs in 0.2 seconds.
 - The **same model in C**, `basic_model.c`, sits next to it: same sections, same printed story, a comment on every line. If you know C better than Python, read the C file first. See [the C version](#the-c-version-basic_modelc).
-- It has 176 numbers (parameters).
+- It has 176 numbers (parameters); the 2-sentence version has 56. [Where these numbers come from](PARAMETERS.md).
 - It uses the same steps as ChatGPT or Claude, just tiny.
 
 ## Two versions: 2 sentences (short) or 5 sentences (full)
@@ -304,7 +304,7 @@ def init_model(vocab_size, dim, seed=42):
 | `E = [...]` | The **embedding table**: one row of 8 numbers for each of the 11 tokens. The row is the model's "idea" of that word. At the start the rows are random; training moves words that behave alike (e.g. `engine` and `oil`, both followed by `needs` or `<end>`) closer together. |
 | `W = [...]` | The **output weights**: turn the 8 numbers of a word into **one score for each of the 11 possible next words** |
 | `rnd.gauss(0, 0.5)` | Small random starting values. If all numbers started equal, they would all change in the same way and never learn different things. |
-| Parameters | 11 × 8 + 8 × 11 = **176 numbers**. "Training a model" means finding good values for these numbers. GPT-sized models have billions of them. |
+| Parameters | 11 × 8 + 8 × 11 = **176 numbers**. "Training a model" means finding good values for these numbers. GPT-sized models have billions of them. See [where the parameters come from](PARAMETERS.md). |
 
 ### Forward pass: how the model makes a prediction
 
@@ -565,9 +565,10 @@ Its single-step view (`--explain`) shows the same pattern as Python, with differ
 |---|---|
 | `basic_model.py` | The whole model: data, tokenizer, pairs, model, training, inference. About 300 lines: **every line of code has a comment** explaining it, either at the end of the line or on the line above. |
 | `logic_flow.mmd`, `logic_flow.png` | The complete logic-flow diagram (Mermaid source and picture) |
+| [`PARAMETERS.md`](PARAMETERS.md), `show_parameters.py`, `parameters.svg/.png` | Where the 56 (and 176) parameters come from, and a script that prints all 56 before and after training |
 | `basic_model.c` | The same model in C99, every line commented. Build with `gcc -std=c99 -O2 -o basic_model basic_model.c -lm`. |
 | `basic_model_2sentence.py`, `basic_model_2sentence.c` | The SHORT version: the same code with 2 sentences and 4 numbers per word |
-| `test_basic_model.py` | 11 tests: tokens, pairs, softmax, one step improves, training reaches the real probabilities, the best possible loss, generation; the 2-sentence version; and both C files learn the same probabilities as Python (C tests are skipped if no C compiler) |
+| `test_basic_model.py` | 12 tests: tokens, pairs, softmax, one step improves, training reaches the real probabilities, the best possible loss, generation; the 2-sentence version; the parameter count; and both C files learn the same probabilities as Python (C tests are skipped if no C compiler) |
 | `basic-ai-model-py-2Sentence.sln` / `.pyproj` | Visual Studio, Python, **2 sentences** (Ctrl+F5 runs the whole story) |
 | `basic-ai-model-py-5Sentence.sln` / `.pyproj` | Visual Studio, Python, **5 sentences** |
 | `basic-model-c-2Sentence.sln` / `.vcxproj` | Visual Studio, C, **2 sentences** (Ctrl+F5 builds and runs it) |

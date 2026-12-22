@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="450" viewBox="0 0 840 450">
+<rect width="840" height="450" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5E5E5E"/></marker></defs>
+<text x="40" y="36" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="bold" fill="#2C2C2C" text-anchor="start">E: embedding table</text>
+<text x="40" y="56" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#444444" text-anchor="start">7 words × 4 numbers = 28</text>
+<text x="40" y="92" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#2C2C2C" text-anchor="start">&lt;end&gt;</text>
+<rect x="110" y="76" width="30" height="22" rx="3" fill="#F5F5F5" stroke="#B3B3B3" stroke-width="0.8"/>
+<rect x="144" y="76" width="30" height="22" rx="3" fill="#F5F5F5" stroke="#B3B3B3" stroke-width="0.8"/>
+<rect x="178" y="76" width="30" height="22" rx="3" fill="#F5F5F5" stroke="#B3B3B3" stroke-width="0.8"/>
+<rect x="212" y="76" width="30" height="22" rx="3" fill="#F5F5F5" stroke="#B3B3B3" stroke-width="0.8"/>
+<text x="40" y="120" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#2C2C2C" text-anchor="start">car</text>
+<rect x="110" y="104" width="30" height="22" rx="3" fill="#EFEFEF" stroke="#878787" stroke-width="0.8"/>
+<rect x="144" y="104" width="30" height="22" rx="3" fill="#EFEFEF" stroke="#878787" stroke-width="0.8"/>
+<rect x="178" y="104" width="30" height="22" rx="3" fill="#EFEFEF" stroke="#878787" stroke-width="0.8"/>
+<rect x="212" y="104" width="30" height="22" rx="3" fill="#EFEFEF" stroke="#878787" stroke-width="0.8"/>
+<text x="40" y="148" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#2C2C2C" text-anchor="start">checks</text>
+<rect x="110" y="132" width="30" height="22" rx="3" fill="#EFEFEF" stroke="#878787" stroke-width="0.8"/>
+<rect x="144" y="132" width="30" height="22" rx="3" fill="#EFEFEF" stroke="#878787" stroke-width="0.8"/>
+<rect x="178" y="132" width="30" height="22" rx="3" fill="#EFEFEF" stroke="#878787" stroke-width="0.8"/>
+<rect x="212" y="132" width="30" height="22" rx="3" fill="#EFEFEF" stroke="#878787" stroke-width="0.8"/>
+<text x="40" y="176" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#2C2C2C" text-anchor="start">driver</text>
+<rect x="110" y="160" width="30" height="22" rx="3" fill="#EFEFEF" stroke="#878787" stroke-width="0.8"/>
+<rect x="144" y="160" width="30" height="22" rx="3" fill="#EFEFEF" stroke="#878787" stroke-width="0.8"/>
+<rect x="178" y="160" width="30" height="22" rx="3" fill="#EFEFEF" stroke="#878787" stroke-width="0.8"/>
+<rect x="212" y="160" width="30" height="22" rx="3" fill="#EFEFEF" stroke="#878787" stroke-width="0.8"/>
+<text x="40" y="204" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#2C2C2C" text-anchor="start">needs</text>
+<rect x="110" y="188" width="30" height="22" rx="3" fill="#EFEFEF" stroke="#878787" stroke-width="0.8"/>
+<rect x="144" y="188" width="30" height="22" rx="3" fill="#EFEFEF" stroke="#878787" stroke-width="0.8"/>
+<rect x="178" y="188" width="30" height="22" rx="3" fill="#EFEFEF" stroke="#878787" stroke-width="0.8"/>
+<rect x="212" y="188" width="30" height="22" rx="3" fill="#EFEFEF" stroke="#878787" stroke-width="0.8"/>
+<text x="40" y="232" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#2C2C2C" text-anchor="start">oil</text>
+<rect x="110" y="216" width="30" height="22" rx="3" fill="#EFEFEF" stroke="#878787" stroke-width="0.8"/>
+<rect x="144" y="216" width="30" height="22" rx="3" fill="#EFEFEF" stroke="#878787" stroke-width="0.8"/>
+<rect x="178" y="216" width="30" height="22" rx="3" fill="#EFEFEF" stroke="#878787" stroke-width="0.8"/>
+<rect x="212" y="216" width="30" height="22" rx="3" fill="#EFEFEF" stroke="#878787" stroke-width="0.8"/>
+<text x="40" y="260" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#2C2C2C" text-anchor="start">the</text>
+<rect x="110" y="244" width="30" height="22" rx="3" fill="#FAECE7" stroke="#D85A30" stroke-width="0.8"/>
+<rect x="144" y="244" width="30" height="22" rx="3" fill="#FAECE7" stroke="#D85A30" stroke-width="0.8"/>
+<rect x="178" y="244" width="30" height="22" rx="3" fill="#FAECE7" stroke="#D85A30" stroke-width="0.8"/>
+<rect x="212" y="244" width="30" height="22" rx="3" fill="#FAECE7" stroke="#D85A30" stroke-width="0.8"/>
+<text x="40" y="290" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#5E5E5E" text-anchor="start">one row per word, 4 numbers per word (--dim 4)</text>
+<text x="40" y="308" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#5E5E5E" text-anchor="start">pale row: &lt;end&gt; is never the current word, so it never learns</text>
+<line x1="250" y1="255" x2="420" y2="255" stroke="#5E5E5E" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="300" y="246" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#993C1D" text-anchor="start">row "the"</text>
+<text x="440" y="36" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="bold" fill="#2C2C2C" text-anchor="start">W: output weights</text>
+<text x="440" y="56" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#444444" text-anchor="start">4 rows × 7 next words = 28</text>
+<text x="455" y="94" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#5E5E5E" text-anchor="middle">&lt;e&gt;</text>
+<text x="491" y="94" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#5E5E5E" text-anchor="middle">car</text>
+<text x="527" y="94" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#5E5E5E" text-anchor="middle">chk</text>
+<text x="563" y="94" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#5E5E5E" text-anchor="middle">drv</text>
+<text x="599" y="94" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#5E5E5E" text-anchor="middle">nds</text>
+<text x="635" y="94" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#5E5E5E" text-anchor="middle">oil</text>
+<text x="671" y="94" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#5E5E5E" text-anchor="middle">the</text>
+<rect x="440" y="104" width="30" height="22" rx="3" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<rect x="476" y="104" width="30" height="22" rx="3" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<rect x="512" y="104" width="30" height="22" rx="3" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<rect x="548" y="104" width="30" height="22" rx="3" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<rect x="584" y="104" width="30" height="22" rx="3" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<rect x="620" y="104" width="30" height="22" rx="3" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<rect x="656" y="104" width="30" height="22" rx="3" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<rect x="440" y="132" width="30" height="22" rx="3" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<rect x="476" y="132" width="30" height="22" rx="3" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<rect x="512" y="132" width="30" height="22" rx="3" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<rect x="548" y="132" width="30" height="22" rx="3" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<rect x="584" y="132" width="30" height="22" rx="3" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<rect x="620" y="132" width="30" height="22" rx="3" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<rect x="656" y="132" width="30" height="22" rx="3" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<rect x="440" y="160" width="30" height="22" rx="3" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<rect x="476" y="160" width="30" height="22" rx="3" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<rect x="512" y="160" width="30" height="22" rx="3" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<rect x="548" y="160" width="30" height="22" rx="3" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<rect x="584" y="160" width="30" height="22" rx="3" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<rect x="620" y="160" width="30" height="22" rx="3" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<rect x="656" y="160" width="30" height="22" rx="3" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<rect x="440" y="188" width="30" height="22" rx="3" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<rect x="476" y="188" width="30" height="22" rx="3" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<rect x="512" y="188" width="30" height="22" rx="3" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<rect x="548" y="188" width="30" height="22" rx="3" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<rect x="584" y="188" width="30" height="22" rx="3" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<rect x="620" y="188" width="30" height="22" rx="3" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<rect x="656" y="188" width="30" height="22" rx="3" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<text x="440" y="236" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#5E5E5E" text-anchor="start">one column per possible next word</text>
+<rect x="440" y="254" width="360" height="56" rx="8" fill="#FAECE7" stroke="#D85A30" stroke-width="0.8"/>
+<text x="620" y="278" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" fill="#712B13" text-anchor="middle">7 scores: one per possible next word</text>
+<text x="620" y="298" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#993C1D" text-anchor="middle">row "the" combined with each column of W</text>
+<rect x="40" y="350" width="760" height="64" rx="8" fill="#EFEFEF" stroke="#878787" stroke-width="0.8"/>
+<text x="420" y="376" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="bold" fill="#2C2C2C" text-anchor="middle">28 + 28 = 56 parameters  =  2 × words × numbers per word  =  2 × 7 × 4</text>
+<text x="420" y="400" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#444444" text-anchor="middle">5-sentence version: 2 × 11 × 8 = 176</text>
+</svg>
