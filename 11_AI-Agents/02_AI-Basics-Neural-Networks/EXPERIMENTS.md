@@ -28,6 +28,35 @@ python run.py all            # data -> train -> evaluate; takes a few seconds
 
 About 8% of rows are faults, so a model that **always says "OK"** still gets about 92% accuracy. Watch recall.
 
+## Troubleshooting
+
+### `ModuleNotFoundError: No module named 'numpy'`
+
+**What you see:**
+- When you run from Visual Studio (F5 or Ctrl+F5), the console shows a traceback ending in `ModuleNotFoundError: No module named 'numpy'`, then "Press any key to continue".
+- Or the editor stops at the line `import numpy` with **Exception Thrown**.
+
+**Why:** the code is fine. The Python that Visual Studio runs doesn't have the project's packages installed yet.
+
+**Fix in Visual Studio** (easiest, and once per project):
+1. Visual Studio shows a yellow bar at the top: *"Python package specification file "requirements.txt" was detected"*. Click **Create virtual environment**.
+2. Keep the name `env`, check that **Install packages from file** points to `requirements.txt`, and click **Create**. Wait until the Output window says the packages are installed.
+3. Run again with **Ctrl+F5**.
+
+If the yellow bar is gone: in Solution Explorer, right-click **Python Environments**, choose **Add Environment…**, then **Virtual environment**, and follow steps 2–3 above.
+
+**Fix from a command prompt** (installs into your main Python; this only works if that is the interpreter shown **in bold** under *Python Environments* in Visual Studio):
+
+```bat
+cd D:\Knowledge-Nexus\11_AI-Agents\02_AI-Basics-Neural-Networks\my-ai-project
+py -m pip install -r requirements.txt
+```
+
+**If pip says** `No matching distribution found for ...==x.y`: your Python is older than the pinned versions need. Check with `py --version` (3.11 or newer is best), or install without the pins: `py -m pip install numpy pyyaml matplotlib pytest`.
+
+**Still the same error after installing?** Visual Studio is running a different Python. Open *Python Environments* and make sure the environment you just created (`env`) is the bold, active one. If it isn't, right-click it and choose **Activate Environment**.
+
+
 ## Experiments
 
 | # | Change in `configs/train.yaml` | Expectation (what and why) | Actual: acc / precision / recall / F1, best epoch | Notes: what I learned |

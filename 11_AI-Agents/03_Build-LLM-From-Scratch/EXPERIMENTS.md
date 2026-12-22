@@ -26,6 +26,38 @@ python step5_generate.py --prompt "## Secure boot" --tokens 80     # one sample 
 
 > **Important:** after changing `vocab_size` or the training text, delete `out/tokens.npy` and `out/tokenizer.json` and run `step2_data.py` again. Otherwise the old tokens are reused.
 
+## Troubleshooting
+
+### `ModuleNotFoundError: No module named 'torch'`
+
+**What you see:**
+- When you run from Visual Studio (F5 or Ctrl+F5), the console shows a traceback ending in `ModuleNotFoundError: No module named 'torch'`, then "Press any key to continue".
+- Or the editor stops at the line `import torch` with **Exception Thrown**.
+
+**Why:** the code is fine. The Python that Visual Studio runs doesn't have the project's packages installed yet.
+
+**Fix in Visual Studio** (easiest, and once per project):
+1. Visual Studio shows a yellow bar at the top: *"Python package specification file "requirements.txt" was detected"*. Click **Create virtual environment**.
+2. Keep the name `env`, check that **Install packages from file** points to `requirements.txt`, and click **Create**. Wait until the Output window says the packages are installed.
+3. Run again with **Ctrl+F5**.
+
+If the yellow bar is gone: in Solution Explorer, right-click **Python Environments**, choose **Add Environment…**, then **Virtual environment**, and follow steps 2–3 above.
+
+**Fix from a command prompt** (installs into your main Python; this only works if that is the interpreter shown **in bold** under *Python Environments* in Visual Studio):
+
+```bat
+cd D:\Knowledge-Nexus\11_AI-Agents\03_Build-LLM-From-Scratch
+py -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+py -m pip install -r requirements.txt
+```
+
+**If pip says** `No matching distribution found for ...==x.y`: your Python is older than the pinned versions need. Check with `py --version` (3.11 or newer is best), or install without the pins: `py -m pip install torch numpy matplotlib pytest`.
+
+**Still the same error after installing?** Visual Studio is running a different Python. Open *Python Environments* and make sure the environment you just created (`env`) is the bold, active one. If it isn't, right-click it and choose **Activate Environment**.
+
+**Why the extra torch line:** your laptop has no GPU, and the CPU-only PyTorch build is a much smaller download (a few hundred MB instead of several GB). Install it first, so that `requirements.txt` doesn't pull in the large GPU build.
+
+
 ## Experiments
 
 | # | Change | Expectation (what and why) | Actual: best val loss, time | Actual: one generated line | Notes: what I learned |

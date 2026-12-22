@@ -2,3 +2,4 @@ trace.jsonl
 memory.json
 __pycache__/
 .venv/
+env/
