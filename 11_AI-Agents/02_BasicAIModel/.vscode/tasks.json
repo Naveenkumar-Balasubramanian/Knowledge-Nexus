@@ -2,34 +2,58 @@
   "version": "2.0.0",
   "tasks": [
     {
-      "label": "build C version (gcc)",
+      "label": "C 5 sentences: build (gcc)",
       "type": "shell",
       "command": "gcc -std=c99 -O2 -Wall -Wextra -o basic_model basic_model.c -lm",
-      "group": {
-        "kind": "build",
-        "isDefault": true
-      },
+      "group": "build",
       "problemMatcher": [
         "$gcc"
       ]
     },
     {
-      "label": "run C version",
+      "label": "C 5 sentences: run",
       "type": "shell",
       "command": "./basic_model",
-      "dependsOn": "build C version (gcc)",
       "windows": {
         "command": ".\\basic_model.exe"
-      }
+      },
+      "dependsOn": "C 5 sentences: build (gcc)"
     },
     {
-      "label": "run C version --explain",
+      "label": "C 5 sentences: run --explain",
       "type": "shell",
       "command": "./basic_model --explain",
-      "dependsOn": "build C version (gcc)",
       "windows": {
         "command": ".\\basic_model.exe --explain"
-      }
+      },
+      "dependsOn": "C 5 sentences: build (gcc)"
+    },
+    {
+      "label": "C 2 sentences: build (gcc)",
+      "type": "shell",
+      "command": "gcc -std=c99 -O2 -Wall -Wextra -o basic_model_2sentence basic_model_2sentence.c -lm",
+      "group": "build",
+      "problemMatcher": [
+        "$gcc"
+      ]
+    },
+    {
+      "label": "C 2 sentences: run",
+      "type": "shell",
+      "command": "./basic_model_2sentence",
+      "windows": {
+        "command": ".\\basic_model_2sentence.exe"
+      },
+      "dependsOn": "C 2 sentences: build (gcc)"
+    },
+    {
+      "label": "C 2 sentences: run --explain",
+      "type": "shell",
+      "command": "./basic_model_2sentence --explain",
+      "windows": {
+        "command": ".\\basic_model_2sentence.exe --explain"
+      },
+      "dependsOn": "C 2 sentences: build (gcc)"
     }
   ]
 }

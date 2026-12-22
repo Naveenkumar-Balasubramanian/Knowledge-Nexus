@@ -3,7 +3,7 @@
  * It learns which word comes next from 5 sentences. Only the C standard library is used.
  *
  *   Build (Linux / Ubuntu VM):  gcc -std=c99 -O2 -Wall -o basic_model basic_model.c -lm
- *   Build (Windows):            open basic-model-c.sln in Visual Studio and press Ctrl+F5
+ *   Build (Windows):            open basic-model-c-5Sentence.sln in Visual Studio and press Ctrl+F5
  *   Run:                        ./basic_model              (the whole story)
  *                               ./basic_model --explain    (one training step with every number)
  *                               ./basic_model --epochs 50 --lr 0.3 --dim 8

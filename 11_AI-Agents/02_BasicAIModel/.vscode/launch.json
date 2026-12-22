@@ -2,7 +2,7 @@
   "version": "0.2.0",
   "configurations": [
     {
-      "name": "whole story",
+      "name": "5 sentences: whole story",
       "type": "debugpy",
       "request": "launch",
       "program": "${workspaceFolder}/basic_model.py",
@@ -10,10 +10,29 @@
       "console": "integratedTerminal"
     },
     {
-      "name": "one step explained",
+      "name": "5 sentences: one step explained",
       "type": "debugpy",
       "request": "launch",
       "program": "${workspaceFolder}/basic_model.py",
+      "args": [
+        "--explain"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "2 sentences: whole story",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/basic_model_2sentence.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "2 sentences: one step explained",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/basic_model_2sentence.py",
       "args": [
         "--explain"
       ],

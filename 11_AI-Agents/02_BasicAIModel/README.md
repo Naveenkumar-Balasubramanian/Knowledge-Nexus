@@ -1,7 +1,7 @@
 # 02 Basic AI model: 5 sentences, tokens, training and inference, line by line
 
 > [!WARNING]
-> **Heads-up: how this content was made.** This project was written **with the help of Claude** (Anthropic's AI assistant). The code was run, its 8 tests pass (the last one compiles and checks the C version), and every output on this page is copied from a real run. The C version compiles without warnings with GCC and Clang (`-Wall -Wextra -Wpedantic -Wconversion`) and for Windows with MinGW, and is clean under AddressSanitizer and UndefinedBehaviorSanitizer.
+> **Heads-up: how this content was made.** This project was written **with the help of Claude** (Anthropic's AI assistant). The code was run, its 11 tests pass (they cover both versions, and compile and check the C files), and every output on this page is copied from a real run. The C version compiles without warnings with GCC and Clang (`-Wall -Wextra -Wpedantic -Wconversion`) and for Windows with MinGW, and is clean under AddressSanitizer and UndefinedBehaviorSanitizer.
 
 [← AI agents](../README.md) · Before: [01 Python for beginners](../01_Python-For-Beginners/README.md) · Next: [03 AI basics: neural networks](../03_AI-Basics-Neural-Networks/README.md)
 
@@ -11,6 +11,45 @@
 - The **same model in C**, `basic_model.c`, sits next to it: same sections, same printed story, a comment on every line. If you know C better than Python, read the C file first. See [the C version](#the-c-version-basic_modelc).
 - It has 176 numbers (parameters).
 - It uses the same steps as ChatGPT or Claude, just tiny.
+
+## Two versions: 2 sentences (short) or 5 sentences (full)
+
+Both versions use **exactly the same code**; only the training sentences, the number of values per word, and the numbers in the comments differ. **Short on time? Start with 2 sentences:** every printed table has 7 lines instead of 11, and you can follow one training step with pen and paper.
+
+| | **2 sentences** (short) | **5 sentences** (full) |
+|---|---|---|
+| Sentences | "the car needs oil", "the driver checks the oil" | the 5 sentences in section 1 below |
+| Words in the vocabulary | 7 | 11 |
+| Training pairs | 9 | 24 |
+| Numbers per word (`--dim`) | 4 | 8 |
+| Parameters | 56 | 176 |
+| Best possible loss → reached | 0.366 → 0.372 | 0.751 → 0.768 |
+| After "the" it learns | car 33%, driver 33%, oil 33% | car 38%, driver 25%, engine 25%, oil 12% |
+| Python file | `basic_model_2sentence.py` | `basic_model.py` |
+| C file | `basic_model_2sentence.c` | `basic_model.c` |
+| Visual Studio, Python | `basic-ai-model-py-2Sentence.sln` | `basic-ai-model-py-5Sentence.sln` |
+| Visual Studio, C | `basic-model-c-2Sentence.sln` | `basic-model-c-5Sentence.sln` |
+
+**Real output of the 2-sentence version (Python), part 6:**
+
+```text
+   after 'the': oil 34%, car 33%, driver 33%, needs 0%
+   after 'car': needs 100%, checks 0%, the 0%, driver 0%
+   after 'checks': the 100%, needs 0%, <end> 0%, checks 0%
+   after 'oil': <end> 100%, checks 0%, the 0%, oil 0%
+
+   greedy (always the top word):   the oil
+   sampled (dice roll, seed  1):   the car needs oil
+   sampled (dice roll, seed  9):   the driver checks the oil
+   sampled (dice roll, seed 10):   the driver checks the car needs oil
+   sampled (dice roll, seed 11):   the driver checks the driver checks the car needs oil
+```
+
+**What these lines show:**
+- Where the data allows only one next word (after "car", "checks" or "oil"), the model is 100% sure.
+- After "the" it splits evenly over the three words it has seen.
+- With only 2 sentences it already **invents** new ones: "the driver checks the car needs oil" was never in the data.
+- The rest of this page walks through the 5-sentence version. Every explanation applies to both.
 
 | Step | In this project | In a real LLM |
 |---|---|---|
@@ -24,24 +63,28 @@
 
 ```bash
 cd 11_AI-Agents/02_BasicAIModel
-python basic_model.py              # the whole story, printed in 6 sections
-python basic_model.py --explain    # ONE training step with every number shown
-python test_basic_model.py         # 8 passed (no pytest needed)
+python basic_model_2sentence.py              # SHORT version: 2 sentences, the whole story
+python basic_model_2sentence.py --explain    # SHORT version: one training step, every number
+python basic_model.py              # full version: 5 sentences, the whole story, printed in 6 sections
+python basic_model.py --explain    # full version: ONE training step with every number shown
+python test_basic_model.py         # 11 passed (no pytest needed)
 ```
 
 The C version:
 
 ```bash
-gcc -std=c99 -O2 -Wall -o basic_model basic_model.c -lm   # Linux / Ubuntu VM / WSL
+gcc -std=c99 -O2 -Wall -o basic_model_2sentence basic_model_2sentence.c -lm   # SHORT version
+./basic_model_2sentence
+gcc -std=c99 -O2 -Wall -o basic_model basic_model.c -lm   # full version (Linux / Ubuntu VM / WSL)
 ./basic_model                      # the same 6-part story
 ./basic_model --explain            # the same single step, every number printed
 ```
 
-**Visual Studio:** open `basic-ai-model.sln` and press **Ctrl+F5**. It needs no environment and no packages, because it uses only Python's standard library.
+**Visual Studio, Python:** open `basic-ai-model-py-2Sentence.sln` (short) or `basic-ai-model-py-5Sentence.sln` (full) and press **Ctrl+F5**. They need no environment and no packages, because they use only Python's standard library.
 
 **VS Code:** use **Run and Debug** and pick "whole story" or "one step explained". For C, use **Terminal → Run Task → run C version** (needs gcc).
 
-**Visual Studio, C version:** open `basic-model-c.sln` and press **Ctrl+F5**. It needs the **Desktop development with C++** workload, which also builds C. For the single-step view, set **Project → Properties → Debugging → Command Arguments** to `--explain`.
+**Visual Studio, C version:** open `basic-model-c-2Sentence.sln` (short) or `basic-model-c-5Sentence.sln` (full) and press **Ctrl+F5**. It needs the **Desktop development with C++** workload, which also builds C. For the single-step view, set **Project → Properties → Debugging → Command Arguments** to `--explain`.
 
 ## The whole picture
 
@@ -523,9 +566,12 @@ Its single-step view (`--explain`) shows the same pattern as Python, with differ
 | `basic_model.py` | The whole model: data, tokenizer, pairs, model, training, inference. About 300 lines: **every line of code has a comment** explaining it, either at the end of the line or on the line above. |
 | `logic_flow.mmd`, `logic_flow.png` | The complete logic-flow diagram (Mermaid source and picture) |
 | `basic_model.c` | The same model in C99, every line commented. Build with `gcc -std=c99 -O2 -o basic_model basic_model.c -lm`. |
-| `test_basic_model.py` | 8 tests: tokens, pairs, softmax, one step improves, training reaches the real probabilities, the best possible loss, generation, and the C version learns the same probabilities (skipped if no C compiler) |
-| `basic-ai-model.sln`, `basic-ai-model.pyproj` | Visual Studio, Python version (F5 runs the whole story) |
-| `basic-model-c.sln`, `basic-model-c.vcxproj` | Visual Studio, C version (Ctrl+F5 builds and runs it) |
-| `.vscode/launch.json`, `.vscode/tasks.json` | VS Code: Python run configurations; C build and run tasks |
+| `basic_model_2sentence.py`, `basic_model_2sentence.c` | The SHORT version: the same code with 2 sentences and 4 numbers per word |
+| `test_basic_model.py` | 11 tests: tokens, pairs, softmax, one step improves, training reaches the real probabilities, the best possible loss, generation; the 2-sentence version; and both C files learn the same probabilities as Python (C tests are skipped if no C compiler) |
+| `basic-ai-model-py-2Sentence.sln` / `.pyproj` | Visual Studio, Python, **2 sentences** (Ctrl+F5 runs the whole story) |
+| `basic-ai-model-py-5Sentence.sln` / `.pyproj` | Visual Studio, Python, **5 sentences** |
+| `basic-model-c-2Sentence.sln` / `.vcxproj` | Visual Studio, C, **2 sentences** (Ctrl+F5 builds and runs it) |
+| `basic-model-c-5Sentence.sln` / `.vcxproj` | Visual Studio, C, **5 sentences** |
+| `.vscode/launch.json`, `.vscode/tasks.json` | VS Code: Python run configurations and C build/run tasks, for both versions |
 
 Next: [03 AI basics: neural networks](../03_AI-Basics-Neural-Networks/README.md), with hidden layers, real data, metrics and the full project layout.

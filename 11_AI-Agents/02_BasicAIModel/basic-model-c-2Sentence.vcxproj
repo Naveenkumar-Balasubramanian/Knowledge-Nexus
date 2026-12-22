@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
-  <!-- Visual Studio: open basic-model-c.sln, press Ctrl+F5 (runs the whole story). To see one step explained, set Project, Properties, Debugging, Command Arguments to the word explain with two dashes in front. -->
+  <!-- Visual Studio: open basic-model-c-2Sentence.sln, press Ctrl+F5 (runs the whole story, SHORT version with 2 sentences). To see one step explained, set Project, Properties, Debugging, Command Arguments to the word explain with two dashes in front. -->
   <ItemGroup Label="ProjectConfigurations">
     <ProjectConfiguration Include="Debug|x64">
       <Configuration>Debug</Configuration>
@@ -21,9 +21,9 @@
   </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>17.0</VCProjectVersion>
-    <ProjectGuid>{7B3E9A14-2C6D-4F58-9E01-5A8C3D2F6B47}</ProjectGuid>
+    <ProjectGuid>{8E2D4B61-0F3A-4C97-B5E8-61A9D3C7F025}</ProjectGuid>
     <Keyword>Win32Proj</Keyword>
-    <RootNamespace>BasicModelC</RootNamespace>
+    <RootNamespace>BasicModelC2Sentence</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
@@ -44,8 +44,8 @@
     <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
   </ImportGroup>
   <PropertyGroup>
-    <OutDir>$(ProjectDir)bin\$(Platform)\$(Configuration)\</OutDir>
-    <IntDir>$(ProjectDir)obj\$(Platform)\$(Configuration)\</IntDir>
+    <OutDir>$(ProjectDir)bin\$(ProjectName)\$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(ProjectDir)obj\$(ProjectName)\$(Platform)\$(Configuration)\</IntDir>
     <LocalDebuggerWorkingDirectory>$(OutDir)</LocalDebuggerWorkingDirectory>
   </PropertyGroup>
   <ItemDefinitionGroup>
@@ -80,7 +80,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="basic_model.c" />
+    <ClCompile Include="basic_model_2sentence.c" />
   </ItemGroup>
   <ItemGroup>
     <None Include="README.md" />

@@ -1,5 +1,5 @@
 <Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
-  <!-- Visual Studio (Python development workload): open basic-ai-model.sln, press Ctrl+F5. No packages needed. -->
+  <!-- Visual Studio (Python development workload): open basic-ai-model-py-5Sentence.sln, press Ctrl+F5. No packages needed. -->
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <SchemaVersion>2.0</SchemaVersion>
@@ -10,7 +10,7 @@
     <SearchPath>.</SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
     <OutputPath>.</OutputPath>
-    <Name>basic-ai-model</Name>
+    <Name>basic-ai-model-py-5Sentence</Name>
     <RootNamespace>basic_ai_model</RootNamespace>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">

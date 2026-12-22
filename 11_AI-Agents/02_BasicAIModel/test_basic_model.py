@@ -1,4 +1,4 @@
-"""Tests (the last one also checks basic_model.c). Run either way (no pytest needed):
+"""Tests for both versions (5 and 2 sentences, Python and C). Run either way (no pytest needed):
     python test_basic_model.py
     python -m pytest -q
 """
@@ -76,6 +76,43 @@ def test_c_version_learns_the_same_probabilities():
     assert probs["engine"] == 25 and probs["driver"] == 25
     final = float(re.findall(r"average loss (\d\.\d+)", out)[-1])
     assert final < 0.8
+
+
+# ---------------------------------------------------------------- the SHORT version (2 sentences)
+import basic_model_2sentence as b2                                    # noqa: E402
+
+
+def test_2sentence_sizes_and_best_loss():
+    vocab, stoi = b2.build_vocab(b2.SENTENCES)
+    pairs = b2.make_pairs(b2.SENTENCES, stoi)
+    assert vocab == ["<end>", "car", "checks", "driver", "needs", "oil", "the"]
+    assert len(pairs) == 9 and math.isclose(b2.best_possible_loss(pairs), 0.366, abs_tol=0.001)
+
+
+def test_2sentence_learns_one_third_each_after_the():
+    vocab, stoi = b2.build_vocab(b2.SENTENCES)
+    pairs = b2.make_pairs(b2.SENTENCES, stoi)
+    m = b2.init_model(len(vocab), 4)
+    hist = b2.train(m, pairs, epochs=300, lr=0.3, log=None)
+    probs = dict(b2.next_word_table(m, vocab, stoi, "the", 7))
+    assert hist[-1] < 0.4
+    assert all(abs(probs[w] - 1 / 3) < 0.03 for w in ("car", "driver", "oil"))
+    assert dict(b2.next_word_table(m, vocab, stoi, "car", 7))["needs"] > 0.95
+
+
+def test_2sentence_c_version():
+    """Compile basic_model_2sentence.c (if a C compiler is installed) and check it learns 33 % / 33 % / 33 %."""
+    cc = shutil.which("gcc") or shutil.which("clang") or shutil.which("cc")
+    if cc is None:
+        print("   (skipped: no C compiler found)")
+        return
+    here = Path(__file__).resolve().parent
+    exe = Path(tempfile.mkdtemp()) / "basic_model_2sentence_c"
+    subprocess.run([cc, "-std=c99", "-O2", "-o", str(exe), str(here / "basic_model_2sentence.c"), "-lm"], check=True)
+    out = subprocess.run([str(exe)], capture_output=True, text=True, check=True).stdout
+    line = next(l for l in out.splitlines() if "after 'the':" in l)
+    probs = {w: int(p) for w, p in re.findall(r"(\S+) (\d+)%", line)}
+    assert all(probs[w] in (32, 33, 34) for w in ("car", "driver", "oil"))
 
 
 if __name__ == "__main__":

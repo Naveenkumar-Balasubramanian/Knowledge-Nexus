@@ -4,6 +4,8 @@ env/
 # C build outputs
 basic_model
 basic_model.exe
+basic_model_2sentence
+basic_model_2sentence.exe
 *.o
 *.obj
 bin/
