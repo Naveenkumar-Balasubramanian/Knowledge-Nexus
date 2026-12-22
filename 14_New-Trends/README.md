@@ -5,7 +5,7 @@
 
 What is changing in the field now, why it matters, and where in this repo to start learning it.
 
-> 🤖 **AI trends:** [AI trends: newsletters to follow](../11_AI-Agents/01_AI-Trends.md) (in AI agents): TLDR AI, AI Secret, The Rundown AI (plus Rundown Robotics and Rundown Tech), with links.
+> 🤖 **AI trends:** [AI trends: newsletters to follow](../11_AI-Agents/AI-Trends.md) (in AI agents): TLDR AI, AI Secret, The Rundown AI (plus Rundown Robotics and Rundown Tech), with links.
 
 > 📌 **Case study:** [Danfoss refrigeration controller attacks (Oct 2026)](01_Danfoss-Refrigeration-Controller-Attack-2026.md): how hundreds of French supermarkets' fridges were forced into defrost, the attack flow, timeline, key takeaways and lessons for automotive/embedded security.
 

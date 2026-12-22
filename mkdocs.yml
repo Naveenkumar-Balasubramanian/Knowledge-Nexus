@@ -239,7 +239,7 @@ nav:
       - Tools: 10_Coding-Rules/Tools.md
   - AI Agents:
       - 11_AI-Agents/README.md
-      - 'AI trends (newsletters)': 11_AI-Agents/01_AI-Trends.md
+      - 'AI trends (newsletters)': 11_AI-Agents/AI-Trends.md
       - '01 Python for beginners': 11_AI-Agents/01_Python-For-Beginners/README.md
       - '02 AI basics':
           - 11_AI-Agents/02_AI-Basics-Neural-Networks/README.md

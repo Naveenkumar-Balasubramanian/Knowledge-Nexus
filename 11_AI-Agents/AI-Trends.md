@@ -1,4 +1,4 @@
-# 01 AI trends: newsletters to follow
+# AI trends: newsletters to follow
 
 [← AI agents](README.md) · Related: [New trends in embedded and automotive security](../14_New-Trends/README.md)
 
