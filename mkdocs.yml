@@ -278,6 +278,7 @@ nav:
       - '13 Backprop Detection MAS': 11_AI-Agents/13_Backprop_Detection_MAS/README.md
       - '14 MAS Consensus Attack Lab': 11_AI-Agents/14_MAS-Consensus-Attack-Lab/README.md
       - '15 MCP demo (server, client, agent)': 11_AI-Agents/15_MCP-Demo/README.md
+      - 'Models: kinds, purposes and how to choose': 11_AI-Agents/Models/README.md
       - '50 AI architecture and security':
           - 11_AI-Agents/50_AI_Architecture/README.md
           - '01 Concepts and design': 11_AI-Agents/50_AI_Architecture/01_Concepts-and-Design.md
