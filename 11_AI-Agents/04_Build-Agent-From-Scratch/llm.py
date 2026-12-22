@@ -31,7 +31,7 @@ class ScriptedLLM(LLM):
     sometimes does. That is what prompt injection exploits; demos.py uses it to show the defence.
     """
     name = "scripted"
-    MATH = re.compile(r"[\d.]+\s*(?:[-+*/%]|\*\*)\s*[\d.(]")
+    MATH = re.compile(r"\d[\d.]*\s*(?:\*\*|[-+*/%])\s*[\d.(]")
 
     def __init__(self, gullible: bool = False):
         self.gullible = gullible

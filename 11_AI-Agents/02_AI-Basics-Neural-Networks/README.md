@@ -10,6 +10,8 @@ Do this after [01 Python for beginners](../01_Python-For-Beginners/) and before 
 
 ---
 
+**Hands-on worksheet:** [EXPERIMENTS.md](EXPERIMENTS.md): 14 changes to `my-ai-project`, each with the expected result and an empty *Actual* column for you to fill in.
+
 ## Part A. The structure of an AI project
 
 ### A1. The life cycle

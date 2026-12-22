@@ -2,7 +2,7 @@
 
 Values that matter:
   features.add_ratio_feature  -> adds 'temp per 1000 rpm' (feature engineering)
-  features.scaling            -> 'standard': (x - mean) / std
+  features.scaling            -> 'standard': (x - mean) / std   |   'none': raw values (for the experiment)
 
 IMPORTANT: mean and std are learned on the TRAIN split only and saved with the model.
 Using test data here would leak information and make the score look better than it is.

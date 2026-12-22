@@ -19,6 +19,8 @@ The brain can be swapped:
 | `openai` | Any OpenAI-compatible server on your PC: **Ollama**, **Magnitude**, llama.cpp, LM Studio | A running local server. No API key, and no data leaves your PC. |
 | `claude` | Claude API | `pip install anthropic` and `ANTHROPIC_API_KEY` |
 
+**Hands-on worksheet:** [EXPERIMENTS.md](EXPERIMENTS.md): 14 changes to the agent (limits, guardrails, memory, prompt injection, real models), each with the expected result and an empty *Actual* column.
+
 ## 1. The loop
 
 ```mermaid

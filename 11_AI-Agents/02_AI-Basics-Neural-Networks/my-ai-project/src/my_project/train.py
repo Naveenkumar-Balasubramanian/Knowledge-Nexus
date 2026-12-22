@@ -32,6 +32,8 @@ def main() -> None:
     xtr, feat_names = engineer(xtr, names, cfg)
     xva, _ = engineer(xva, names, cfg)
     scaler = StandardScaler().fit(xtr)                     # learn scaling on TRAIN only
+    if cfg["features"].get("scaling", "standard") == "none":   # experiment: no scaling at all
+        scaler.mean, scaler.std = np.zeros(xtr.shape[1]), np.ones(xtr.shape[1])
     xtr, xva = scaler.transform(xtr), scaler.transform(xva)
 
     m = cfg["model"]

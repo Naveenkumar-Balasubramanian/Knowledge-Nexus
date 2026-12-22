@@ -1,0 +1,63 @@
+# 03 Experiments: change the LLM, predict, run, compare
+
+> [!WARNING]
+> **Heads-up: how this content was made.** This worksheet was written **with the help of Claude** (Anthropic's AI assistant). The baseline numbers come from a real run on a 2-core CPU. The other expectations explain the direction and the reason; your exact numbers will differ. The **Actual** column is yours to fill in.
+
+[← 03 Build an LLM](README.md) · Before: [02 experiments](../02_AI-Basics-Neural-Networks/EXPERIMENTS.md) · Next: [04 agent experiments](../04_Build-Agent-From-Scratch/EXPERIMENTS.md)
+
+## How to work
+
+- Use **quick runs** of 300 steps so you can try many ideas. That took about 2 minutes on 2 cores; on a 4–8 core laptop it should be faster.
+- Change **one** thing in `config.py` (or the file named in the table), then train and look at the result.
+- Undo afterwards with `git checkout config.py model.py step2_data.py`.
+
+```bash
+cd 11_AI-Agents/03_Build-LLM-From-Scratch
+python step2_data.py                       # once (and again after any vocab or data change)
+python step4_train.py --steps 300          # quick run: note the "Best validation loss"
+python step5_generate.py --prompt "## Secure boot" --tokens 80     # one sample of text
+```
+
+**The scale:**
+- A loss of **6.24** means random guessing (ln 512).
+- **Lower is better.**
+- The 300-step baseline reached **3.74**. A full run of 1500 steps reached **2.86**.
+- A difference of less than about 0.05 is noise.
+
+> **Important:** after changing `vocab_size` or the training text, delete `out/tokens.npy` and `out/tokenizer.json` and run `step2_data.py` again. Otherwise the old tokens are reused.
+
+## Experiments
+
+| # | Change | Expectation (what and why) | Actual: best val loss, time | Actual: one generated line | Notes: what I learned |
+|---|---|---|---|---|---|
+| 0 | **Baseline**, `--steps 300` | Validation loss about **3.74**, about 2 minutes. Text with Markdown-like pieces but mostly fragments. | | | |
+| 1 | `n_layer = 1` | Validation loss **higher** (worse), training faster. One block can't combine much context. | | | |
+| 2 | `n_layer = 6`, `n_embd = 192` | **Slower** per step (2–3×). At only 300 steps the gain is small; it shows with more steps. Bigger models need more training to pay off. | | | |
+| 3 | `block_size = 32` | Faster per step, validation loss **a bit worse**. Text loses longer structure (tables, sentences), because the model sees only 32 tokens back. | | | |
+| 4 | `dropout = 0.0` and `--steps 1500` | The gap between **train and validation grows** (overfitting): train keeps falling while validation stalls. Compare with the full baseline: train 2.52 / validation 2.86. | | | |
+| 5 | `learning_rate = 3e-2` | **Unstable:** the loss jumps, or ends worse than the baseline. The step is too big. | | | |
+| 6 | `learning_rate = 3e-4` | **Learns slowly:** validation loss clearly higher than 3.74 after 300 steps. | | | |
+| 7 | `batch_size = 8` | Each step is faster, but the gradients are **noisier**, so the loss is worse after 300 steps (it sees 4× less text). | | | |
+| 8 | `vocab_size = 256`, then rerun step 2 | No BPE merges, just raw bytes: **about 1 character per token** (step 2 prints this). The loss per token is **not comparable** with other runs. Text quality after 300 steps is worse, because the context covers fewer characters. | | | |
+| 9 | `vocab_size = 1024`, then rerun step 2 | **Fewer tokens** per text (more characters per token); each token is harder to predict, so the loss per token goes **up**. The tokenizer trains more slowly. | | | |
+| 10 | In `model.py`, comment out the line `att = att.masked_fill(...)` (the causal mask) | Training loss **falls very fast**, because the model can now see the next token: it's cheating. Generation becomes **garbage**, because at generation time there is no future to copy. Run `python -m pytest -q`: the causal test fails. | | | |
+| 11 | Train on one folder only: in `step2_data.py`, keep `files` that start with `20_Regulatory/CRA`, then rerun step 2 | Much less data: it **overfits** quickly (train ≪ validation). Its text sounds like the CRA pages: "manufacturer", "vulnerability", "Annex". The data decides what the model "knows". | | | |
+| 12 | Generate with `--temperature 0.3` | **Repetitive** and safe: the same likely words loop. | | | |
+| 13 | Generate with `--temperature 1.5` | **Wild:** odd words, broken Markdown. Temperature is just "how flat" the probability distribution is. | | | |
+| 14 | `python step5_generate.py --show-probs "The boot"`, then `"Qualcomm"` | You see the model's **top 10 next tokens**. After a full training run they make more sense than after 300 steps. This is literally all an LLM does. | | | |
+| 15 | `step3_attention_by_hand.py`: change the 4 words, or delete the mask lines | Without the mask, `the` also attends to later words. Every row still sums to 1. | | | |
+
+## Own ideas
+
+| # | Change | My expectation | Actual | Notes |
+|---|---|---|---|---|
+| 16 | | | | |
+| 17 | | | | |
+
+**What you should take away:**
+- An LLM is the same training loop as in 02, predicting the next token.
+- Data, context length and training time shape what it can do.
+- The causal mask is what makes generation possible.
+- Temperature and top-k are decoding choices, not learning.
+
+Next: [04 agent experiments](../04_Build-Agent-From-Scratch/EXPERIMENTS.md).

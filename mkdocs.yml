@@ -244,8 +244,13 @@ nav:
       - '02 AI basics':
           - 11_AI-Agents/02_AI-Basics-Neural-Networks/README.md
           - 'Example project (every file explained)': 11_AI-Agents/02_AI-Basics-Neural-Networks/my-ai-project/README.md
-      - '03 Build an LLM from scratch': 11_AI-Agents/03_Build-LLM-From-Scratch/README.md
-      - '04 Build an agent from scratch': 11_AI-Agents/04_Build-Agent-From-Scratch/README.md
+          - 'Experiments worksheet': 11_AI-Agents/02_AI-Basics-Neural-Networks/EXPERIMENTS.md
+      - '03 Build an LLM from scratch':
+          - 11_AI-Agents/03_Build-LLM-From-Scratch/README.md
+          - 'Experiments worksheet': 11_AI-Agents/03_Build-LLM-From-Scratch/EXPERIMENTS.md
+      - '04 Build an agent from scratch':
+          - 11_AI-Agents/04_Build-Agent-From-Scratch/README.md
+          - 'Experiments worksheet': 11_AI-Agents/04_Build-Agent-From-Scratch/EXPERIMENTS.md
       - '05 Build a multi-agent system from scratch': 11_AI-Agents/05_Build-MAS-From-Scratch/README.md
       - '06 Lesson 1: PDF chatbot with your own model': 11_AI-Agents/06_PDF-Chatbot-Own-Model-FirstLesson/README.md
       - '07 Lesson 2: from agent to multi-agent system': 11_AI-Agents/07_PDF-Agents-To-MAS-SecondLesson/README.md

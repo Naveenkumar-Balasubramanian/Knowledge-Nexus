@@ -26,6 +26,8 @@ flowchart LR
     CK --> T5["Step 5<br/>generate text"]
 ```
 
+**Hands-on worksheet:** [EXPERIMENTS.md](EXPERIMENTS.md): 15 changes to the LLM (layers, context, learning rate, tokenizer, removing the causal mask, ...), each with the expected result and an empty *Actual* column.
+
 ## Run it
 
 ```bash

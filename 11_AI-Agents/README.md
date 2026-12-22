@@ -5,6 +5,17 @@
 
 Large language models, agents built on them, multi-agent systems, and how they are attacked and defended.
 
+## Learning path
+
+Start at 02 and move right: each project adds one idea on top of the last. The use cases at the bottom show how the pieces combine. Each of 02, 03 and 04 has an `EXPERIMENTS.md` worksheet: change one thing, predict, run, and fill in what really happened.
+
+![Learning AI step by step: what you learn in 02 my-ai-project, 03 LLM, 04 agent and 05 MAS, and how they combine in real use cases](diagrams/learning_path.svg)
+
+<sub>Picture source: [diagrams/make_learning_path.py](diagrams/make_learning_path.py) (a PNG copy is in the same folder).</sub>
+
+## Projects
+
+
 | Project | What it is | Start with |
 |---|---|---|
 | [AI-Trends](AI-Trends.md) | **Keep up with AI:** newsletters to follow (TLDR AI and its 13 sister editions, AI Secret, The Rundown AI / Robotics / Tech), each with its link | [Page](AI-Trends.md) |

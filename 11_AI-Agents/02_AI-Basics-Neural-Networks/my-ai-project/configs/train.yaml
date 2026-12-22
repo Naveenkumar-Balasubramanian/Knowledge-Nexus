@@ -36,7 +36,7 @@ data:
   stratify: true                  # keep the same fault ratio in every split
 
 features:
-  scaling: standard               # standard = (x - mean) / std, computed on TRAIN only
+  scaling: standard               # standard = (x - mean) / std, computed on TRAIN only; none = raw values
   add_ratio_feature: true         # engineered feature: temp per 1000 rpm
 
 model:
