@@ -1,8 +1,13 @@
-"""Tests. Run either way (no pytest needed):
+"""Tests (the last one also checks basic_model.c). Run either way (no pytest needed):
     python test_basic_model.py
     python -m pytest -q
 """
 import math
+import re
+import shutil
+import subprocess
+import tempfile
+from pathlib import Path
 
 import basic_model as b
 
@@ -52,6 +57,25 @@ def test_generation_ends_and_uses_known_words():
     for seed in range(5):
         text = b.generate(m, VOCAB, STOI, "the", greedy=False, seed=seed)
         assert text.startswith("the") and all(w in STOI for w in text.split())
+
+
+def test_c_version_learns_the_same_probabilities():
+    """Compile basic_model.c (if gcc or clang is installed) and compare its result with the Python version.
+    The random start differs between C and Python, but both must learn the true probabilities."""
+    cc = shutil.which("gcc") or shutil.which("clang") or shutil.which("cc")
+    if cc is None:
+        print("   (skipped: no C compiler found)")
+        return
+    here = Path(__file__).resolve().parent
+    exe = Path(tempfile.mkdtemp()) / "basic_model_c"
+    subprocess.run([cc, "-std=c99", "-O2", "-o", str(exe), str(here / "basic_model.c"), "-lm"], check=True)
+    out = subprocess.run([str(exe)], capture_output=True, text=True, check=True).stdout
+    line = next(l for l in out.splitlines() if "after 'the':" in l)
+    probs = {w: int(p) for w, p in re.findall(r"(\S+) (\d+)%", line)}
+    assert probs["car"] in (37, 38) and probs["oil"] in (12, 13)
+    assert probs["engine"] == 25 and probs["driver"] == 25
+    final = float(re.findall(r"average loss (\d\.\d+)", out)[-1])
+    assert final < 0.8
 
 
 if __name__ == "__main__":

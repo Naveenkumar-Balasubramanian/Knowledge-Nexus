@@ -1,0 +1,35 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build C version (gcc)",
+      "type": "shell",
+      "command": "gcc -std=c99 -O2 -Wall -Wextra -o basic_model basic_model.c -lm",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": [
+        "$gcc"
+      ]
+    },
+    {
+      "label": "run C version",
+      "type": "shell",
+      "command": "./basic_model",
+      "dependsOn": "build C version (gcc)",
+      "windows": {
+        "command": ".\\basic_model.exe"
+      }
+    },
+    {
+      "label": "run C version --explain",
+      "type": "shell",
+      "command": "./basic_model --explain",
+      "dependsOn": "build C version (gcc)",
+      "windows": {
+        "command": ".\\basic_model.exe --explain"
+      }
+    }
+  ]
+}

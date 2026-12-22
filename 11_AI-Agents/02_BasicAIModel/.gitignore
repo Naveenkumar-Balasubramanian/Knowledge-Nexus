@@ -1,3 +1,13 @@
 __pycache__/
 .venv/
 env/
+# C build outputs
+basic_model
+basic_model.exe
+*.o
+*.obj
+bin/
+obj/
+.vs/
+x64/
+*.vcxproj.user

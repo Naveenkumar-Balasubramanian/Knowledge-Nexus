@@ -1,13 +1,14 @@
 # 02 Basic AI model: 5 sentences, tokens, training and inference, line by line
 
 > [!WARNING]
-> **Heads-up: how this content was made.** This project was written **with the help of Claude** (Anthropic's AI assistant). The code was run, its 7 tests pass, and every output on this page is copied from a real run.
+> **Heads-up: how this content was made.** This project was written **with the help of Claude** (Anthropic's AI assistant). The code was run, its 8 tests pass (the last one compiles and checks the C version), and every output on this page is copied from a real run. The C version compiles without warnings with GCC and Clang (`-Wall -Wextra -Wpedantic -Wconversion`) and for Windows with MinGW, and is clean under AddressSanitizer and UndefinedBehaviorSanitizer.
 
 [← AI agents](../README.md) · Before: [01 Python for beginners](../01_Python-For-Beginners/README.md) · Next: [03 AI basics: neural networks](../03_AI-Basics-Neural-Networks/README.md)
 
 **What you build:** the smallest possible language model. It reads **5 short sentences** and learns **which word comes next**. Then it writes new sentences on its own.
 
 - It's **pure Python**: no NumPy, no PyTorch, **nothing to install**, and it runs in 0.2 seconds.
+- The **same model in C**, `basic_model.c`, sits next to it: same sections, same printed story, a comment on every line. If you know C better than Python, read the C file first. See [the C version](#the-c-version-basic_modelc).
 - It has 176 numbers (parameters).
 - It uses the same steps as ChatGPT or Claude, just tiny.
 
@@ -25,12 +26,22 @@
 cd 11_AI-Agents/02_BasicAIModel
 python basic_model.py              # the whole story, printed in 6 sections
 python basic_model.py --explain    # ONE training step with every number shown
-python test_basic_model.py         # 7 passed (no pytest needed)
+python test_basic_model.py         # 8 passed (no pytest needed)
+```
+
+The C version:
+
+```bash
+gcc -std=c99 -O2 -Wall -o basic_model basic_model.c -lm   # Linux / Ubuntu VM / WSL
+./basic_model                      # the same 6-part story
+./basic_model --explain            # the same single step, every number printed
 ```
 
 **Visual Studio:** open `basic-ai-model.sln` and press **Ctrl+F5**. It needs no environment and no packages, because it uses only Python's standard library.
 
-**VS Code:** use **Run and Debug** and pick "whole story" or "one step explained".
+**VS Code:** use **Run and Debug** and pick "whole story" or "one step explained". For C, use **Terminal → Run Task → run C version** (needs gcc).
+
+**Visual Studio, C version:** open `basic-model-c.sln` and press **Ctrl+F5**. It needs the **Desktop development with C++** workload, which also builds C. For the single-step view, set **Project → Properties → Debugging → Command Arguments** to `--explain`.
 
 ## The whole picture
 
@@ -335,6 +346,51 @@ Run `python basic_model.py` with the option shown, or edit the line named. Write
 | 9 | Start from another word: `generate(..., start="driver")` | Greedy gives "driver starts the car" | | |
 | 10 | Change `seed=42` in `init_model` | Different random start; the final probabilities are almost the same. The data decides the result, not the starting point. | | |
 
+## The C version (`basic_model.c`)
+
+The same model, written in C99 with only the standard library. The sections, function names and printed story are the same as in Python, and every line has a comment. If you're more at home in C, read it first, then compare.
+
+### The same lines, side by side
+
+| What | Python (`basic_model.py`) | C (`basic_model.c`) |
+|---|---|---|
+| The model | `{"E": E, "W": W, ...}` (lists of lists) | `typedef struct { double E[32][64]; double W[64][32]; int dim, V; } Model;` (fixed arrays) |
+| Tokenize | `sentence.lower().split() + [END]` | `tolower()` in a loop, `strtok(buf, " ")`, `strcpy(tokens[n++], END)` |
+| Word → id | `stoi["the"]` (dictionary) | `stoi("the")`: a loop with `strcmp` |
+| Score every next word | `[sum(e[d] * W[d][j] for d in ...) for j in ...]` | two nested `for` loops: `logits[j] += e[d] * m->W[d][j];` |
+| Softmax | `[math.exp(s - top) for s in scores]`, then divide | `out[i] = exp(scores[i] - top); total += out[i];`, then divide |
+| Gradient | `dlogits = probs[:]; dlogits[target] -= 1.0` | copy loop, then `dlogits[target] -= 1.0;` |
+| Update | `model["W"][d][j] -= lr * e[d] * dlogits[j]` | `m->W[d][j] -= lr * e[d] * dlogits[j];` (identical maths) |
+| Shuffle | `rnd.shuffle(order)` | Fisher–Yates loop with `rng_uniform()` |
+| Sampling | `rnd.choices(range(V), weights=probs)` | draw `u` in [0, 1), add up `probs[j]` until the total passes `u` |
+| Random numbers | `random.Random(seed)`, `rnd.gauss(0, 0.5)` | a small **xorshift64\*** generator, plus the Box–Muller formula for the bell curve |
+
+### Differences you will notice
+
+- **Different random numbers.** C can't reproduce Python's random generator, so the starting weights differ. Before training, the C model guesses "a 21%" after "the", and the Python model guesses "starts 19%". After training, **both learn the same probabilities**, because the data decides the result, not the start. The 8th test checks exactly this.
+- **Fixed sizes.** C needs array sizes in advance (`MAX_TOKENS 32`, `MAX_DIM 64`, `MAX_PAIRS 128`). `main()` refuses `--dim` above 64, so the arrays can't overflow.
+- **Memory.** The whole model is 176 `double`s, 1,408 bytes; the arrays reserve about 32 KB. That is how a model ends up on an ECU or a microcontroller: fixed arrays, no heap allocation.
+
+### Real output of the C version (parts 5 and 6)
+
+```text
+   a random guess has loss ln(11) = 2.398; the best possible on this data is 0.751
+  epoch    1   learning rate 0.300   average loss 2.544
+  epoch  300   learning rate 0.010   average loss 0.768
+
+   after 'the': car 38%, engine 25%, driver 25%, oil 12%
+   after 'car': needs 34%, <end> 33%, starts 32%, checks 1%
+   after 'needs': a 50%, oil 48%, car 1%, engine 0%
+
+   greedy (always the top word):   the car needs a key
+   sampled (dice roll, seed 0):    the driver checks the driver checks the car needs oil
+   sampled (dice roll, seed 1):    the driver starts the a key
+```
+
+**Look at "the driver starts the a key".** After "the", the model gives "a" only **0.46%**, because "the a" never occurs in the data. But a dice roll can still land on it. Sampling occasionally picks a very unlikely word, and from then on the sentence can go wrong. That's a small version of how LLMs sometimes produce nonsense.
+
+Its single-step view (`--explain`) shows the same pattern as Python, with different starting numbers: `P(car | the)` goes from 14.8% to 38.8% in one update.
+
 ## How this grows into a real LLM
 
 | This project | Next project | Real LLM |
@@ -351,8 +407,10 @@ Run `python basic_model.py` with the option shown, or edit the line named. Write
 | File | What it is |
 |---|---|
 | `basic_model.py` | The whole model: data, tokenizer, pairs, model, training, inference. About 300 lines: **every line of code has a comment** explaining it, either at the end of the line or on the line above. |
-| `test_basic_model.py` | 7 tests: tokens, pairs, softmax, one step improves, training reaches the real probabilities, the best possible loss, generation |
-| `basic-ai-model.sln`, `basic-ai-model.pyproj` | Visual Studio (F5 runs the whole story) |
-| `.vscode/launch.json` | VS Code: whole story, one step explained, tests |
+| `basic_model.c` | The same model in C99, every line commented. Build with `gcc -std=c99 -O2 -o basic_model basic_model.c -lm`. |
+| `test_basic_model.py` | 8 tests: tokens, pairs, softmax, one step improves, training reaches the real probabilities, the best possible loss, generation, and the C version learns the same probabilities (skipped if no C compiler) |
+| `basic-ai-model.sln`, `basic-ai-model.pyproj` | Visual Studio, Python version (F5 runs the whole story) |
+| `basic-model-c.sln`, `basic-model-c.vcxproj` | Visual Studio, C version (Ctrl+F5 builds and runs it) |
+| `.vscode/launch.json`, `.vscode/tasks.json` | VS Code: Python run configurations; C build and run tasks |
 
 Next: [03 AI basics: neural networks](../03_AI-Basics-Neural-Networks/README.md), with hidden layers, real data, metrics and the full project layout.
