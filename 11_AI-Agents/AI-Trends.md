@@ -34,9 +34,42 @@ A short list of daily and weekly newsletters for keeping up with AI: new models,
 
 ## Important tools, utilities and frameworks
 
-| Description | Link |
-|---|---|
-| **Run powerful open models on your own hardware.** Magnitude is a free, open-source (Apache 2.0) inference engine. It runs large open models on one ordinary Mac or PC by splitting each model across GPU memory, system RAM and SSD, and loading the parts it needs next ahead of time. It works on Apple Silicon, NVIDIA, AMD and Intel GPUs, or CPU only, on macOS, Linux and Windows. | [Magnitude](https://magnitude.dev/) |
+| Description | How it works | Link |
+|---|---|---|
+| **Run powerful open models on your own hardware.** Magnitude is a free, open-source (Apache 2.0) inference engine. It runs large open models on one ordinary Mac or PC by splitting each model across GPU memory, system RAM and SSD, and loading the parts it needs next ahead of time. It works on Apple Silicon, NVIDIA, AMD and Intel GPUs, or CPU only, on macOS, Linux and Windows. | Built for mixture-of-experts (MoE) models, where only a few of the model's many "experts" run for each token. The GPU keeps the always-used shared layers and the busiest experts, RAM keeps the next busiest, and the SSD holds the rest. While one token is computed, it predicts the experts needed next and moves them up a tier in time. [Diagrams ↓](#how-magnitude-works)<br/><img src="diagrams/magnitude-tiers.png" alt="Magnitude memory tiers: SSD to RAM to GPU VRAM" width="320"/> | [Magnitude](https://magnitude.dev/) |
+
+### How Magnitude works
+
+**1. Where each part of the model lives.** A big MoE model is too large for one GPU. Magnitude keeps the "hot" parts close to the GPU and streams the rest.
+
+```mermaid
+flowchart LR
+    SSD[("NVMe SSD<br/>rarely used experts<br/>(read-only stream)")] -- "prefetch" --> RAM["System RAM<br/>often-used experts"]
+    RAM -- "prefetch" --> VRAM["GPU VRAM<br/>shared layers +<br/>most-used experts"]
+    VRAM --> OUT(["next token"])
+```
+
+**2. What happens for each token.** Only a small share of the experts is used per token (the site says about 5% in today's large open models). Loading the next ones while the current token is computed hides most of the SSD and RAM delay.
+
+```mermaid
+sequenceDiagram
+    participant App as Your app or agent<br/>(OpenAI-compatible API)
+    participant GPU as GPU: shared layers + cached experts
+    participant P as Prefetcher
+    participant Mem as RAM / SSD
+    App->>GPU: prompt
+    loop every token
+        GPU->>GPU: run shared layers, router picks a few experts
+        GPU->>P: which experts are likely next?
+        P->>Mem: fetch predicted experts (SSD to RAM to VRAM)
+        Mem-->>GPU: experts ready before they are needed
+        GPU-->>App: next token (a small draft model guesses ahead to speed this up)
+    end
+```
+
+**3. Why it matters for this repo.** A local model needs no API key and sends no data to the cloud. That suits the offline labs here, such as the [PDF chatbot](03_PDF-Chatbot-Own-Model-FirstLesson/README.md) and the [MCP demo](11_MCP-Demo/README.md) agent. Its server also takes OpenAI-style requests, so most agent code can point at it.
+
+Details above come from the Magnitude website (December 2026). The site doesn't say how it predicts the next experts.
 
 ## How to use them for this repo
 
