@@ -22,6 +22,7 @@ Large language models, agents built on them, multi-agent systems, and how they a
 | [12_Backprop_Detection_MAS](12_Backprop_Detection_MAS/) | 20 backprop-trained detector agents voting on CAN-bus attacks | [README](12_Backprop_Detection_MAS/README.md) |
 | [13_MAS-Consensus-Attack-Lab](13_MAS-Consensus-Attack-Lab/) | Distributed consensus under Byzantine attack, with the W-MSR defense | [README](13_MAS-Consensus-Attack-Lab/README.md) |
 | [14_MCP-Demo](14_MCP-Demo/) | Small MCP demo: a fake "garage" server (tools, resources, prompt), a client, an agent with a rule-based or Claude brain, Claude Desktop and VS Code set-up, and the security lessons (input validation, allowlist, confirm-before-write, tool poisoning) | [README](14_MCP-Demo/README.md) |
+| [50_AI_Architecture](50_AI_Architecture/) | **AI architecture:** the 8 layers of an AI system, which architecture fits which use case (RAG, agent, MAS, fine-tuning, classic ML, edge), alternatives compared, and a **Security in AI** diagram mapping OWASP LLM and agentic risks to controls | [README](50_AI_Architecture/README.md) |
 | [100_AI-Certifications](100_AI-Certifications/) | All major AI certifications (AWS, Microsoft, Google, NVIDIA, Databricks, Oracle, Anthropic, CompTIA, ISACA, IAPP) plus offensive AI red-teaming certs (TryHackMe, HTB, OffSec, SecOps Group, Practical DevSecOps, GIAC, EC-Council) with fees, exam length, study hours and a suggested path | [README](100_AI-Certifications/README.md) |
 
 Also here:

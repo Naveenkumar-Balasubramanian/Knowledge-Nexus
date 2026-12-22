@@ -270,6 +270,7 @@ nav:
       - '12 Backprop Detection MAS': 11_AI-Agents/12_Backprop_Detection_MAS/README.md
       - '13 MAS Consensus Attack Lab': 11_AI-Agents/13_MAS-Consensus-Attack-Lab/README.md
       - '14 MCP demo (server, client, agent)': 11_AI-Agents/14_MCP-Demo/README.md
+      - '50 AI architecture and security': 11_AI-Agents/50_AI_Architecture/README.md
       - '100 AI certifications incl. offensive (cost and hours)': 11_AI-Agents/100_AI-Certifications/README.md
       - Reading list: 11_AI-Agents/Basics.md
   - Cyberattacks: 12_Cyberattacks/README.md
