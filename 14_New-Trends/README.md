@@ -54,7 +54,7 @@ Workloads that stay encrypted even from the cloud host or hypervisor: **AMD SEV-
 | Prompt injection, tool misuse, data/memory poisoning, model theft, insecure agent-to-agent protocols (OWASP Top 10 for LLM applications) | Faster log triage and alert correlation in a VSOC, AI-assisted fuzzing and code review, threat-model drafting |
 | Edge AI on NPUs (e.g. the QCS6490 on the Dragon Q6A): model integrity, secure model updates | Anomaly detection on CAN/Ethernet traffic |
 
-→ [AI-Agents](../11_AI-Agents/) (attacks, defences, multi-agent consensus attacks), [LLM Engineering Path](../11_AI-Agents/05_LLM-Engineering-Path/) (guardrails, evaluation)
+→ [AI-Agents](../11_AI-Agents/) (attacks, defences, multi-agent consensus attacks), [LLM Engineering Path](../11_AI-Agents/08_LLM-Engineering-Path/) (guardrails, evaluation)
 
 ## 7. Supply-chain security
 

@@ -78,10 +78,11 @@ my-ai-project/
 |---|---|
 | [01 Python for beginners](../01_Python-For-Beginners/) | the Python you need for everything below |
 | **02 (this one)** | 4, 5, 6 on the smallest possible problem |
-| [03 Lesson 1: PDF chatbot](../03_PDF-Chatbot-Own-Model-FirstLesson/) | 2 (PDF data), 4 to 7 with real models |
-| [04 Lesson 2: agents to MAS](../04_PDF-Agents-To-MAS-SecondLesson/) | 7 and 8: systems built around models |
-| [05 LLM Engineering Path](../05_LLM-Engineering-Path/) | every step, for LLMs |
-| [08 Tiny LLM Agent](../08_Tiny_LLM_Agent/) | a transformer from scratch: the next step after this page |
+| [06 Lesson 1: PDF chatbot](../06_PDF-Chatbot-Own-Model-FirstLesson/) | 2 (PDF data), 4 to 7 with real models |
+| [07 Lesson 2: agents to MAS](../07_PDF-Agents-To-MAS-SecondLesson/) | 7 and 8: systems built around models |
+| [08 LLM Engineering Path](../08_LLM-Engineering-Path/) | every step, for LLMs |
+| [03 Build an LLM from scratch](../03_Build-LLM-From-Scratch/) | a transformer from scratch: the next step after this page |
+| [11 Tiny LLM Agent](../11_Tiny_LLM_Agent/) | a tiny transformer in pure NumPy, used as an agent's brain |
 
 ---
 
@@ -183,7 +184,7 @@ One pass over all training data is an **epoch**. Training is just this loop, rep
 | plain gradient descent, 4 examples | Adam, trillions of tokens, thousands of GPUs |
 | 17 parameters | billions of parameters |
 
-The loop in B3 is the same. Continue with [08 Tiny LLM Agent](../08_Tiny_LLM_Agent/) to see a
+The loop in B3 is the same. Continue with [03 Build an LLM from scratch](../03_Build-LLM-From-Scratch/README.md), or [11 Tiny LLM Agent](../11_Tiny_LLM_Agent/), to see a
 transformer built the same way.
 
 ---

@@ -1,0 +1,73 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "1 tokenizer",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/step1_tokenizer.py",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "2 data",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/step2_data.py",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "3 attention by hand",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/step3_attention_by_hand.py",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "4 train (quick: 300 steps)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/step4_train.py",
+      "args": [
+        "--steps",
+        "300"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "4 train (full)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/step4_train.py",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "5 generate",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/step5_generate.py",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "tests",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "args": [
+        "-q"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}

@@ -67,7 +67,7 @@ sequenceDiagram
     end
 ```
 
-**3. Why it matters for this repo.** A local model needs no API key and sends no data to the cloud. That suits the offline labs here, such as the [PDF chatbot](03_PDF-Chatbot-Own-Model-FirstLesson/README.md) and the [MCP demo](11_MCP-Demo/README.md) agent. Its server also takes OpenAI-style requests, so most agent code can point at it.
+**3. Why it matters for this repo.** A local model needs no API key and sends no data to the cloud. That suits the offline labs here, such as the [PDF chatbot](06_PDF-Chatbot-Own-Model-FirstLesson/README.md) and the [MCP demo](14_MCP-Demo/README.md) agent. Its server also takes OpenAI-style requests, so most agent code can point at it.
 
 Details above come from the Magnitude website (December 2026). The site doesn't say how it predicts the next experts.
 
@@ -75,7 +75,7 @@ Details above come from the Magnitude website (December 2026). The site doesn't 
 
 - **Pick one daily newsletter** (TLDR AI or The Rundown AI) so the same stories don't arrive several times.
 - **Most useful TLDR editions for this repo:** **1i InfoSec** (vulnerabilities, attacks), **1g Hardware** (semiconductors, robotics) and **1l IT** (cloud, enterprise security).
-- **Look for security news:** new model releases, agent and MCP tools, AI supply-chain incidents and jailbreak research. These feed the AI-security parts of this repo: [AI agents](README.md), [AI certifications and offensive AI](100_AI-Certifications/README.md), and [11 MCP demo](11_MCP-Demo/README.md).
+- **Look for security news:** new model releases, agent and MCP tools, AI supply-chain incidents and jailbreak research. These feed the AI-security parts of this repo: [AI agents](README.md), [AI certifications and offensive AI](100_AI-Certifications/README.md), and [14 MCP demo](14_MCP-Demo/README.md).
 - **Robotics and automotive:** The Rundown Robotics often covers on-device AI models for robots and humanoids. That is close to edge-AI on boards like the [Dragon Q6A](../03_Security-Architecture/Qualcomm-QCS6490/README.md).
 - **Check the source:** newsletters summarise. Before you rely on a claim, open the original paper, vendor post or advisory linked in the issue.
 

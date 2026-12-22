@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "garage-demo": {
+      "command": "C:\\Users\\YOU\\Knowledge-Nexus\\11_AI-Agents\\14_MCP-Demo\\.venv\\Scripts\\python.exe",
+      "args": ["C:\\Users\\YOU\\Knowledge-Nexus\\11_AI-Agents\\14_MCP-Demo\\server.py"]
+    }
+  }
+}

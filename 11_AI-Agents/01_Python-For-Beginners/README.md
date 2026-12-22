@@ -246,8 +246,8 @@ Read the **last line** of the traceback first: it names the error type. The line
 ## 7. What next
 
 1. [02 AI basics](../02_AI-Basics-Neural-Networks/): project structure and a neural network from scratch, using lessons 10, 15 and 22.
-2. [06 AI Agents From Zero](../06_AI-Agents-From-Zero/): its `00_python_basics` folder is a second, shorter Python practice set.
-3. [03 Lesson 1: PDF chatbot](../03_PDF-Chatbot-Own-Model-FirstLesson/): your first real AI project.
+2. [09 AI Agents From Zero](../09_AI-Agents-From-Zero/): its `00_python_basics` folder is a second, shorter Python practice set.
+3. [06 Lesson 1: PDF chatbot](../06_PDF-Chatbot-Own-Model-FirstLesson/): your first real AI project.
 
 ## References
 
