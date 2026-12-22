@@ -350,7 +350,7 @@ Run `python basic_model.py` with the option shown, or edit the line named. Write
 
 | File | What it is |
 |---|---|
-| `basic_model.py` | The whole model: data, tokenizer, pairs, model, training, inference. About 200 lines with comments. |
+| `basic_model.py` | The whole model: data, tokenizer, pairs, model, training, inference. About 300 lines: **every line of code has a comment** explaining it, either at the end of the line or on the line above. |
 | `test_basic_model.py` | 7 tests: tokens, pairs, softmax, one step improves, training reaches the real probabilities, the best possible loss, generation |
 | `basic-ai-model.sln`, `basic-ai-model.pyproj` | Visual Studio (F5 runs the whole story) |
 | `.vscode/launch.json` | VS Code: whole story, one step explained, tests |
