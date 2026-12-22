@@ -3,7 +3,7 @@
 > [!WARNING]
 > **Heads-up: how this content was made.** This project was written **with the help of Claude** (Anthropic's AI assistant). The code was run, its 11 tests pass (they cover both versions, and compile and check the C files), and every output on this page is copied from a real run. The C version compiles without warnings with GCC and Clang (`-Wall -Wextra -Wpedantic -Wconversion`) and for Windows with MinGW, and is clean under AddressSanitizer and UndefinedBehaviorSanitizer.
 
-[← AI agents](../README.md) · Before: [01 Python for beginners](../01_Python-For-Beginners/README.md) · Next: [03 AI basics: neural networks](../03_AI-Basics-Neural-Networks/README.md)
+[← AI agents](../README.md) · No technical background? Read [AI explained simply](../AI-Explained-Simply.md) first · Before: [01 Python for beginners](../01_Python-For-Beginners/README.md) · Next: [03 AI basics: neural networks](../03_AI-Basics-Neural-Networks/README.md)
 
 **What you build:** the smallest possible language model. It reads **5 short sentences** and learns **which word comes next**. Then it writes new sentences on its own.
 

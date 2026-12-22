@@ -5,6 +5,8 @@
 
 Large language models, agents built on them, multi-agent systems, and how they are attacked and defended.
 
+**New to AI?** Start with [AI and LLMs explained simply](AI-Explained-Simply.md): what AI, LLMs and agents are, in plain words with everyday examples and no maths.
+
 ## Learning path
 
 Start at **02** and move right: each project adds one idea on top of the last. 02 shows the whole idea (tokens, training, inference) on 5 sentences; 03–06 build each part properly. The use cases at the bottom show how the pieces combine. 02 has an experiments table in its README, and 03, 04 and 05 each have an `EXPERIMENTS.md` worksheet: change one thing, predict, run, and fill in what really happened.
@@ -18,6 +20,7 @@ Start at **02** and move right: each project adds one idea on top of the last. 0
 
 | Project | What it is | Start with |
 |---|---|---|
+| [AI-Explained-Simply](AI-Explained-Simply.md) | **AI and LLMs for everyone:** what AI, machine learning, LLMs and agents are, why AI makes mistakes, where you already meet it, and six habits for using it safely. No maths, no jargon. | [Page](AI-Explained-Simply.md) |
 | [AI-Trends](AI-Trends.md) | **Keep up with AI:** newsletters to follow (TLDR AI and its 13 sister editions, AI Secret, The Rundown AI / Robotics / Tech), each with its link | [Page](AI-Trends.md) |
 | [01_Python-For-Beginners](01_Python-For-Beginners/) | **Start here if you are new to Python.** 23 short runnable lessons (variables to classes, files, errors, decorators, testing, NumPy) with pictures, a C/C++ comparison and VS Code / Visual Studio set-up | [README](01_Python-For-Beginners/README.md) |
 | [02_BasicAIModel](02_BasicAIModel/) | **How AI works in one file:** a next-word model trained on 5 sentences, in pure Python with nothing to install, **plus the same model in C**; a **2-sentence short version** and the 5-sentence full version, each with Visual Studio projects. Tokens, embeddings, softmax, loss, backprop, training loop, greedy and sampled generation, every line explained; one training step printed with all its numbers | [README](02_BasicAIModel/README.md) |

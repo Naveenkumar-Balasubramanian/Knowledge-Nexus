@@ -239,6 +239,7 @@ nav:
       - Tools: 10_Coding-Rules/Tools.md
   - AI Agents:
       - 11_AI-Agents/README.md
+      - 'AI and LLMs explained simply': 11_AI-Agents/AI-Explained-Simply.md
       - 'AI trends (newsletters)': 11_AI-Agents/AI-Trends.md
       - '01 Python for beginners': 11_AI-Agents/01_Python-For-Beginners/README.md
       - '02 Basic AI model (5 sentences, line by line)': 11_AI-Agents/02_BasicAIModel/README.md
