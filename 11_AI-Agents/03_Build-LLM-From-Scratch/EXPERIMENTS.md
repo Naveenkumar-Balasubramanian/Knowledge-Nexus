@@ -36,12 +36,28 @@ python step5_generate.py --prompt "## Secure boot" --tokens 80     # one sample 
 
 **Why:** the code is fine. The Python that Visual Studio runs doesn't have the project's packages installed yet.
 
-**Fix in Visual Studio** (easiest, and once per project):
-1. Visual Studio shows a yellow bar at the top: *"Python package specification file "requirements.txt" was detected"*. Click **Create virtual environment**.
-2. Keep the name `env`, check that **Install packages from file** points to `requirements.txt`, and click **Create**. Wait until the Output window says the packages are installed.
-3. Run again with **Ctrl+F5**.
+**Fix in Visual Studio** (once per project; this is the fix that worked):
+1. In **Solution Explorer**, right-click **Python Environments** (under the project) and choose **Add Environment…**.
+2. Fill in the dialog as in the picture, then click **Create**:
 
-If the yellow bar is gone: in Solution Explorer, right-click **Python Environments**, choose **Add Environment…**, then **Virtual environment**, and follow steps 2–3 above.
+   | Field | Value |
+   |---|---|
+   | Left side | **Virtual environment** |
+   | Project | this project |
+   | Name | `env` |
+   | Base interpreter | your Python 3 (3.11 or newer; for example 3.14) |
+   | Location | the project folder, `D:\Knowledge-Nexus\11_AI-Agents\03_Build-LLM-From-Scratch\` |
+   | Install packages from file | `requirements.txt` in that folder |
+   | Set as current environment | ticked |
+
+3. Wait until the **Output** window says the packages are installed. The first time takes a few minutes; for project 03, PyTorch is a large download.
+4. Run again with **Ctrl+F5**.
+
+![Visual Studio "Add environment" dialog: Virtual environment, name env, base interpreter Python 3.14, packages from requirements.txt](../diagrams/vs-add-environment.png)
+
+*The dialog for project 02. For other projects, only Project, Location and the requirements file path change.*
+
+Shortcut: if Visual Studio shows a yellow bar saying *"requirements.txt" was detected*, click **Create virtual environment**. It opens the same dialog.
 
 **Fix from a command prompt** (installs into your main Python; this only works if that is the interpreter shown **in bold** under *Python Environments* in Visual Studio):
 
@@ -55,7 +71,7 @@ py -m pip install -r requirements.txt
 
 **Still the same error after installing?** Visual Studio is running a different Python. Open *Python Environments* and make sure the environment you just created (`env`) is the bold, active one. If it isn't, right-click it and choose **Activate Environment**.
 
-**Why the extra torch line:** your laptop has no GPU, and the CPU-only PyTorch build is a much smaller download (a few hundred MB instead of several GB). Install it first, so that `requirements.txt` doesn't pull in the large GPU build.
+**About the torch line:** on **Windows**, the normal `pip install torch` (and so the *Add Environment* dialog) already installs the CPU-only build, so you don't need the extra line. On **Linux** (your Ubuntu VM), the default build includes the large GPU libraries; install from the CPU index first, as shown, to save several GB.
 
 
 ## Experiments

@@ -1,5 +1,5 @@
-# CPU-only PyTorch is enough. On Windows/Linux without a GPU, a smaller download:
-#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+# CPU-only PyTorch is enough. On Windows, plain `pip install torch` is already the CPU build.
+# On Linux, install the smaller CPU build first:  pip install torch --index-url https://download.pytorch.org/whl/cpu
 torch>=2.4
 numpy>=2.0
 matplotlib>=3.9

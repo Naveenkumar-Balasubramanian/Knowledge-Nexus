@@ -38,12 +38,28 @@ About 8% of rows are faults, so a model that **always says "OK"** still gets abo
 
 **Why:** the code is fine. The Python that Visual Studio runs doesn't have the project's packages installed yet.
 
-**Fix in Visual Studio** (easiest, and once per project):
-1. Visual Studio shows a yellow bar at the top: *"Python package specification file "requirements.txt" was detected"*. Click **Create virtual environment**.
-2. Keep the name `env`, check that **Install packages from file** points to `requirements.txt`, and click **Create**. Wait until the Output window says the packages are installed.
-3. Run again with **Ctrl+F5**.
+**Fix in Visual Studio** (once per project; this is the fix that worked):
+1. In **Solution Explorer**, right-click **Python Environments** (under the project) and choose **Add Environment…**.
+2. Fill in the dialog as in the picture, then click **Create**:
 
-If the yellow bar is gone: in Solution Explorer, right-click **Python Environments**, choose **Add Environment…**, then **Virtual environment**, and follow steps 2–3 above.
+   | Field | Value |
+   |---|---|
+   | Left side | **Virtual environment** |
+   | Project | this project |
+   | Name | `env` |
+   | Base interpreter | your Python 3 (3.11 or newer; for example 3.14) |
+   | Location | the project folder, `D:\Knowledge-Nexus\11_AI-Agents\02_AI-Basics-Neural-Networks\my-ai-project\` |
+   | Install packages from file | `requirements.txt` in that folder |
+   | Set as current environment | ticked |
+
+3. Wait until the **Output** window says the packages are installed. The first time takes a few minutes; for project 03, PyTorch is a large download.
+4. Run again with **Ctrl+F5**.
+
+![Visual Studio "Add environment" dialog: Virtual environment, name env, base interpreter Python 3.14, packages from requirements.txt](../diagrams/vs-add-environment.png)
+
+*The dialog for project 02. For other projects, only Project, Location and the requirements file path change.*
+
+Shortcut: if Visual Studio shows a yellow bar saying *"requirements.txt" was detected*, click **Create virtual environment**. It opens the same dialog.
 
 **Fix from a command prompt** (installs into your main Python; this only works if that is the interpreter shown **in bold** under *Python Environments* in Visual Studio):
 
