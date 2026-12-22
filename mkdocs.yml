@@ -275,7 +275,8 @@ nav:
       - IoT Security Research Guide: 13_Ethical-Hacking-Lab/IoT_Security_Research_Guide.md
   - New Trends:
       - 14_New-Trends/README.md
-      - "Case study: Danfoss refrigeration attack (2026)": 14_New-Trends/Danfoss-Refrigeration-Controller-Attack-2026.md
+      - "01 AI trends (newsletters)": 14_New-Trends/01_AI-Trends.md
+      - "02 Case study: Danfoss refrigeration attack (2026)": 14_New-Trends/02_Danfoss-Refrigeration-Controller-Attack-2026.md
   - Arm Profiles:
       - 15_Arm-Profiles/README.md
       - Arm core internals: 15_Arm-Profiles/Arm-Core-Internals.md

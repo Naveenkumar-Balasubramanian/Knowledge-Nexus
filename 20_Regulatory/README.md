@@ -57,4 +57,4 @@ flowchart TB
 
 ## Related
 
-- [Standards (19_Standards)](../19_Standards/README.md) · [NIST publications](../16_NIST-Cybersecurity/README.md) · [Danfoss case study (why regulation matters)](../14_New-Trends/Danfoss-Refrigeration-Controller-Attack-2026.md)
+- [Standards (19_Standards)](../19_Standards/README.md) · [NIST publications](../16_NIST-Cybersecurity/README.md) · [Danfoss case study (why regulation matters)](../14_New-Trends/02_Danfoss-Refrigeration-Controller-Attack-2026.md)
