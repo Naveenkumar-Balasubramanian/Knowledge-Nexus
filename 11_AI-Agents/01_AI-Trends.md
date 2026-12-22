@@ -1,6 +1,6 @@
 # 01 AI trends: newsletters to follow
 
-[← New trends](README.md) · Next: [02 Danfoss case study](02_Danfoss-Refrigeration-Controller-Attack-2026.md)
+[← AI agents](README.md) · Related: [New trends in embedded and automotive security](../14_New-Trends/README.md)
 
 > [!WARNING]
 > **Heads-up: how this content was made.** This list was put together **with the help of Claude** (Anthropic's AI assistant), from each newsletter's own website. It was checked in December 2026. Reader numbers are what each newsletter says about itself, and they change often. All the newsletters listed are free to subscribe to.
@@ -36,7 +36,7 @@ A short list of daily and weekly newsletters for keeping up with AI: new models,
 
 - **Pick one daily newsletter** (TLDR AI or The Rundown AI) so the same stories don't arrive several times.
 - **Most useful TLDR editions for this repo:** **1i InfoSec** (vulnerabilities, attacks), **1g Hardware** (semiconductors, robotics) and **1l IT** (cloud, enterprise security).
-- **Look for security news:** new model releases, agent and MCP tools, AI supply-chain incidents and jailbreak research. These feed the AI-security parts of this repo: [AI agents](../11_AI-Agents/README.md), [AI certifications and offensive AI](../11_AI-Agents/100_AI-Certifications/README.md), and [11 MCP demo](../11_AI-Agents/11_MCP-Demo/README.md).
+- **Look for security news:** new model releases, agent and MCP tools, AI supply-chain incidents and jailbreak research. These feed the AI-security parts of this repo: [AI agents](README.md), [AI certifications and offensive AI](100_AI-Certifications/README.md), and [11 MCP demo](11_MCP-Demo/README.md).
 - **Robotics and automotive:** The Rundown Robotics often covers on-device AI models for robots and humanoids. That is close to edge-AI on boards like the [Dragon Q6A](../03_Security-Architecture/Qualcomm-QCS6490/README.md).
 - **Check the source:** newsletters summarise. Before you rely on a claim, open the original paper, vendor post or advisory linked in the issue.
 

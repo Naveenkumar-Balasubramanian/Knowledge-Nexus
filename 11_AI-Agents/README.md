@@ -7,6 +7,7 @@ Large language models, agents built on them, multi-agent systems, and how they a
 
 | Project | What it is | Start with |
 |---|---|---|
+| [01_AI-Trends.md](01_AI-Trends.md) | **Keep up with AI:** newsletters to follow (TLDR AI and its 13 sister editions, AI Secret, The Rundown AI / Robotics / Tech), each with its link | [Page](01_AI-Trends.md) |
 | [01_Python-For-Beginners](01_Python-For-Beginners/) | **Start here if you are new to Python.** 23 short runnable lessons (variables to classes, files, errors, decorators, testing, NumPy) with pictures, a C/C++ comparison and VS Code / Visual Studio set-up | [README](01_Python-For-Beginners/README.md) |
 | [02_AI-Basics-Neural-Networks](02_AI-Basics-Neural-Networks/) | How an AI project is structured, and how a neural network learns (forward pass, loss, backprop, gradient descent) with a runnable NumPy network; VS Code and Visual Studio set-ups | [README](02_AI-Basics-Neural-Networks/README.md) |
 | [03_PDF-Chatbot-Own-Model-FirstLesson](03_PDF-Chatbot-Own-Model-FirstLesson/) | **Lesson 1.** Step list: chatbot over your PDFs with a downloaded model (RAG + LoRA), your own GPT trained from scratch, and an MCP server, with a query router | [README](03_PDF-Chatbot-Own-Model-FirstLesson/README.md) |
