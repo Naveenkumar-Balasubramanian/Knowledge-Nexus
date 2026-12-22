@@ -32,6 +32,12 @@ A short list of daily and weekly newsletters for keeping up with AI: new models,
 
 1a–1m are the other editions of TLDR; their descriptions are paraphrased from TLDR's [newsletters page](https://tldr.tech/newsletters), which says the whole network has 8 million+ readers. 3a and 3b are sister newsletters from the same team as The Rundown AI.
 
+## Important tools, utilities and frameworks
+
+| Description | Link |
+|---|---|
+| **Run powerful open models on your own hardware.** Magnitude is a free, open-source (Apache 2.0) inference engine. It runs large open models on one ordinary Mac or PC by splitting each model across GPU memory, system RAM and SSD, and loading the parts it needs next ahead of time. It works on Apple Silicon, NVIDIA, AMD and Intel GPUs, or CPU only, on macOS, Linux and Windows. | [Magnitude](https://magnitude.dev/) |
+
 ## How to use them for this repo
 
 - **Pick one daily newsletter** (TLDR AI or The Rundown AI) so the same stories don't arrive several times.
@@ -40,6 +46,8 @@ A short list of daily and weekly newsletters for keeping up with AI: new models,
 - **Robotics and automotive:** The Rundown Robotics often covers on-device AI models for robots and humanoids. That is close to edge-AI on boards like the [Dragon Q6A](../03_Security-Architecture/Qualcomm-QCS6490/README.md).
 - **Check the source:** newsletters summarise. Before you rely on a claim, open the original paper, vendor post or advisory linked in the issue.
 
-## Add a newsletter
+## Add a newsletter or tool
 
 Add a row to the table with the next number. Use a sub-number (1n, 3c, …) for a sister edition of an existing newsletter. Put only the official website in the **Link** column.
+
+For a tool, add a row to the tools table: a short description in the first column and the official website in the **Link** column.
