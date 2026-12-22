@@ -5,6 +5,14 @@
 
 [← AI agents](../README.md) · Hands-on: [03 Build an LLM](../03_Build-LLM-From-Scratch/README.md) · [04 Build an agent](../04_Build-Agent-From-Scratch/README.md) · [05 Build a MAS](../05_Build-MAS-From-Scratch/README.md)
 
+**Pages in this folder:**
+
+| Page | What it covers |
+|---|---|
+| **This page** | The layers of an AI system, use cases, alternatives, the Security in AI diagram, frameworks |
+| [01 Concepts and design](01_Concepts-and-Design.md) | Gen AI, LLM, training, context engineering, RAG, tools and MCP, **agent harness**, agents vs workflows, MAS and A2A, evals, a 40-term glossary: each with a design diagram |
+| [02 Attacks and what to check](02_Attacks-and-Checklist.md) | **41 attacks** in 7 groups, each with how it works, what to check, the defence, its OWASP ID and a lab; plus a **44-item security review checklist** |
+
 **What this page answers:**
 1. What is an AI system made of, layer by layer?
 2. Which architecture fits which use case?
@@ -215,6 +223,9 @@ flowchart LR
 ```
 
 ### 4.1 Threat → defence → where to practise it
+
+The full list (41 attacks, each with a concrete test) and a release checklist are in [02 Attacks and what to check](02_Attacks-and-Checklist.md).
+
 
 | Threat | Layer | What happens | Defence | Practise it |
 |---|---|---|---|---|
