@@ -3,7 +3,7 @@
 > [!WARNING]
 > **Heads-up: how this content was made.** This page was written **with the help of Claude** (Anthropic's AI assistant) from public sources: OWASP, NIST, MITRE, EU law-firm summaries of the AI Act, and vendor documentation. Facts that change over time (regulation dates, risk lists) were checked in December 2026. Product names are examples, not recommendations; check the linked sources before you rely on them.
 
-[← AI agents](../README.md) · Hands-on: [03 Build an LLM](../03_Build-LLM-From-Scratch/README.md) · [04 Build an agent](../04_Build-Agent-From-Scratch/README.md) · [05 Build a MAS](../05_Build-MAS-From-Scratch/README.md)
+[← AI agents](../README.md) · Hands-on: [02 basic model](../02_BasicAIModel/README.md) · [04 Build an LLM](../04_Build-LLM-From-Scratch/README.md) · [05 Build an agent](../05_Build-Agent-From-Scratch/README.md) · [06 Build a MAS](../06_Build-MAS-From-Scratch/README.md)
 
 **Pages in this folder:**
 
@@ -69,13 +69,13 @@ flowchart TB
 
 | Layer | What it does | Examples | Built from scratch in this repo |
 |---|---|---|---|
-| 1 Interface | How people and systems reach the AI | Web chat, REST API, VS Code extension, car HMI | [14 MCP demo](../14_MCP-Demo/README.md) client |
-| 2 Orchestration | Decides the steps: call the model, call tools, loop, hand over between agents | Plain code, LangGraph, CrewAI, AutoGen/AG2, Semantic Kernel, OpenAI Agents SDK, Claude Agent SDK | [04 agent loop](../04_Build-Agent-From-Scratch/README.md), [05 MAS patterns](../05_Build-MAS-From-Scratch/README.md) |
-| 3 Knowledge and tools | Gives the model facts it wasn't trained on, and hands to act with | pgvector, Chroma, Qdrant, FAISS; MCP servers | [06 PDF chatbot (RAG)](../06_PDF-Chatbot-Own-Model-FirstLesson/README.md), [14 MCP demo](../14_MCP-Demo/README.md) |
-| 4 Models | Turn input into predictions or text | Claude, GPT, Gemini (cloud); Llama, Qwen, Mistral, Gemma (open weights); scikit-learn, small CNNs | [03 Build an LLM](../03_Build-LLM-From-Scratch/README.md), [02 neural network](../02_AI-Basics-Neural-Networks/README.md) |
-| 5 Serving and hardware | Runs the model fast and cheaply enough | vLLM, llama.cpp, Ollama, Magnitude, TensorRT-LLM; Qualcomm AI Engine Direct (QNN) for the Hexagon NPU | [08 LLM path, steps 10–12](../08_LLM-Engineering-Path/README.md) |
-| 6 Data and training | Prepares data, trains and evaluates models | Hugging Face datasets, PyTorch, LoRA/QLoRA | [08 LLM path, steps 5–8](../08_LLM-Engineering-Path/README.md) |
-| 7 Operations | Shows what the system actually did and what it cost | Traces (OpenTelemetry), evaluation sets, dashboards | `trace.jsonl` in [04](../04_Build-Agent-From-Scratch/README.md) |
+| 1 Interface | How people and systems reach the AI | Web chat, REST API, VS Code extension, car HMI | [15 MCP demo](../15_MCP-Demo/README.md) client |
+| 2 Orchestration | Decides the steps: call the model, call tools, loop, hand over between agents | Plain code, LangGraph, CrewAI, AutoGen/AG2, Semantic Kernel, OpenAI Agents SDK, Claude Agent SDK | [05 agent loop](../05_Build-Agent-From-Scratch/README.md), [06 MAS patterns](../06_Build-MAS-From-Scratch/README.md) |
+| 3 Knowledge and tools | Gives the model facts it wasn't trained on, and hands to act with | pgvector, Chroma, Qdrant, FAISS; MCP servers | [07 PDF chatbot (RAG)](../07_PDF-Chatbot-Own-Model-FirstLesson/README.md), [15 MCP demo](../15_MCP-Demo/README.md) |
+| 4 Models | Turn input into predictions or text | Claude, GPT, Gemini (cloud); Llama, Qwen, Mistral, Gemma (open weights); scikit-learn, small CNNs | [04 Build an LLM](../04_Build-LLM-From-Scratch/README.md), [03 neural network](../03_AI-Basics-Neural-Networks/README.md) |
+| 5 Serving and hardware | Runs the model fast and cheaply enough | vLLM, llama.cpp, Ollama, Magnitude, TensorRT-LLM; Qualcomm AI Engine Direct (QNN) for the Hexagon NPU | [09 LLM path, steps 10–12](../09_LLM-Engineering-Path/README.md) |
+| 6 Data and training | Prepares data, trains and evaluates models | Hugging Face datasets, PyTorch, LoRA/QLoRA | [09 LLM path, steps 5–8](../09_LLM-Engineering-Path/README.md) |
+| 7 Operations | Shows what the system actually did and what it cost | Traces (OpenTelemetry), evaluation sets, dashboards | `trace.jsonl` in [04](../05_Build-Agent-From-Scratch/README.md) |
 | 8 Governance | Who may build and use what, and how risk is controlled | NIST AI RMF, ISO/IEC 42001, EU AI Act | Section 5 below |
 
 ## 2. Which architecture for which use case
@@ -108,15 +108,15 @@ flowchart TD
 
 | Use case | Architecture that fits | Why | Main alternative | Try it here |
 |---|---|---|---|---|
-| Q&A over your documents (manuals, standards, PDFs) | **LLM + RAG** | The facts stay in your documents, are always current, and come with a source | Long-context prompt (simple, but costly per question); fine-tuning (bad for facts) | [06 PDF chatbot](../06_PDF-Chatbot-Own-Model-FirstLesson/README.md) |
-| Assistant that does things (tickets, files, calendars, test benches) | **Single agent + tools** (MCP) + human approval | One loop is easy to test and to audit | Fixed workflow (more predictable when the steps never change) | [04 agent](../04_Build-Agent-From-Scratch/README.md), [14 MCP](../14_MCP-Demo/README.md) |
-| Multi-step work with checks (incident triage, research reports, code review) | **Multi-agent: supervisor + reviewer** | Separate roles, and independent checks catch errors and lies | One agent with a checklist prompt (cheaper, weaker checks) | [05 MAS](../05_Build-MAS-From-Scratch/README.md), [10 Simple MAS](../10_Simple%20MAS/README.md) |
-| Fixed output style or domain jargon (report templates, requirement wording) | **Fine-tuning (LoRA)** + prompt | Teaches *how* to write, not *what is true* | Few-shot examples in the prompt (no training at all) | [08 LLM path, steps 7–9](../08_LLM-Engineering-Path/README.md) |
-| Sensor or network anomaly detection (CAN IDS, predictive maintenance) | **Classic ML / small neural network**, not an LLM | Numbers in, label out: fast, cheap, explainable, real-time | Rules and thresholds (zero training, easy to certify) | [02 my-ai-project](../02_AI-Basics-Neural-Networks/my-ai-project/README.md), [12 Backprop MAS](../12_Backprop_Detection_MAS/README.md) |
+| Q&A over your documents (manuals, standards, PDFs) | **LLM + RAG** | The facts stay in your documents, are always current, and come with a source | Long-context prompt (simple, but costly per question); fine-tuning (bad for facts) | [07 PDF chatbot](../07_PDF-Chatbot-Own-Model-FirstLesson/README.md) |
+| Assistant that does things (tickets, files, calendars, test benches) | **Single agent + tools** (MCP) + human approval | One loop is easy to test and to audit | Fixed workflow (more predictable when the steps never change) | [05 agent](../05_Build-Agent-From-Scratch/README.md), [15 MCP](../15_MCP-Demo/README.md) |
+| Multi-step work with checks (incident triage, research reports, code review) | **Multi-agent: supervisor + reviewer** | Separate roles, and independent checks catch errors and lies | One agent with a checklist prompt (cheaper, weaker checks) | [06 MAS](../06_Build-MAS-From-Scratch/README.md), [11 Simple MAS](../11_Simple%20MAS/README.md) |
+| Fixed output style or domain jargon (report templates, requirement wording) | **Fine-tuning (LoRA)** + prompt | Teaches *how* to write, not *what is true* | Few-shot examples in the prompt (no training at all) | [09 LLM path, steps 7–9](../09_LLM-Engineering-Path/README.md) |
+| Sensor or network anomaly detection (CAN IDS, predictive maintenance) | **Classic ML / small neural network**, not an LLM | Numbers in, label out: fast, cheap, explainable, real-time | Rules and thresholds (zero training, easy to certify) | [03 my-ai-project](../03_AI-Basics-Neural-Networks/my-ai-project/README.md), [13 Backprop MAS](../13_Backprop_Detection_MAS/README.md) |
 | On-device AI (car ECU, Dragon Q6A, phone) | **Quantised small model on the NPU** | No cloud link, low latency, data stays local | Cloud API (bigger model, but needs a connection and sends data out) | [QCS6490 board](../../03_Security-Architecture/Qualcomm-QCS6490/README.md) |
 | Camera perception (ADAS, inspection) | **Vision model (CNN / vision transformer) on the edge** | Real-time, a fixed set of classes | Multimodal LLM (flexible, but slow and hard to certify) | – |
 | Coding help on your repo | **LLM + repository context + tools** (agent in the IDE) | Needs your code as context and must run tests | Chat without tools (copy-paste, no verification) | – |
-| Distributed decisions between many devices (fleets, swarms) | **Consensus among agents with resilient voting** | No single point of failure; tolerates bad nodes | Central server (simpler, but a single point of trust) | [13 MAS consensus lab](../13_MAS-Consensus-Attack-Lab/README.md) |
+| Distributed decisions between many devices (fleets, swarms) | **Consensus among agents with resilient voting** | No single point of failure; tolerates bad nodes | Central server (simpler, but a single point of trust) | [14 MAS consensus lab](../14_MAS-Consensus-Attack-Lab/README.md) |
 
 ## 3. Alternatives: how to choose
 
@@ -149,11 +149,11 @@ A common answer is **RAG for facts, plus a little fine-tuning for style**.
 | **Fixed workflow / chain** | The steps are always the same (extract → check → report) | Can't adapt when a step fails |
 | **Single agent** | Open-ended task, few tools | Loops, wrong tool choices: needs step limits and guardrails |
 | **Supervisor / multi-agent** | Distinct skills, independent review | More cost and latency; insecure messages between agents (OWASP ASI07); failures that spread from agent to agent (ASI08) |
-| **Decentralised consensus** | No central trust is allowed | Byzantine agents: needs resilient aggregation (W-MSR, see [13](../13_MAS-Consensus-Attack-Lab/README.md)) |
+| **Decentralised consensus** | No central trust is allowed | Byzantine agents: needs resilient aggregation (W-MSR, see [13](../14_MAS-Consensus-Attack-Lab/README.md)) |
 
 ### 3.4 Build it yourself or use a framework
 
-| | From scratch (projects 03–05) | Framework (LangGraph, CrewAI, AutoGen/AG2, LlamaIndex, Semantic Kernel, vendor agent SDKs) |
+| | From scratch (projects 02, 04–06) | Framework (LangGraph, CrewAI, AutoGen/AG2, LlamaIndex, Semantic Kernel, vendor agent SDKs) |
 |---|---|---|
 | Learning | You see and control every step | The internals are hidden |
 | Speed to build | Slower | Fast: many connectors are ready |
@@ -229,17 +229,17 @@ The full list (41 attacks, each with a concrete test) and a release checklist ar
 
 | Threat | Layer | What happens | Defence | Practise it |
 |---|---|---|---|---|
-| Prompt injection, direct (LLM01) | Interface | The user talks the model out of its rules | Policies enforced in **code**, not only in the prompt; output checks | [09 AI agents from zero, step 05](../09_AI-Agents-From-Zero/05_one_attack/README.md) |
-| Prompt injection, indirect / agent goal hijack (LLM01, ASI01) | Knowledge | A document, web page or email hides instructions the agent follows | Mark tool and retrieved output as data; human approval for actions | [04 demo 5](../04_Build-Agent-From-Scratch/README.md) |
-| Tool misuse, excessive agency (LLM06, ASI02, ASI03) | Orchestration | The agent uses a real tool for harm, or holds broad credentials | Allowlist per agent, least-privilege credentials, approval for side effects, sandboxed code execution (ASI05) | [04 guardrails](../04_Build-Agent-From-Scratch/README.md), [14 MCP](../14_MCP-Demo/README.md) |
-| Memory and context poisoning (ASI06) | Knowledge | False facts are planted in memory or in the vector database and change later answers | Check who may write to memory; keep the source of each fact; expire old facts | [09 step 04 memory](../09_AI-Agents-From-Zero/04_agent_memory/README.md) |
-| Insecure messages between agents (ASI07) | Orchestration | Spoofing, tampering or replay between agents | Signed messages, identity per agent, replay and role checks | [05 bus attacks](../05_Build-MAS-From-Scratch/README.md) |
-| Compromised agent, cascading failure, rogue agent (ASI08, ASI10) | Orchestration | One agent lies or hides results; the error spreads | Independent verification, diversity, voting, the ability to remove an agent | [05 attack matrix](../05_Build-MAS-From-Scratch/README.md), [13 consensus](../13_MAS-Consensus-Attack-Lab/README.md) |
-| Human-agent trust exploitation (ASI09) | Interface | The agent's summary persuades a person to approve something unsafe | Show the raw action and arguments in the approval prompt, not only the agent's summary | [04 `ask_human`](../04_Build-Agent-From-Scratch/main.py) |
-| Data and model poisoning (LLM04) | Data and training | Bad training samples plant a backdoor or bias | Data provenance, dataset review, held-out evaluation, anomaly checks | [12 Backprop MAS](../12_Backprop_Detection_MAS/README.md) |
-| Supply chain (LLM03, ASI04) | Models, tools | Malicious weights (pickle files), libraries or MCP servers | `safetensors`, pinned and hashed downloads, AI-BOM/SBOM, review MCP servers before use | [14 MCP](../14_MCP-Demo/README.md) |
-| Sensitive data and system prompt leakage (LLM02, LLM07) | Interface, model | Secrets come out in answers, or are memorised from training data | Don't put secrets in prompts or training data; redact output; access control on RAG | [03 security note](../03_Build-LLM-From-Scratch/README.md) |
-| Unbounded consumption, model extraction (LLM10) | Serving | Cost explosion, denial of service, copying the model through many queries | Rate limits, quotas, step limits, monitoring | [04 `max_steps`](../04_Build-Agent-From-Scratch/README.md) |
+| Prompt injection, direct (LLM01) | Interface | The user talks the model out of its rules | Policies enforced in **code**, not only in the prompt; output checks | [10 AI agents from zero, step 05](../10_AI-Agents-From-Zero/05_one_attack/README.md) |
+| Prompt injection, indirect / agent goal hijack (LLM01, ASI01) | Knowledge | A document, web page or email hides instructions the agent follows | Mark tool and retrieved output as data; human approval for actions | [05 demo 5](../05_Build-Agent-From-Scratch/README.md) |
+| Tool misuse, excessive agency (LLM06, ASI02, ASI03) | Orchestration | The agent uses a real tool for harm, or holds broad credentials | Allowlist per agent, least-privilege credentials, approval for side effects, sandboxed code execution (ASI05) | [05 guardrails](../05_Build-Agent-From-Scratch/README.md), [15 MCP](../15_MCP-Demo/README.md) |
+| Memory and context poisoning (ASI06) | Knowledge | False facts are planted in memory or in the vector database and change later answers | Check who may write to memory; keep the source of each fact; expire old facts | [10 step 04 memory](../10_AI-Agents-From-Zero/04_agent_memory/README.md) |
+| Insecure messages between agents (ASI07) | Orchestration | Spoofing, tampering or replay between agents | Signed messages, identity per agent, replay and role checks | [06 bus attacks](../06_Build-MAS-From-Scratch/README.md) |
+| Compromised agent, cascading failure, rogue agent (ASI08, ASI10) | Orchestration | One agent lies or hides results; the error spreads | Independent verification, diversity, voting, the ability to remove an agent | [06 attack matrix](../06_Build-MAS-From-Scratch/README.md), [14 consensus](../14_MAS-Consensus-Attack-Lab/README.md) |
+| Human-agent trust exploitation (ASI09) | Interface | The agent's summary persuades a person to approve something unsafe | Show the raw action and arguments in the approval prompt, not only the agent's summary | [05 `ask_human`](../05_Build-Agent-From-Scratch/main.py) |
+| Data and model poisoning (LLM04) | Data and training | Bad training samples plant a backdoor or bias | Data provenance, dataset review, held-out evaluation, anomaly checks | [13 Backprop MAS](../13_Backprop_Detection_MAS/README.md) |
+| Supply chain (LLM03, ASI04) | Models, tools | Malicious weights (pickle files), libraries or MCP servers | `safetensors`, pinned and hashed downloads, AI-BOM/SBOM, review MCP servers before use | [15 MCP](../15_MCP-Demo/README.md) |
+| Sensitive data and system prompt leakage (LLM02, LLM07) | Interface, model | Secrets come out in answers, or are memorised from training data | Don't put secrets in prompts or training data; redact output; access control on RAG | [04 security note](../04_Build-LLM-From-Scratch/README.md) |
+| Unbounded consumption, model extraction (LLM10) | Serving | Cost explosion, denial of service, copying the model through many queries | Rate limits, quotas, step limits, monitoring | [05 `max_steps`](../05_Build-Agent-From-Scratch/README.md) |
 
 **The rule behind every row:** an LLM can be talked into anything, so **the security boundary must be code outside the model**: permissions, validation, approval and verification. A prompt instruction alone is not a security control.
 
@@ -278,4 +278,4 @@ How this connects to the rest of the repo:
 | [OWASP: Top 10 for LLM Applications 2025](https://genai.owasp.org/llm-top-10/) | `LLM` IDs |
 | [Future of Privacy Forum: AI Act timeline under the AI Omnibus](https://fpf.org/blog/the-ai-act-implementation-timeline-what-changes-under), [Orrick: Digital Omnibus finalised (July 2026)](https://www.orrick.com/en/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes) | High-risk dates 2 Dec 2027 / 2 Aug 2028 |
 | [MITRE ATLAS](https://atlas.mitre.org/), [NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework) | Frameworks |
-| Projects 02–14 in this folder | The hands-on links in every table |
+| Projects 02–15 in this folder | The hands-on links in every table |

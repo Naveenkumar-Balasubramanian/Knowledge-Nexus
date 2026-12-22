@@ -7,49 +7,54 @@ import subprocess
 from html import escape
 from pathlib import Path
 
-W, H = 1600, 1000
+W, H = 1900, 1000
 FONT = "Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif"
 HERE = Path(__file__).resolve().parent
 
 STAGES = [
-    {"key": "02", "color": "#1565c0", "fill": "#e3f2fd", "title": "02  my-ai-project", "sub": "How a model LEARNS",
+    {"key": "02", "color": "#00838f", "fill": "#e0f7fa", "title": "02  Basic AI model", "sub": "How AI WORKS, in one file",
+     "items": ["5 sentences are all it knows", "Tokens: every word gets an id", "Pairs: word -> next word",
+               "Embedding + scores + softmax", "Loss, gradient, update, repeat",
+               "Generate: predict, pick, feed back"],
+     "out": "AI = numbers tuned to predict"},
+    {"key": "03", "color": "#1565c0", "fill": "#e3f2fd", "title": "03  my-ai-project", "sub": "How a model LEARNS",
      "items": ["Data: clean, split train / val / test", "Features and scaling", "Neuron, layers, forward pass",
                "Loss, backprop, gradient descent", "Learning rate, overfitting, early stop",
                "Metrics: accuracy vs precision / recall"],
      "out": "A model = numbers learned from data"},
-    {"key": "03", "color": "#6a1b9a", "fill": "#f3e5f5", "title": "03  Build an LLM", "sub": "How a language model THINKS",
+    {"key": "04", "color": "#6a1b9a", "fill": "#f3e5f5", "title": "04  Build an LLM", "sub": "How a language model THINKS",
      "items": ["Tokenizer (BPE): text to token ids", "Embeddings and positions", "Self-attention with a causal mask",
                "Transformer blocks (attention + MLP)", "Pre-training: predict the next token",
                "Sampling: temperature, top-k"],
      "out": "An LLM = next-token predictor"},
-    {"key": "04", "color": "#2e7d32", "fill": "#e8f5e9", "title": "04  Build an agent", "sub": "How AI ACTS",
+    {"key": "05", "color": "#2e7d32", "fill": "#e8f5e9", "title": "05  Build an agent", "sub": "How AI ACTS",
      "items": ["Protocol: call a tool or answer", "Loop: think, act, observe, repeat", "Tools with a JSON schema (like MCP)",
                "Memory and RAG over your notes", "Guardrails: allowlist, approval, limits",
                "Trace: an audit log of every step"],
      "out": "An agent = LLM + loop + tools"},
-    {"key": "05", "color": "#e65100", "fill": "#fff3e0", "title": "05  Build a multi-agent system", "sub": "How AIs WORK TOGETHER",
+    {"key": "06", "color": "#e65100", "fill": "#fff3e0", "title": "06  Build a multi-agent system", "sub": "How AIs WORK TOGETHER",
      "items": ["Roles with least privilege", "Signed messages, replay checks", "Pipeline, supervisor, vote",
                "Reviewer: verify, don't trust", "Compromised-agent attacks",
                "Redundancy catches what is hidden"],
      "out": "A MAS = agents + trust rules"},
 ]
-ARROWS = ["same training loop,\nbigger model, text data", "put the LLM\nin a loop with tools", "several agents\nthat check each other"]
+ARROWS = ["same idea, real data,\nhidden layers, metrics", "same training loop,\nbigger model, text data", "put the LLM\nin a loop with tools", "several agents\nthat check each other"]
 
 USES = [
     {"title": "CAN-bus intrusion detection", "how": ["Small neural nets learn normal", "traffic; several detectors vote"],
-     "uses": ["02", "05"], "link": "12 Backprop MAS, 13 consensus"},
+     "uses": ["03", "06"], "link": "13 Backprop MAS, 14 consensus"},
     {"title": "Ask your documents", "how": ["Manuals, standards, CRA pages:", "LLM answers with the source"],
-     "uses": ["03", "04"], "link": "06 PDF chatbot, 08 RAG"},
+     "uses": ["02", "04", "05"], "link": "07 PDF chatbot, 09 RAG"},
     {"title": "Vehicle diagnostic assistant", "how": ["Reads fault codes through tools,", "asks before clearing them"],
-     "uses": ["03", "04"], "link": "14 MCP demo"},
+     "uses": ["04", "05"], "link": "15 MCP demo"},
     {"title": "Incident triage team", "how": ["Analyst, intel, reporter, reviewer:", "a verified report"],
-     "uses": ["04", "05"], "link": "05 MAS, 10 Simple MAS"},
+     "uses": ["05", "06"], "link": "06 MAS, 11 Simple MAS"},
     {"title": "On-device assistant", "how": ["Small quantised model on the", "Dragon Q6A NPU, data stays local"],
-     "uses": ["02", "03", "04"], "link": "11 Tiny LLM, QCS6490 pages"},
+     "uses": ["03", "04", "05"], "link": "12 Tiny LLM, QCS6490 pages"},
 ]
 
-CX, CY, CW, CH, GAP = 40, 118, 344, 372, 48          # stage cards
-UY, UW, UH, UG = 676, 286, 196, 22                    # use-case boxes
+CX, CY, CW, CH, GAP = 40, 118, 336, 372, 35          # stage cards (5 cards)
+UY, UW, UH, UG = 676, 346, 196, 22                    # use-case boxes
 
 
 def text(x, y, s, size=16, weight="normal", color="#212121", anchor="start", style="normal"):
@@ -62,7 +67,7 @@ def build() -> str:
          f'<rect width="{W}" height="{H}" fill="#ffffff"/>',
          '<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">'
          '<path d="M0,0 L10,5 L0,10 z" fill="#616161"/></marker></defs>',
-         text(W / 2, 50, "Learning AI step by step: from one neuron to a team of agents", 30, "bold", anchor="middle"),
+         text(W / 2, 50, "Learning AI step by step: from 5 sentences to a team of agents", 30, "bold", anchor="middle"),
          text(W / 2, 84, "Each project adds one idea on top of the previous one. The use cases below combine them.",
               18, color="#555", anchor="middle")]
     centers = {}
@@ -126,7 +131,7 @@ def build() -> str:
     o.append(f'<rect x="40" y="{by}" width="{W - 80}" height="64" rx="14" fill="#eceff1" stroke="#546e7a" stroke-width="1.5"/>')
     o.append(text(W / 2, by + 27, "Underneath everything: 01 Python  ·  50 AI architecture (layers, alternatives)  ·  "
                   "Security in AI (OWASP LLM + Agentic Top 10)", 17, "bold", "#37474f", "middle"))
-    o.append(text(W / 2, by + 50, "Steps 02, 03 and 04 each have an EXPERIMENTS.md: change one thing, predict, run, compare.",
+    o.append(text(W / 2, by + 50, "02 has an experiments table; 03, 04 and 05 each have an EXPERIMENTS.md: change one thing, predict, run, compare.",
                   15, color="#455a64", anchor="middle", style="italic"))
     o.append("</svg>")
     return "\n".join(o)

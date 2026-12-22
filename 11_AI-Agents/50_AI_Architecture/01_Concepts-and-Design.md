@@ -3,7 +3,7 @@
 > [!WARNING]
 > **Heads-up: how this content was made.** This page was written **with the help of Claude** (Anthropic's AI assistant). Facts that change (who governs MCP, how terms such as "agent harness" are used) were checked in December 2026 against the Linux Foundation, Anthropic engineering posts and vendor documentation. Everything else is general, stable AI knowledge. Product names are examples.
 
-[← 50 AI architecture](README.md) · Hands-on: [02 neural network](../02_AI-Basics-Neural-Networks/README.md) · [03 LLM](../03_Build-LLM-From-Scratch/README.md) · [04 agent](../04_Build-Agent-From-Scratch/README.md) · [05 MAS](../05_Build-MAS-From-Scratch/README.md)
+[← 50 AI architecture](README.md) · Hands-on: [02 basic model](../02_BasicAIModel/README.md) · [03 neural network](../03_AI-Basics-Neural-Networks/README.md) · [04 LLM](../04_Build-LLM-From-Scratch/README.md) · [05 agent](../05_Build-Agent-From-Scratch/README.md) · [06 MAS](../06_Build-MAS-From-Scratch/README.md)
 
 **How to read this page:** every concept gets the same four parts:
 1. **What it is**, in one or two sentences.
@@ -84,9 +84,9 @@ flowchart TB
 | Level | Learns from data? | Output | Automotive example | Try it here |
 |---|---|---|---|---|
 | AI (rules) | No: a human writes the logic | Decisions | `if rpm > 6500: warn` | – |
-| Machine learning | Yes | Labels, numbers | Predicting battery state of health | [02 my-ai-project](../02_AI-Basics-Neural-Networks/my-ai-project/README.md) |
-| Deep learning | Yes, with many layers | Labels, numbers, embeddings | Pedestrian detection, CAN intrusion detection | [02 nn_from_scratch](../02_AI-Basics-Neural-Networks/README.md), [12](../12_Backprop_Detection_MAS/README.md) |
-| Generative AI | Yes, at large scale | **New** text, images, code, audio | Voice assistant, writing test cases | [03 LLM](../03_Build-LLM-From-Scratch/README.md) |
+| Machine learning | Yes | Labels, numbers | Predicting battery state of health | [03 my-ai-project](../03_AI-Basics-Neural-Networks/my-ai-project/README.md) |
+| Deep learning | Yes, with many layers | Labels, numbers, embeddings | Pedestrian detection, CAN intrusion detection | [03 nn_from_scratch](../03_AI-Basics-Neural-Networks/README.md), [12](../13_Backprop_Detection_MAS/README.md) |
+| Generative AI | Yes, at large scale | **New** text, images, code, audio | Voice assistant, writing test cases | [04 LLM](../04_Build-LLM-From-Scratch/README.md) |
 
 **Discriminative vs generative:** a discriminative model answers "which class is this?" A generative model learns what the data looks like well enough to produce **new** samples of it.
 
@@ -96,7 +96,7 @@ flowchart TB
 
 | Family | How it generates | Used for | Examples |
 |---|---|---|---|
-| **Autoregressive transformer** | One token at a time, each based on all previous tokens | Text, code, also images and speech as tokens | Claude, GPT, Llama, Qwen, your [03](../03_Build-LLM-From-Scratch/README.md) |
+| **Autoregressive transformer** | One token at a time, each based on all previous tokens | Text, code, also images and speech as tokens | Claude, GPT, Llama, Qwen, your [03](../04_Build-LLM-From-Scratch/README.md) |
 | **Diffusion** | Starts from noise and removes it step by step, guided by a prompt | Images, video, audio | Stable Diffusion, image and video generators |
 | **VAE / GAN** (older) | A decoder from a hidden code (VAE); a generator against a critic (GAN) | Images, synthetic data | Earlier face generators, data augmentation |
 | **Multimodal** | Several inputs and outputs, all mapped into one token or embedding space | Image + text questions, speech in and out | Vision-language models, voice assistants |
@@ -116,7 +116,7 @@ flowchart LR
 
 ## 3. LLM: inside the model
 
-**What it is:** a **large language model** is a transformer neural network trained to predict the **next token**. Everything else it seems to do (answering, coding, reasoning) emerges from doing that very well, at huge scale.
+**What it is:** a **large language model** is a transformer neural network trained to predict the **next token**. To see that idea in about 200 lines of plain Python, run [02 Basic AI model](../02_BasicAIModel/README.md). Everything else it seems to do (answering, coding, reasoning) emerges from doing that very well, at huge scale.
 
 ```mermaid
 flowchart LR
@@ -132,7 +132,7 @@ flowchart LR
     KV[("KV cache<br/>keeps earlier attention results,<br/>so each new token is cheap")] -.-> B1 & B2 & BN
 ```
 
-| Term | Meaning | Typical size today | In your [03](../03_Build-LLM-From-Scratch/README.md) |
+| Term | Meaning | Typical size today | In your [03](../04_Build-LLM-From-Scratch/README.md) |
 |---|---|---|---|
 | Token | A piece of text (part of a word) | about 3–4 English characters | about 1.7 characters (small vocabulary) |
 | Vocabulary | All tokens the model knows | 32k–256k | 512 |
@@ -142,9 +142,9 @@ flowchart LR
 | Temperature | How random the sampling is | 0 (exact) – 1 (creative) | `--temperature` |
 | **Mixture of experts (MoE)** | Many expert MLPs, of which only a few run for each token | Hundreds of experts, a few % active | – (see [Magnitude](../AI-Trends.md)) |
 | **Quantization** | Store the weights with fewer bits (16 → 8 → 4) | 4-bit for laptops and phones | – |
-| **Small language model (SLM)** | 1–10 B parameters; runs on-device | Phones, cars, Dragon Q6A | [11 Tiny LLM](../11_Tiny_LLM_Agent/README.md) |
+| **Small language model (SLM)** | 1–10 B parameters; runs on-device | Phones, cars, Dragon Q6A | [12 Tiny LLM](../12_Tiny_LLM_Agent/README.md) |
 | **Reasoning model** | Trained to write out intermediate steps ("thinking") before the answer; spends more compute at answer time | – | – |
-| **Hallucination** | A fluent but wrong answer: the model predicts *likely* text, not *true* text | – | Your 03 invents "codertificate" |
+| **Hallucination** | A fluent but wrong answer: the model predicts *likely* text, not *true* text | – | Your 04 invents "codertificate" |
 
 ## 4. How an LLM is made
 
@@ -169,10 +169,10 @@ flowchart LR
 
 | Stage | Data | Cost | Who does it | Try it |
 |---|---|---|---|---|
-| Pre-training | Huge unlabelled text | Very high (thousands of GPUs, for weeks) | AI labs | [03](../03_Build-LLM-From-Scratch/README.md), the same idea at toy scale |
-| SFT | Thousands to millions of example dialogues | Medium | Labs, also companies | [08 step 7](../08_LLM-Engineering-Path/README.md) |
-| Preference tuning (RLHF, DPO) | Pairs of "better / worse" answers | Medium | Labs | [08 step 9](../08_LLM-Engineering-Path/README.md) |
-| LoRA fine-tuning | Hundreds to thousands of your examples | Low (one GPU, or a CPU for tiny models) | You | [08 step 8](../08_LLM-Engineering-Path/README.md) |
+| Pre-training | Huge unlabelled text | Very high (thousands of GPUs, for weeks) | AI labs | [03](../04_Build-LLM-From-Scratch/README.md), the same idea at toy scale |
+| SFT | Thousands to millions of example dialogues | Medium | Labs, also companies | [09 step 7](../09_LLM-Engineering-Path/README.md) |
+| Preference tuning (RLHF, DPO) | Pairs of "better / worse" answers | Medium | Labs | [09 step 9](../09_LLM-Engineering-Path/README.md) |
+| LoRA fine-tuning | Hundreds to thousands of your examples | Low (one GPU, or a CPU for tiny models) | You | [09 step 8](../09_LLM-Engineering-Path/README.md) |
 | Distillation + quantization | Outputs of the big model | Low–medium | Labs, chip vendors | – |
 
 ## 5. Prompt and context engineering
@@ -200,7 +200,7 @@ flowchart TB
 |---|---|
 | System prompt | Sets the role, rules and format once for the whole session |
 | Few-shot examples | Shows 2–5 input → output pairs, so the model copies the pattern |
-| Structured output | Asks for JSON matching a schema, so code can read the reply ([04](../04_Build-Agent-From-Scratch/README.md) uses this) |
+| Structured output | Asks for JSON matching a schema, so code can read the reply ([04](../05_Build-Agent-From-Scratch/README.md) uses this) |
 | Step-by-step / reasoning | Lets the model work through intermediate steps before the answer |
 | **Compaction** | When the window fills up, the harness summarises older turns and keeps the recent ones |
 | **Just-in-time retrieval** | Keeps only references (file names, IDs) in the context, and loads the content when it's needed |
@@ -237,7 +237,7 @@ flowchart LR
 - The model ignores the chunks.
 - A poisoned document is retrieved: an indirect prompt injection.
 
-**Try it:** [06 PDF chatbot](../06_PDF-Chatbot-Own-Model-FirstLesson/README.md), [08 step 13](../08_LLM-Engineering-Path/README.md), and the keyword version in [04 `search_notes`](../04_Build-Agent-From-Scratch/tools.py).
+**Try it:** [07 PDF chatbot](../07_PDF-Chatbot-Own-Model-FirstLesson/README.md), [09 step 13](../09_LLM-Engineering-Path/README.md), and the keyword version in [05 `search_notes`](../05_Build-Agent-From-Scratch/tools.py).
 
 ## 7. Tool use and MCP
 
@@ -263,9 +263,9 @@ sequenceDiagram
 
 | MCP part | Role | In the repo |
 |---|---|---|
-| **Host** | The AI app (Claude Desktop, VS Code, Claude Code, your agent) | [14 `agent.py`](../14_MCP-Demo/README.md) |
-| **Client** | One connection from the host to one server | [14 `client.py`](../14_MCP-Demo/README.md) |
-| **Server** | Offers **tools** (actions), **resources** (read-only data) and **prompts** (templates) | [14 `server.py`](../14_MCP-Demo/README.md) |
+| **Host** | The AI app (Claude Desktop, VS Code, Claude Code, your agent) | [15 `agent.py`](../15_MCP-Demo/README.md) |
+| **Client** | One connection from the host to one server | [15 `client.py`](../15_MCP-Demo/README.md) |
+| **Server** | Offers **tools** (actions), **resources** (read-only data) and **prompts** (templates) | [15 `server.py`](../15_MCP-Demo/README.md) |
 | Transport | stdio (local child process) or HTTP (remote, needs auth) | stdio |
 
 Since December 2025, MCP has been governed by the **Agentic AI Foundation (AAIF)** under the Linux Foundation, together with OpenAI's **AGENTS.md** (a rules file for coding agents) and Block's **goose** ([Linux Foundation](https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation)).
@@ -274,7 +274,7 @@ Since December 2025, MCP has been governed by the **Agentic AI Foundation (AAIF)
 
 **What it is:** the **harness** is **all the software around the model**: the loop, tools, context management, memory, permissions, sandbox, sub-agents, session state and logging. A common rule of thumb: *if it isn't the model, it's the harness*. The model is the engine; the harness is the rest of the car.
 
-Examples of harnesses: Claude Code, OpenAI Codex, Cursor, goose. **SDKs** let you build your own on the same core, for example the Claude Agent SDK, which Anthropic describes as a general-purpose agent harness ([Anthropic engineering](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents)). Your [04 project](../04_Build-Agent-From-Scratch/README.md) is a **mini harness** written from scratch.
+Examples of harnesses: Claude Code, OpenAI Codex, Cursor, goose. **SDKs** let you build your own on the same core, for example the Claude Agent SDK, which Anthropic describes as a general-purpose agent harness ([Anthropic engineering](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents)). Your [05 project](../05_Build-Agent-From-Scratch/README.md) is a **mini harness** written from scratch.
 
 ```mermaid
 flowchart TB
@@ -298,7 +298,7 @@ flowchart TB
     RULES[["AGENTS.md / CLAUDE.md<br/>project rules, reloaded every session"]] --> CTX
 ```
 
-| Harness component | Why it exists (the model's limit it fixes) | In your [04](../04_Build-Agent-From-Scratch/README.md) |
+| Harness component | Why it exists (the model's limit it fixes) | In your [04](../05_Build-Agent-From-Scratch/README.md) |
 |---|---|---|
 | Agent loop | One model call can't finish multi-step work | `Agent.run()` |
 | Context management | The window is limited and the model forgets between calls | `system_prompt()`, `max_obs_chars` |
@@ -306,7 +306,7 @@ flowchart TB
 | Permissions and hooks | The model can be tricked or wrong | `validate()`, `confirm=`, allowlist |
 | Sandbox | Running code or a shell is dangerous | Not built: exercise (Docker / VM) |
 | Memory and state | Nothing survives between sessions | `LongTermMemory` |
-| Sub-agents | A long task fills one context window | Not built: see [05](../05_Build-MAS-From-Scratch/README.md) |
+| Sub-agents | A long task fills one context window | Not built: see [05](../06_Build-MAS-From-Scratch/README.md) |
 | Observability | You need to know what it did | `trace.jsonl` |
 
 **Design rule:** as models get better, good harnesses get **thinner**, not thicker. Keep the rules that are about **safety** (permissions, sandbox, approval) in code, and leave the **thinking** to the model.
@@ -341,9 +341,9 @@ flowchart TB
 |---|---|---|---|
 | 0 Assistant | The human does everything; the AI only suggests | Chat answers | Output review |
 | 1 Workflow | Code runs fixed LLM steps | Summarise, then classify, then file a ticket | Tests per step |
-| 2 Agent with approval | The agent proposes; a human approves each action | [04](../04_Build-Agent-From-Scratch/README.md) `save_note` | Approval prompt that shows the raw action |
+| 2 Agent with approval | The agent proposes; a human approves each action | [04](../05_Build-Agent-From-Scratch/README.md) `save_note` | Approval prompt that shows the raw action |
 | 3 Agent within limits | The agent acts alone within an allowlist and a sandbox | Coding agent in a container | Sandbox, allowlist, step and cost limits, trace |
-| 4 Multi-agent | Agents assign work to and check each other | [05](../05_Build-MAS-From-Scratch/README.md) | Agent identity, signed messages, independent verification |
+| 4 Multi-agent | Agents assign work to and check each other | [05](../06_Build-MAS-From-Scratch/README.md) | Agent identity, signed messages, independent verification |
 
 These five workflow patterns are the ones Anthropic described in *Building effective agents* (December 2024).
 
@@ -374,10 +374,10 @@ flowchart LR
 
 | Organisation pattern | Strength | Weakness | Try it |
 |---|---|---|---|
-| Pipeline | Simple | One bad link breaks it | [05 `pipeline`](../05_Build-MAS-From-Scratch/README.md) |
-| Supervisor | Reassigns failed work | A single point of trust | [05 `supervisor`](../05_Build-MAS-From-Scratch/README.md) |
-| Vote / debate | Survives one bad agent | 3× the cost | [05 `vote`](../05_Build-MAS-From-Scratch/README.md) |
-| Decentralised consensus | No central point | Needs Byzantine-resilient rules | [13](../13_MAS-Consensus-Attack-Lab/README.md) |
+| Pipeline | Simple | One bad link breaks it | [06 `pipeline`](../06_Build-MAS-From-Scratch/README.md) |
+| Supervisor | Reassigns failed work | A single point of trust | [06 `supervisor`](../06_Build-MAS-From-Scratch/README.md) |
+| Vote / debate | Survives one bad agent | 3× the cost | [06 `vote`](../06_Build-MAS-From-Scratch/README.md) |
+| Decentralised consensus | No central point | Needs Byzantine-resilient rules | [13](../14_MAS-Consensus-Attack-Lab/README.md) |
 
 ## 11. Evals, guardrails, observability
 
@@ -399,9 +399,9 @@ flowchart LR
 
 | Part | Examples | In the repo |
 |---|---|---|
-| Evals | Fixed question set with expected answers; LLM-as-judge; security test cases | `tests/` in 03, 04, 05, 14; [EXPERIMENTS.md](../03_Build-LLM-From-Scratch/EXPERIMENTS.md) |
-| Guardrails | Input/output filters, allowlists, approval, step and cost limits | [04](../04_Build-Agent-From-Scratch/README.md) |
-| Observability | Traces (one per step), cost per task, error rate | `trace.jsonl`, [05 transcript](../05_Build-MAS-From-Scratch/README.md) |
+| Evals | Fixed question set with expected answers; LLM-as-judge; security test cases | `tests/` in 04, 05, 06, 15; [EXPERIMENTS.md](../04_Build-LLM-From-Scratch/EXPERIMENTS.md) |
+| Guardrails | Input/output filters, allowlists, approval, step and cost limits | [04](../05_Build-Agent-From-Scratch/README.md) |
+| Observability | Traces (one per step), cost per task, error rate | `trace.jsonl`, [06 transcript](../06_Build-MAS-From-Scratch/README.md) |
 | Security | Threats and controls per layer | [50 README §4: Security in AI](README.md#4-security-in-ai) |
 
 ## 12. Glossary

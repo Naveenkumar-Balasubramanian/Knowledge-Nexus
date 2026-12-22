@@ -1,0 +1,32 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "whole story",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/basic_model.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "one step explained",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/basic_model.py",
+      "args": [
+        "--explain"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "tests",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/test_basic_model.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}

@@ -24,4 +24,4 @@ print("layer output:", z, "after ReLU:", np.maximum(0, z))
 
 rng = np.random.default_rng(0)
 print(rng.normal(0, 1, size=3).round(3))
-# NEXT: open ../../02_AI-Basics-Neural-Networks and run nn_from_scratch.py
+# NEXT: open ../../03_AI-Basics-Neural-Networks and run nn_from_scratch.py

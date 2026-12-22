@@ -33,7 +33,7 @@ flowchart TB
   subgraph S5["Stage 5: towards AI (22-23)"]
     L22["22 NumPy"] --> L23["23 mini project: CAN log analyser"]
   end
-  S1 --> S2 --> S3 --> S4 --> S5 --> NEXT["Next: 02 AI basics<br/>(neural network from scratch)"]
+  S1 --> S2 --> S3 --> S4 --> S5 --> NEXT["Next: 02 Basic AI model<br/>(how AI works, line by line)"]
 ```
 
 ## 1. Set up once
@@ -245,9 +245,10 @@ Read the **last line** of the traceback first: it names the error type. The line
 
 ## 7. What next
 
-1. [02 AI basics](../02_AI-Basics-Neural-Networks/): project structure and a neural network from scratch, using lessons 10, 15 and 22.
-2. [09 AI Agents From Zero](../09_AI-Agents-From-Zero/): its `00_python_basics` folder is a second, shorter Python practice set.
-3. [06 Lesson 1: PDF chatbot](../06_PDF-Chatbot-Own-Model-FirstLesson/): your first real AI project.
+1. [02 Basic AI model](../02_BasicAIModel/README.md): how tokens, training and inference work, on 5 sentences, in plain Python.
+1. [03 AI basics](../03_AI-Basics-Neural-Networks/): project structure and a neural network from scratch, using lessons 10, 15 and 22.
+2. [10 AI Agents From Zero](../10_AI-Agents-From-Zero/): its `00_python_basics` folder is a second, shorter Python practice set.
+3. [07 Lesson 1: PDF chatbot](../07_PDF-Chatbot-Own-Model-FirstLesson/): your first real AI project.
 
 ## References
 
