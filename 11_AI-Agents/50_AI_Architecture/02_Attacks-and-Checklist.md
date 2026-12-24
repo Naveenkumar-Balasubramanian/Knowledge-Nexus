@@ -12,6 +12,8 @@
 
 ## 1. Attack surface
 
+> All 41 attacks below on one picture: [AI attack map](../AI-Attacks/README.md).
+
 Every arrow into the system is a place where an attacker can put data or instructions.
 
 ```mermaid

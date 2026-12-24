@@ -1,0 +1,277 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2600" height="1150" viewBox="0 0 2600 1150">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5E5E5E"/></marker></defs>
+<rect x="0" y="0" width="2600" height="1150" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="40" y="52" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="30" font-weight="bold" fill="#2C2C2C" text-anchor="start">AI attack map: 41 attacks on an AI system, and where each one hits</text>
+<text x="40" y="84" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="normal" fill="#444444" text-anchor="start">Middle row: the parts of an AI system, from training to actions. Panels: the attack groups, joined to the part they target. Tags: OWASP Top 10 for LLMs (LLM01–10, 2025) and for Agentic Applications (ASI01–10, 2026).</text>
+<rect x="40" y="112" width="600" height="238" rx="10" fill="#FFFFFF" stroke="#378ADD" stroke-width="1.6"/>
+<rect x="40" y="112" width="600" height="46" rx="10" fill="#E6F1FB" stroke="#378ADD" stroke-width="1.6"/>
+<text x="56" y="142" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="bold" fill="#0C447C" text-anchor="start">E  Model, training and supply chain</text>
+<text x="624" y="142" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="normal" fill="#0C447C" text-anchor="end">5 attacks</text>
+<rect x="52.0" y="170" width="44" height="24" rx="6" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="74.0" y="187" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#0C447C" text-anchor="middle">E1</text>
+<text x="106.0" y="187" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Training data poisoning / backdoor</text>
+<text x="626.0" y="187" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">LLM04</text>
+<rect x="52.0" y="204" width="44" height="24" rx="6" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="74.0" y="221" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#0C447C" text-anchor="middle">E2</text>
+<text x="106.0" y="221" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Malicious model file (pickle)</text>
+<text x="626.0" y="221" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">LLM03</text>
+<rect x="52.0" y="238" width="44" height="24" rx="6" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="74.0" y="255" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#0C447C" text-anchor="middle">E3</text>
+<text x="106.0" y="255" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Malicious packages / slopsquatting</text>
+<text x="626.0" y="255" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">LLM03</text>
+<rect x="52.0" y="272" width="44" height="24" rx="6" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="74.0" y="289" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#0C447C" text-anchor="middle">E4</text>
+<text x="106.0" y="289" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Fine-tuning removes safety</text>
+<text x="626.0" y="289" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">LLM04</text>
+<rect x="52.0" y="306" width="44" height="24" rx="6" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="74.0" y="323" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#0C447C" text-anchor="middle">E5</text>
+<text x="106.0" y="323" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Model or weights theft</text>
+<rect x="680" y="112" width="600" height="238" rx="10" fill="#FFFFFF" stroke="#D85A30" stroke-width="1.6"/>
+<rect x="680" y="112" width="600" height="46" rx="10" fill="#FAECE7" stroke="#D85A30" stroke-width="1.6"/>
+<text x="696" y="142" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="bold" fill="#712B13" text-anchor="start">A  Input and prompt attacks</text>
+<text x="1264" y="142" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="normal" fill="#712B13" text-anchor="end">5 attacks</text>
+<rect x="692.0" y="170" width="44" height="24" rx="6" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="714.0" y="187" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#712B13" text-anchor="middle">A1</text>
+<text x="746.0" y="187" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Direct prompt injection / jailbreak</text>
+<text x="1266.0" y="187" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">LLM01</text>
+<rect x="692.0" y="204" width="44" height="24" rx="6" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="714.0" y="221" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#712B13" text-anchor="middle">A2</text>
+<text x="746.0" y="221" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">System prompt extraction</text>
+<text x="1266.0" y="221" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">LLM07</text>
+<rect x="692.0" y="238" width="44" height="24" rx="6" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="714.0" y="255" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#712B13" text-anchor="middle">A3</text>
+<text x="746.0" y="255" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Many-shot / long-context jailbreak</text>
+<text x="1266.0" y="255" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">LLM01</text>
+<rect x="692.0" y="272" width="44" height="24" rx="6" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="714.0" y="289" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#712B13" text-anchor="middle">A4</text>
+<text x="746.0" y="289" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Obfuscated input (encoding, invisible text)</text>
+<text x="1266.0" y="289" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">LLM01</text>
+<rect x="692.0" y="306" width="44" height="24" rx="6" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="714.0" y="323" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#712B13" text-anchor="middle">A5</text>
+<text x="746.0" y="323" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Multimodal injection (image, PDF, audio)</text>
+<text x="1266.0" y="323" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">LLM01</text>
+<rect x="1320" y="112" width="600" height="238" rx="10" fill="#FFFFFF" stroke="#BA7517" stroke-width="1.6"/>
+<rect x="1320" y="112" width="600" height="46" rx="10" fill="#FAEEDA" stroke="#BA7517" stroke-width="1.6"/>
+<text x="1336" y="142" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="bold" fill="#633806" text-anchor="start">B  Data, retrieval and memory attacks</text>
+<text x="1904" y="142" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="normal" fill="#633806" text-anchor="end">5 attacks</text>
+<rect x="1332.0" y="170" width="44" height="24" rx="6" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
+<text x="1354.0" y="187" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#633806" text-anchor="middle">B1</text>
+<text x="1386.0" y="187" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Indirect prompt injection</text>
+<text x="1906.0" y="187" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">LLM01 · ASI01</text>
+<rect x="1332.0" y="204" width="44" height="24" rx="6" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
+<text x="1354.0" y="221" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#633806" text-anchor="middle">B2</text>
+<text x="1386.0" y="221" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">RAG / knowledge poisoning</text>
+<text x="1906.0" y="221" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">LLM08 · LLM04</text>
+<rect x="1332.0" y="238" width="44" height="24" rx="6" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
+<text x="1354.0" y="255" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#633806" text-anchor="middle">B3</text>
+<text x="1386.0" y="255" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Cross-user leak through retrieval</text>
+<text x="1906.0" y="255" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">LLM08 · LLM02</text>
+<rect x="1332.0" y="272" width="44" height="24" rx="6" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
+<text x="1354.0" y="289" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#633806" text-anchor="middle">B4</text>
+<text x="1386.0" y="289" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Memory poisoning</text>
+<text x="1906.0" y="289" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">ASI06</text>
+<rect x="1332.0" y="306" width="44" height="24" rx="6" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
+<text x="1354.0" y="323" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#633806" text-anchor="middle">B5</text>
+<text x="1386.0" y="323" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Embedding inversion</text>
+<text x="1906.0" y="323" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">LLM08</text>
+<rect x="1960" y="112" width="600" height="272" rx="10" fill="#FFFFFF" stroke="#7F77DD" stroke-width="1.6"/>
+<rect x="1960" y="112" width="600" height="46" rx="10" fill="#EEEDFE" stroke="#7F77DD" stroke-width="1.6"/>
+<text x="1976" y="142" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="bold" fill="#3C3489" text-anchor="start">D  Multi-agent attacks</text>
+<text x="2544" y="142" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="normal" fill="#3C3489" text-anchor="end">6 attacks</text>
+<rect x="1972.0" y="170" width="44" height="24" rx="6" fill="#EEEDFE" stroke="#7F77DD" stroke-width="1"/>
+<text x="1994.0" y="187" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#3C3489" text-anchor="middle">D1</text>
+<text x="2026.0" y="187" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Impersonation, tampering, replay</text>
+<text x="2546.0" y="187" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">ASI07</text>
+<rect x="1972.0" y="204" width="44" height="24" rx="6" fill="#EEEDFE" stroke="#7F77DD" stroke-width="1"/>
+<text x="1994.0" y="221" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#3C3489" text-anchor="middle">D2</text>
+<text x="2026.0" y="221" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Privilege escalation between roles</text>
+<text x="2546.0" y="221" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">ASI03 · ASI07</text>
+<rect x="1972.0" y="238" width="44" height="24" rx="6" fill="#EEEDFE" stroke="#7F77DD" stroke-width="1"/>
+<text x="1994.0" y="255" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#3C3489" text-anchor="middle">D3</text>
+<text x="2026.0" y="255" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Compromised or rogue agent</text>
+<text x="2546.0" y="255" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">ASI10</text>
+<rect x="1972.0" y="272" width="44" height="24" rx="6" fill="#EEEDFE" stroke="#7F77DD" stroke-width="1"/>
+<text x="1994.0" y="289" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#3C3489" text-anchor="middle">D4</text>
+<text x="2026.0" y="289" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Cascading failure</text>
+<text x="2546.0" y="289" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">ASI08</text>
+<rect x="1972.0" y="306" width="44" height="24" rx="6" fill="#EEEDFE" stroke="#7F77DD" stroke-width="1"/>
+<text x="1994.0" y="323" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#3C3489" text-anchor="middle">D5</text>
+<text x="2026.0" y="323" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Byzantine consensus manipulation</text>
+<text x="2546.0" y="323" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">ASI10</text>
+<rect x="1972.0" y="340" width="44" height="24" rx="6" fill="#EEEDFE" stroke="#7F77DD" stroke-width="1"/>
+<text x="1994.0" y="357" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#3C3489" text-anchor="middle">D6</text>
+<text x="2026.0" y="357" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Fake agent card (A2A)</text>
+<text x="2546.0" y="357" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">ASI07</text>
+<rect x="40" y="760" width="600" height="238" rx="10" fill="#FFFFFF" stroke="#D4537E" stroke-width="1.6"/>
+<rect x="40" y="760" width="600" height="46" rx="10" fill="#FBEAF0" stroke="#D4537E" stroke-width="1.6"/>
+<text x="56" y="790" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="bold" fill="#72243E" text-anchor="start">G  Edge, embedded and automotive</text>
+<text x="624" y="790" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="normal" fill="#72243E" text-anchor="end">5 attacks</text>
+<rect x="52.0" y="818" width="44" height="24" rx="6" fill="#FBEAF0" stroke="#D4537E" stroke-width="1"/>
+<text x="74.0" y="835" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#72243E" text-anchor="middle">G1</text>
+<text x="106.0" y="835" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Model file tampering on the device</text>
+<rect x="52.0" y="852" width="44" height="24" rx="6" fill="#FBEAF0" stroke="#D4537E" stroke-width="1"/>
+<text x="74.0" y="869" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#72243E" text-anchor="middle">G2</text>
+<text x="106.0" y="869" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Model rollback to an older version</text>
+<rect x="52.0" y="886" width="44" height="24" rx="6" fill="#FBEAF0" stroke="#D4537E" stroke-width="1"/>
+<text x="74.0" y="903" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#72243E" text-anchor="middle">G3</text>
+<text x="106.0" y="903" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Side channels / fault injection on the NPU</text>
+<rect x="52.0" y="920" width="44" height="24" rx="6" fill="#FBEAF0" stroke="#D4537E" stroke-width="1"/>
+<text x="74.0" y="937" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#72243E" text-anchor="middle">G4</text>
+<text x="106.0" y="937" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Sensor spoofing (camera, CAN, GNSS)</text>
+<rect x="52.0" y="954" width="44" height="24" rx="6" fill="#FBEAF0" stroke="#D4537E" stroke-width="1"/>
+<text x="74.0" y="971" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#72243E" text-anchor="middle">G5</text>
+<text x="106.0" y="971" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Debug access (JTAG, UART, adb)</text>
+<rect x="680" y="760" width="600" height="238" rx="10" fill="#FFFFFF" stroke="#1D9E75" stroke-width="1.6"/>
+<rect x="680" y="760" width="600" height="46" rx="10" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1.6"/>
+<text x="696" y="790" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="bold" fill="#085041" text-anchor="start">F  Serving, privacy and output</text>
+<text x="1264" y="790" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="normal" fill="#085041" text-anchor="end">5 attacks</text>
+<rect x="692.0" y="818" width="44" height="24" rx="6" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="714.0" y="835" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#085041" text-anchor="middle">F1</text>
+<text x="746.0" y="835" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Sensitive information disclosure</text>
+<text x="1266.0" y="835" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">LLM02</text>
+<rect x="692.0" y="852" width="44" height="24" rx="6" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="714.0" y="869" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#085041" text-anchor="middle">F2</text>
+<text x="746.0" y="869" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Membership inference / model inversion</text>
+<text x="1266.0" y="869" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">LLM02</text>
+<rect x="692.0" y="886" width="44" height="24" rx="6" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="714.0" y="903" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#085041" text-anchor="middle">F3</text>
+<text x="746.0" y="903" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Model extraction (copying by queries)</text>
+<text x="1266.0" y="903" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">LLM10</text>
+<rect x="692.0" y="920" width="44" height="24" rx="6" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="714.0" y="937" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#085041" text-anchor="middle">F4</text>
+<text x="746.0" y="937" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Adversarial examples / evasion</text>
+<rect x="692.0" y="954" width="44" height="24" rx="6" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="714.0" y="971" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#085041" text-anchor="middle">F5</text>
+<text x="746.0" y="971" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Misinformation and over-reliance</text>
+<text x="1266.0" y="971" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">LLM09</text>
+<rect x="1320" y="760" width="1240" height="238" rx="10" fill="#FFFFFF" stroke="#E24B4A" stroke-width="1.6"/>
+<rect x="1320" y="760" width="1240" height="46" rx="10" fill="#FCEBEB" stroke="#E24B4A" stroke-width="1.6"/>
+<text x="1336" y="790" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="bold" fill="#791F1F" text-anchor="start">C  Tool, MCP and harness attacks</text>
+<text x="2544" y="790" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="normal" fill="#791F1F" text-anchor="end">10 attacks</text>
+<rect x="1332.0" y="818" width="44" height="24" rx="6" fill="#FCEBEB" stroke="#E24B4A" stroke-width="1"/>
+<text x="1354.0" y="835" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#791F1F" text-anchor="middle">C1</text>
+<text x="1386.0" y="835" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Tool misuse / excessive agency</text>
+<text x="1926.0" y="835" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">LLM06 · ASI02</text>
+<rect x="1332.0" y="852" width="44" height="24" rx="6" fill="#FCEBEB" stroke="#E24B4A" stroke-width="1"/>
+<text x="1354.0" y="869" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#791F1F" text-anchor="middle">C2</text>
+<text x="1386.0" y="869" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Confused deputy / privilege abuse</text>
+<text x="1926.0" y="869" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">ASI03</text>
+<rect x="1332.0" y="886" width="44" height="24" rx="6" fill="#FCEBEB" stroke="#E24B4A" stroke-width="1"/>
+<text x="1354.0" y="903" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#791F1F" text-anchor="middle">C3</text>
+<text x="1386.0" y="903" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Improper output handling (XSS, SQL, shell)</text>
+<text x="1926.0" y="903" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">LLM05</text>
+<rect x="1332.0" y="920" width="44" height="24" rx="6" fill="#FCEBEB" stroke="#E24B4A" stroke-width="1"/>
+<text x="1354.0" y="937" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#791F1F" text-anchor="middle">C4</text>
+<text x="1386.0" y="937" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Code execution / sandbox escape</text>
+<text x="1926.0" y="937" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">ASI05</text>
+<rect x="1332.0" y="954" width="44" height="24" rx="6" fill="#FCEBEB" stroke="#E24B4A" stroke-width="1"/>
+<text x="1354.0" y="971" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#791F1F" text-anchor="middle">C5</text>
+<text x="1386.0" y="971" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Data exfiltration through actions</text>
+<text x="1926.0" y="971" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">LLM02 · ASI02</text>
+<rect x="1952.0" y="818" width="44" height="24" rx="6" fill="#FCEBEB" stroke="#E24B4A" stroke-width="1"/>
+<text x="1974.0" y="835" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#791F1F" text-anchor="middle">C6</text>
+<text x="2006.0" y="835" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">MCP tool poisoning</text>
+<text x="2546.0" y="835" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">LLM03 · ASI04</text>
+<rect x="1952.0" y="852" width="44" height="24" rx="6" fill="#FCEBEB" stroke="#E24B4A" stroke-width="1"/>
+<text x="1974.0" y="869" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#791F1F" text-anchor="middle">C7</text>
+<text x="2006.0" y="869" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">MCP rug pull / tool shadowing</text>
+<text x="2546.0" y="869" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">ASI04</text>
+<rect x="1952.0" y="886" width="44" height="24" rx="6" fill="#FCEBEB" stroke="#E24B4A" stroke-width="1"/>
+<text x="1974.0" y="903" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#791F1F" text-anchor="middle">C8</text>
+<text x="2006.0" y="903" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Argument attacks (traversal, SSRF)</text>
+<text x="2546.0" y="903" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">LLM05</text>
+<rect x="1952.0" y="920" width="44" height="24" rx="6" fill="#FCEBEB" stroke="#E24B4A" stroke-width="1"/>
+<text x="1974.0" y="937" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#791F1F" text-anchor="middle">C9</text>
+<text x="2006.0" y="937" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Approval fatigue / trust exploitation</text>
+<text x="2546.0" y="937" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">ASI09</text>
+<rect x="1952.0" y="954" width="44" height="24" rx="6" fill="#FCEBEB" stroke="#E24B4A" stroke-width="1"/>
+<text x="1974.0" y="971" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#791F1F" text-anchor="middle">C10</text>
+<text x="2006.0" y="971" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#2C2C2C" text-anchor="start">Denial of wallet / infinite loops</text>
+<text x="2546.0" y="971" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">LLM10</text>
+<rect x="24" y="474" width="2552" height="200" rx="14" fill="#F7F7F7" stroke="#B3B3B3" stroke-width="1" stroke-dasharray="8 6"/>
+<text x="40" y="502" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" fill="#5E5E5E" text-anchor="start">THE AI SYSTEM</text>
+<line x1="868.375" y1="486" x2="868.375" y2="638" stroke="#B3B3B3" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="858.375" y="502" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#8A8A8A" text-anchor="end">◂ build time</text>
+<text x="878.375" y="502" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#8A8A8A" text-anchor="start">run time ▸</text>
+<rect x="40.0" y="520" width="218" height="108" rx="12" fill="#FFFFFF" stroke="#2C2C2C" stroke-width="1.6"/>
+<text x="149.0" y="568" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="bold" fill="#2C2C2C" text-anchor="middle">Training data</text>
+<text x="149.0" y="594" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="normal" fill="#5E5E5E" text-anchor="middle">datasets, fine-tune data</text>
+<rect x="327.75" y="520" width="218" height="108" rx="12" fill="#FFFFFF" stroke="#2C2C2C" stroke-width="1.6"/>
+<text x="436.75" y="568" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="bold" fill="#2C2C2C" text-anchor="middle">Model and packages</text>
+<text x="436.75" y="594" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="normal" fill="#5E5E5E" text-anchor="middle">weights, libraries, hubs</text>
+<rect x="615.5" y="520" width="218" height="108" rx="12" fill="#FFFFFF" stroke="#2C2C2C" stroke-width="1.6"/>
+<text x="724.5" y="568" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="bold" fill="#2C2C2C" text-anchor="middle">Server or device</text>
+<text x="724.5" y="594" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="normal" fill="#5E5E5E" text-anchor="middle">GPU host, ECU, NPU, flash</text>
+<rect x="903.25" y="520" width="218" height="108" rx="12" fill="#FFFFFF" stroke="#2C2C2C" stroke-width="1.6"/>
+<text x="1012.25" y="568" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="bold" fill="#2C2C2C" text-anchor="middle">User input</text>
+<text x="1012.25" y="594" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="normal" fill="#5E5E5E" text-anchor="middle">text, image, voice</text>
+<rect x="1191.0" y="520" width="218" height="108" rx="12" fill="#FFFFFF" stroke="#2C2C2C" stroke-width="1.6"/>
+<text x="1300.0" y="568" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="bold" fill="#2C2C2C" text-anchor="middle">Context</text>
+<text x="1300.0" y="594" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="normal" fill="#5E5E5E" text-anchor="middle">RAG index, memory</text>
+<rect x="1478.75" y="520" width="218" height="108" rx="12" fill="#2C2C2C" stroke="#2C2C2C" stroke-width="1.6"/>
+<text x="1587.75" y="568" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">LLM / model</text>
+<text x="1587.75" y="594" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="normal" fill="#DDDDDD" text-anchor="middle">makes the decision</text>
+<rect x="1766.5" y="520" width="218" height="108" rx="12" fill="#FFFFFF" stroke="#2C2C2C" stroke-width="1.6"/>
+<text x="1875.5" y="568" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="bold" fill="#2C2C2C" text-anchor="middle">Output</text>
+<text x="1875.5" y="594" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="normal" fill="#5E5E5E" text-anchor="middle">answer, code, verdict</text>
+<rect x="2054.25" y="520" width="218" height="108" rx="12" fill="#FFFFFF" stroke="#2C2C2C" stroke-width="1.6"/>
+<text x="2163.25" y="568" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="bold" fill="#2C2C2C" text-anchor="middle">Tools and MCP</text>
+<text x="2163.25" y="594" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="normal" fill="#5E5E5E" text-anchor="middle">actions on the world</text>
+<rect x="2342.0" y="520" width="218" height="108" rx="12" fill="#FFFFFF" stroke="#2C2C2C" stroke-width="1.6"/>
+<text x="2451.0" y="568" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="bold" fill="#2C2C2C" text-anchor="middle">Other agents</text>
+<text x="2451.0" y="594" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="normal" fill="#5E5E5E" text-anchor="middle">multi-agent bus, A2A</text>
+<line x1="260.0" y1="574.0" x2="323.75" y2="574.0" stroke="#5E5E5E" stroke-width="2" marker-end="url(#arr)"/>
+<text x="291.875" y="566.0" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#5E5E5E" text-anchor="middle">train</text>
+<line x1="547.75" y1="574.0" x2="611.5" y2="574.0" stroke="#5E5E5E" stroke-width="2" marker-end="url(#arr)"/>
+<text x="579.625" y="566.0" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#5E5E5E" text-anchor="middle">deploy</text>
+<line x1="1123.25" y1="574.0" x2="1187.0" y2="574.0" stroke="#5E5E5E" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="1411.0" y1="574.0" x2="1474.75" y2="574.0" stroke="#5E5E5E" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="1698.75" y1="574.0" x2="1762.5" y2="574.0" stroke="#5E5E5E" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="1986.5" y1="574.0" x2="2050.25" y2="574.0" stroke="#5E5E5E" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="2274.25" y1="574.0" x2="2338.0" y2="574.0" stroke="#5E5E5E" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M724.5,628 L724.5,650 L1587.75,650 L1587.75,632" fill="none" stroke="#5E5E5E" stroke-width="2" marker-end="url(#arr)"/>
+<text x="1156.125" y="668" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#5E5E5E" text-anchor="middle">runs the model</text>
+<path d="M340.0,350 C340.0,435.0 149.0,435.0 149.0,520" fill="none" stroke="#378ADD" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="149.0" cy="520" r="5" fill="#378ADD"/>
+<path d="M490.0,350 C490.0,435.0 436.75,435.0 436.75,520" fill="none" stroke="#378ADD" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="436.75" cy="520" r="5" fill="#378ADD"/>
+<path d="M980.0,350 C980.0,435.0 1012.25,435.0 1012.25,520" fill="none" stroke="#D85A30" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="1012.25" cy="520" r="5" fill="#D85A30"/>
+<path d="M1620.0,350 C1620.0,435.0 1300.0,435.0 1300.0,520" fill="none" stroke="#BA7517" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="1300.0" cy="520" r="5" fill="#BA7517"/>
+<path d="M2260.0,384 C2260.0,452.0 2451.0,452.0 2451.0,520" fill="none" stroke="#7F77DD" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="2451.0" cy="520" r="5" fill="#7F77DD"/>
+<path d="M340.0,760 C340.0,694.0 724.5,694.0 724.5,628" fill="none" stroke="#D4537E" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="724.5" cy="628" r="5" fill="#D4537E"/>
+<path d="M890.0,760 C890.0,694.0 1587.75,694.0 1587.75,628" fill="none" stroke="#1D9E75" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="1587.75" cy="628" r="5" fill="#1D9E75"/>
+<path d="M1130.0,760 C1130.0,694.0 1875.5,694.0 1875.5,628" fill="none" stroke="#1D9E75" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="1875.5" cy="628" r="5" fill="#1D9E75"/>
+<path d="M1940.0,760 C1940.0,694.0 2163.25,694.0 2163.25,628" fill="none" stroke="#E24B4A" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="2163.25" cy="628" r="5" fill="#E24B4A"/>
+<text x="40" y="1038" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" fill="#5E5E5E" text-anchor="start">WHO ATTACKS, AND FROM WHERE</text>
+<rect x="40.0" y="1052" width="403.3333333333333" height="74" rx="10" fill="#F7F7F7" stroke="#B3B3B3" stroke-width="1"/>
+<text x="56.0" y="1080" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="bold" fill="#2C2C2C" text-anchor="start">Malicious user</text>
+<text x="56.0" y="1102" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#5E5E5E" text-anchor="start">types the attack</text>
+<text x="429.3333333333333" y="1080" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">A1–A4, F3, C10</text>
+<rect x="463.3333333333333" y="1052" width="403.3333333333333" height="74" rx="10" fill="#F7F7F7" stroke="#B3B3B3" stroke-width="1"/>
+<text x="479.3333333333333" y="1080" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="bold" fill="#2C2C2C" text-anchor="start">Content author</text>
+<text x="479.3333333333333" y="1102" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#5E5E5E" text-anchor="start">hides text in a page, PDF, email, image</text>
+<text x="852.6666666666666" y="1080" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">B1, B2, A5, C5</text>
+<rect x="886.6666666666666" y="1052" width="403.3333333333333" height="74" rx="10" fill="#F7F7F7" stroke="#B3B3B3" stroke-width="1"/>
+<text x="902.6666666666666" y="1080" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="bold" fill="#2C2C2C" text-anchor="start">Bad supplier</text>
+<text x="902.6666666666666" y="1102" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#5E5E5E" text-anchor="start">server, package, model or dataset</text>
+<text x="1276.0" y="1080" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">C6, C7, E1–E3</text>
+<rect x="1310.0" y="1052" width="403.3333333333333" height="74" rx="10" fill="#F7F7F7" stroke="#B3B3B3" stroke-width="1"/>
+<text x="1326.0" y="1080" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="bold" fill="#2C2C2C" text-anchor="start">Rogue agent</text>
+<text x="1326.0" y="1102" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#5E5E5E" text-anchor="start">a team member that lies or is faked</text>
+<text x="1699.3333333333333" y="1080" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">D1–D6</text>
+<rect x="1733.3333333333333" y="1052" width="403.3333333333333" height="74" rx="10" fill="#F7F7F7" stroke="#B3B3B3" stroke-width="1"/>
+<text x="1749.3333333333333" y="1080" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="bold" fill="#2C2C2C" text-anchor="start">Insider or thief</text>
+<text x="1749.3333333333333" y="1102" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#5E5E5E" text-anchor="start">has access to storage or CI</text>
+<text x="2122.6666666666665" y="1080" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">E5, B5, F1</text>
+<rect x="2156.6666666666665" y="1052" width="403.3333333333333" height="74" rx="10" fill="#F7F7F7" stroke="#B3B3B3" stroke-width="1"/>
+<text x="2172.6666666666665" y="1080" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="bold" fill="#2C2C2C" text-anchor="start">Physical access</text>
+<text x="2172.6666666666665" y="1102" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#5E5E5E" text-anchor="start">holds the device or the car</text>
+<text x="2546.0" y="1080" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="end">G1–G5</text>
+</svg>
