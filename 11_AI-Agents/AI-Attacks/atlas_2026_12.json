@@ -1,0 +1,1938 @@
+{
+ "source": "MITRE ATLAS, https://atlas.mitre.org, data from github.com/mitre-atlas/atlas-data (dist/v6/ATLAS-2026.12.yaml)",
+ "release": "2026.12",
+ "release_date": "2026-12-23",
+ "tactics": [
+  {
+   "id": "AML.TA0002",
+   "name": "Reconnaissance",
+   "techniques": [
+    "AML.T0000",
+    "AML.T0001",
+    "AML.T0003",
+    "AML.T0004",
+    "AML.T0006",
+    "AML.T0064",
+    "AML.T0087",
+    "AML.T0095",
+    "AML.T0116"
+   ]
+  },
+  {
+   "id": "AML.TA0003",
+   "name": "Resource Development",
+   "techniques": [
+    "AML.T0002",
+    "AML.T0005",
+    "AML.T0008",
+    "AML.T0016",
+    "AML.T0017",
+    "AML.T0021",
+    "AML.T0060",
+    "AML.T0079",
+    "AML.T0115",
+    "AML.T0128",
+    "AML.T0139"
+   ]
+  },
+  {
+   "id": "AML.TA0001",
+   "name": "AI Attack Adaptation",
+   "techniques": [
+    "AML.T0005",
+    "AML.T0018",
+    "AML.T0042",
+    "AML.T0043",
+    "AML.T0065",
+    "AML.T0066",
+    "AML.T0088",
+    "AML.T0102",
+    "AML.T0117",
+    "AML.T0118",
+    "AML.T0124",
+    "AML.T0146",
+    "AML.T0147",
+    "AML.T0148",
+    "AML.T0149",
+    "AML.T0156"
+   ]
+  },
+  {
+   "id": "AML.TA0004",
+   "name": "Initial Access",
+   "techniques": [
+    "AML.T0010",
+    "AML.T0012",
+    "AML.T0015",
+    "AML.T0049",
+    "AML.T0052",
+    "AML.T0078",
+    "AML.T0093",
+    "AML.T0119",
+    "AML.T0131",
+    "AML.T0132"
+   ]
+  },
+  {
+   "id": "AML.TA0000",
+   "name": "AI Model Access",
+   "techniques": [
+    "AML.T0040",
+    "AML.T0041",
+    "AML.T0044",
+    "AML.T0047"
+   ]
+  },
+  {
+   "id": "AML.TA0005",
+   "name": "Execution",
+   "techniques": [
+    "AML.T0011",
+    "AML.T0050",
+    "AML.T0051",
+    "AML.T0053",
+    "AML.T0100",
+    "AML.T0103",
+    "AML.T0152",
+    "AML.T0157"
+   ]
+  },
+  {
+   "id": "AML.TA0006",
+   "name": "Persistence",
+   "techniques": [
+    "AML.T0018",
+    "AML.T0020",
+    "AML.T0061",
+    "AML.T0070",
+    "AML.T0080",
+    "AML.T0081",
+    "AML.T0093",
+    "AML.T0099",
+    "AML.T0110",
+    "AML.T0121",
+    "AML.T0125",
+    "AML.T0142",
+    "AML.T0145",
+    "AML.T0147",
+    "AML.T0148",
+    "AML.T0149"
+   ]
+  },
+  {
+   "id": "AML.TA0012",
+   "name": "Privilege Escalation",
+   "techniques": [
+    "AML.T0012",
+    "AML.T0053",
+    "AML.T0105",
+    "AML.T0151"
+   ]
+  },
+  {
+   "id": "AML.TA0007",
+   "name": "Stealth",
+   "techniques": [
+    "AML.T0015",
+    "AML.T0067",
+    "AML.T0068",
+    "AML.T0071",
+    "AML.T0073",
+    "AML.T0074",
+    "AML.T0092",
+    "AML.T0097",
+    "AML.T0107",
+    "AML.T0109",
+    "AML.T0111",
+    "AML.T0123",
+    "AML.T0129",
+    "AML.T0134",
+    "AML.T0138",
+    "AML.T0140",
+    "AML.T0141"
+   ]
+  },
+  {
+   "id": "AML.TA0016",
+   "name": "Defense Impairment",
+   "techniques": [
+    "AML.T0054",
+    "AML.T0076",
+    "AML.T0081",
+    "AML.T0094",
+    "AML.T0154",
+    "AML.T0155"
+   ]
+  },
+  {
+   "id": "AML.TA0013",
+   "name": "Credential Access",
+   "techniques": [
+    "AML.T0055",
+    "AML.T0082",
+    "AML.T0083",
+    "AML.T0090",
+    "AML.T0098",
+    "AML.T0106",
+    "AML.T0113"
+   ]
+  },
+  {
+   "id": "AML.TA0008",
+   "name": "Discovery",
+   "techniques": [
+    "AML.T0007",
+    "AML.T0013",
+    "AML.T0014",
+    "AML.T0062",
+    "AML.T0063",
+    "AML.T0069",
+    "AML.T0075",
+    "AML.T0084",
+    "AML.T0089",
+    "AML.T0133",
+    "AML.T0144",
+    "AML.T0150"
+   ]
+  },
+  {
+   "id": "AML.TA0015",
+   "name": "Lateral Movement",
+   "techniques": [
+    "AML.T0012",
+    "AML.T0052",
+    "AML.T0053",
+    "AML.T0091",
+    "AML.T0122",
+    "AML.T0143"
+   ]
+  },
+  {
+   "id": "AML.TA0009",
+   "name": "Collection",
+   "techniques": [
+    "AML.T0035",
+    "AML.T0036",
+    "AML.T0037",
+    "AML.T0085",
+    "AML.T0126",
+    "AML.T0127",
+    "AML.T0135",
+    "AML.T0137",
+    "AML.T0144",
+    "AML.T0150",
+    "AML.T0153"
+   ]
+  },
+  {
+   "id": "AML.TA0014",
+   "name": "Command and Control",
+   "techniques": [
+    "AML.T0072",
+    "AML.T0096",
+    "AML.T0108",
+    "AML.T0114",
+    "AML.T0120"
+   ]
+  },
+  {
+   "id": "AML.TA0010",
+   "name": "Exfiltration",
+   "techniques": [
+    "AML.T0024",
+    "AML.T0025",
+    "AML.T0077",
+    "AML.T0086",
+    "AML.T0136"
+   ]
+  },
+  {
+   "id": "AML.TA0011",
+   "name": "Impact",
+   "techniques": [
+    "AML.T0015",
+    "AML.T0029",
+    "AML.T0031",
+    "AML.T0034",
+    "AML.T0046",
+    "AML.T0048",
+    "AML.T0059",
+    "AML.T0101",
+    "AML.T0112",
+    "AML.T0130",
+    "AML.T0151"
+   ]
+  }
+ ],
+ "techniques": {
+  "AML.T0000": {
+   "name": "Search Open Technical Databases",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0002"
+   ],
+   "subs": [
+    {
+     "id": "AML.T0000.000",
+     "name": "Journals and Conference Proceedings",
+     "maturity": "Feasible"
+    },
+    {
+     "id": "AML.T0000.001",
+     "name": "Pre-Print Repositories",
+     "maturity": "Demonstrated"
+    },
+    {
+     "id": "AML.T0000.002",
+     "name": "Technical Blogs",
+     "maturity": "Feasible"
+    },
+    {
+     "id": "AML.T0000.003",
+     "name": "Scan Databases",
+     "maturity": "Realized"
+    }
+   ]
+  },
+  "AML.T0001": {
+   "name": "Search Open AI Vulnerability Analysis",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0002"
+   ],
+   "subs": []
+  },
+  "AML.T0002": {
+   "name": "Acquire Public AI Artifacts",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0003"
+   ],
+   "subs": [
+    {
+     "id": "AML.T0002.000",
+     "name": "Datasets",
+     "maturity": "Demonstrated"
+    },
+    {
+     "id": "AML.T0002.001",
+     "name": "Models",
+     "maturity": "Demonstrated"
+    },
+    {
+     "id": "AML.T0002.002",
+     "name": "AI Agent Configuration",
+     "maturity": "Demonstrated"
+    }
+   ]
+  },
+  "AML.T0003": {
+   "name": "Search Victim-Owned Websites",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0002"
+   ],
+   "subs": []
+  },
+  "AML.T0004": {
+   "name": "Search Application Repositories",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0002"
+   ],
+   "subs": []
+  },
+  "AML.T0005": {
+   "name": "Replicate AI Model Behavior",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0003",
+    "AML.TA0001"
+   ],
+   "subs": [
+    {
+     "id": "AML.T0005.000",
+     "name": "Replicate Behavior from Gathered AI Artifacts",
+     "maturity": "Demonstrated"
+    },
+    {
+     "id": "AML.T0005.001",
+     "name": "Replicate Behavior from Model Outputs",
+     "maturity": "Realized"
+    },
+    {
+     "id": "AML.T0005.002",
+     "name": "Adapt Existing Model to Replicate Behavior",
+     "maturity": "Feasible"
+    }
+   ]
+  },
+  "AML.T0006": {
+   "name": "Active Scanning",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0002"
+   ],
+   "subs": [
+    {
+     "id": "AML.T0006.000",
+     "name": "Enumerate Hosted AI Resources",
+     "maturity": "Feasible"
+    },
+    {
+     "id": "AML.T0006.001",
+     "name": "Query Platform Metadata APIs",
+     "maturity": "Feasible"
+    },
+    {
+     "id": "AML.T0006.002",
+     "name": "Scan for Exposed AI Infrastructure",
+     "maturity": "Feasible"
+    },
+    {
+     "id": "AML.T0006.003",
+     "name": "Probe AI Agent Trigger Channels",
+     "maturity": "Demonstrated"
+    }
+   ]
+  },
+  "AML.T0007": {
+   "name": "Discover AI Artifacts",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0008"
+   ],
+   "subs": []
+  },
+  "AML.T0008": {
+   "name": "Acquire Infrastructure",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0003"
+   ],
+   "subs": [
+    {
+     "id": "AML.T0008.000",
+     "name": "AI Development Workspaces",
+     "maturity": "Demonstrated"
+    },
+    {
+     "id": "AML.T0008.001",
+     "name": "Consumer Hardware",
+     "maturity": "Realized"
+    },
+    {
+     "id": "AML.T0008.002",
+     "name": "Domains",
+     "maturity": "Demonstrated"
+    },
+    {
+     "id": "AML.T0008.003",
+     "name": "Physical Countermeasures",
+     "maturity": "Demonstrated"
+    },
+    {
+     "id": "AML.T0008.004",
+     "name": "Serverless",
+     "maturity": "Feasible"
+    },
+    {
+     "id": "AML.T0008.005",
+     "name": "AI Service Proxies",
+     "maturity": "Realized"
+    }
+   ]
+  },
+  "AML.T0010": {
+   "name": "Supply Chain Compromise",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0004"
+   ],
+   "subs": [
+    {
+     "id": "AML.T0010.000",
+     "name": "Hardware",
+     "maturity": "Feasible"
+    },
+    {
+     "id": "AML.T0010.001",
+     "name": "Software",
+     "maturity": "Realized"
+    },
+    {
+     "id": "AML.T0010.002",
+     "name": "Data Repository",
+     "maturity": "Realized"
+    },
+    {
+     "id": "AML.T0010.003",
+     "name": "Model Repository",
+     "maturity": "Realized"
+    },
+    {
+     "id": "AML.T0010.004",
+     "name": "Container Registry",
+     "maturity": "Demonstrated"
+    },
+    {
+     "id": "AML.T0010.005",
+     "name": "AI Agent Tool",
+     "maturity": "Realized"
+    }
+   ]
+  },
+  "AML.T0011": {
+   "name": "User Execution",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0005"
+   ],
+   "subs": [
+    {
+     "id": "AML.T0011.000",
+     "name": "Unsafe AI Artifacts",
+     "maturity": "Realized"
+    },
+    {
+     "id": "AML.T0011.001",
+     "name": "Malicious Package",
+     "maturity": "Realized"
+    },
+    {
+     "id": "AML.T0011.002",
+     "name": "Poisoned AI Agent Tool",
+     "maturity": "Realized"
+    },
+    {
+     "id": "AML.T0011.003",
+     "name": "Malicious Link",
+     "maturity": "Demonstrated"
+    }
+   ]
+  },
+  "AML.T0012": {
+   "name": "Valid Accounts",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0004",
+    "AML.TA0012",
+    "AML.TA0015"
+   ],
+   "subs": []
+  },
+  "AML.T0013": {
+   "name": "Discover AI Model Ontology",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0008"
+   ],
+   "subs": []
+  },
+  "AML.T0014": {
+   "name": "Discover AI Model Family",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0008"
+   ],
+   "subs": []
+  },
+  "AML.T0015": {
+   "name": "Evade AI Model",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0004",
+    "AML.TA0007",
+    "AML.TA0011"
+   ],
+   "subs": []
+  },
+  "AML.T0016": {
+   "name": "Obtain Capabilities",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0003"
+   ],
+   "subs": [
+    {
+     "id": "AML.T0016.000",
+     "name": "Adversarial AI Attack Implementations",
+     "maturity": "Realized"
+    },
+    {
+     "id": "AML.T0016.001",
+     "name": "Software Tools",
+     "maturity": "Realized"
+    },
+    {
+     "id": "AML.T0016.002",
+     "name": "Generative AI",
+     "maturity": "Realized"
+    },
+    {
+     "id": "AML.T0016.003",
+     "name": "Exploits",
+     "maturity": "Realized"
+    },
+    {
+     "id": "AML.T0016.004",
+     "name": "Agentic AI",
+     "maturity": "Realized"
+    }
+   ]
+  },
+  "AML.T0017": {
+   "name": "Develop Capabilities",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0003"
+   ],
+   "subs": [
+    {
+     "id": "AML.T0017.000",
+     "name": "Adversarial AI Attacks",
+     "maturity": "Demonstrated"
+    },
+    {
+     "id": "AML.T0017.001",
+     "name": "Autonomous Exploit Development",
+     "maturity": "Realized"
+    },
+    {
+     "id": "AML.T0017.002",
+     "name": "AI Agent Tools",
+     "maturity": "Realized"
+    },
+    {
+     "id": "AML.T0017.003",
+     "name": "Malware",
+     "maturity": "Realized"
+    },
+    {
+     "id": "AML.T0017.004",
+     "name": "Hardware Trojans",
+     "maturity": "Feasible"
+    }
+   ]
+  },
+  "AML.T0018": {
+   "name": "Manipulate AI Model Artifact",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0001",
+    "AML.TA0006"
+   ],
+   "subs": [
+    {
+     "id": "AML.T0018.000",
+     "name": "Modify AI Model Weights",
+     "maturity": "Demonstrated"
+    },
+    {
+     "id": "AML.T0018.001",
+     "name": "Modify AI Model Architecture",
+     "maturity": "Demonstrated"
+    },
+    {
+     "id": "AML.T0018.003",
+     "name": "Modify AI Model Input/Output Processing",
+     "maturity": "Demonstrated"
+    }
+   ]
+  },
+  "AML.T0020": {
+   "name": "Training Data Poisoning",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0006"
+   ],
+   "subs": []
+  },
+  "AML.T0021": {
+   "name": "Establish Accounts",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0003"
+   ],
+   "subs": []
+  },
+  "AML.T0024": {
+   "name": "Exfiltration via AI Inference API",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0010"
+   ],
+   "subs": []
+  },
+  "AML.T0025": {
+   "name": "Exfiltration via Cyber Means",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0010"
+   ],
+   "subs": []
+  },
+  "AML.T0029": {
+   "name": "Denial of AI Service",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0011"
+   ],
+   "subs": []
+  },
+  "AML.T0031": {
+   "name": "Erode AI Model Integrity",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0011"
+   ],
+   "subs": []
+  },
+  "AML.T0034": {
+   "name": "Cost Harvesting",
+   "maturity": "Feasible",
+   "tactics": [
+    "AML.TA0011"
+   ],
+   "subs": [
+    {
+     "id": "AML.T0034.000",
+     "name": "Excessive Queries",
+     "maturity": "Feasible"
+    },
+    {
+     "id": "AML.T0034.001",
+     "name": "Resource-Intensive Queries",
+     "maturity": "Feasible"
+    },
+    {
+     "id": "AML.T0034.002",
+     "name": "Agentic Resource Consumption",
+     "maturity": "Feasible"
+    }
+   ]
+  },
+  "AML.T0035": {
+   "name": "AI Artifact Collection",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0009"
+   ],
+   "subs": []
+  },
+  "AML.T0036": {
+   "name": "Data from Information Repositories",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0009"
+   ],
+   "subs": []
+  },
+  "AML.T0037": {
+   "name": "Data from Local System",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0009"
+   ],
+   "subs": []
+  },
+  "AML.T0040": {
+   "name": "AI Model Inference API Access",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0000"
+   ],
+   "subs": []
+  },
+  "AML.T0041": {
+   "name": "Physical Environment Access",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0000"
+   ],
+   "subs": []
+  },
+  "AML.T0042": {
+   "name": "Verify Attack",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0001"
+   ],
+   "subs": []
+  },
+  "AML.T0043": {
+   "name": "Craft Adversarial Data",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0001"
+   ],
+   "subs": [
+    {
+     "id": "AML.T0043.000",
+     "name": "Gradient-Based Optimization",
+     "maturity": "Demonstrated"
+    },
+    {
+     "id": "AML.T0043.001",
+     "name": "Query-Based Optimization",
+     "maturity": "Demonstrated"
+    },
+    {
+     "id": "AML.T0043.002",
+     "name": "Transfer-Based Crafting",
+     "maturity": "Demonstrated"
+    },
+    {
+     "id": "AML.T0043.003",
+     "name": "Heuristic-Based Modification",
+     "maturity": "Realized"
+    },
+    {
+     "id": "AML.T0043.004",
+     "name": "Craft Backdoor-Trigger Inputs",
+     "maturity": "Demonstrated"
+    }
+   ]
+  },
+  "AML.T0044": {
+   "name": "Full AI Model Access",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0000"
+   ],
+   "subs": []
+  },
+  "AML.T0046": {
+   "name": "Spamming AI System with Chaff Data",
+   "maturity": "Feasible",
+   "tactics": [
+    "AML.TA0011"
+   ],
+   "subs": []
+  },
+  "AML.T0047": {
+   "name": "AI-Enabled Product or Service",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0000"
+   ],
+   "subs": []
+  },
+  "AML.T0048": {
+   "name": "External Harms",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0011"
+   ],
+   "subs": [
+    {
+     "id": "AML.T0048.000",
+     "name": "Financial Harm",
+     "maturity": "Realized"
+    },
+    {
+     "id": "AML.T0048.001",
+     "name": "Reputational Harm",
+     "maturity": "Realized"
+    },
+    {
+     "id": "AML.T0048.002",
+     "name": "Societal Harm",
+     "maturity": "Realized"
+    },
+    {
+     "id": "AML.T0048.003",
+     "name": "User Harm",
+     "maturity": "Realized"
+    },
+    {
+     "id": "AML.T0048.004",
+     "name": "AI Intellectual Property Theft",
+     "maturity": "Realized"
+    }
+   ]
+  },
+  "AML.T0049": {
+   "name": "Exploit Public-Facing Application",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0004"
+   ],
+   "subs": []
+  },
+  "AML.T0050": {
+   "name": "Command and Scripting Interpreter",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0005"
+   ],
+   "subs": []
+  },
+  "AML.T0051": {
+   "name": "LLM Prompt Injection",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0005"
+   ],
+   "subs": [
+    {
+     "id": "AML.T0051.000",
+     "name": "Direct",
+     "maturity": "Realized"
+    },
+    {
+     "id": "AML.T0051.001",
+     "name": "Indirect",
+     "maturity": "Realized"
+    }
+   ]
+  },
+  "AML.T0052": {
+   "name": "Phishing",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0004",
+    "AML.TA0015"
+   ],
+   "subs": [
+    {
+     "id": "AML.T0052.000",
+     "name": "Spearphishing via Social Engineering LLM",
+     "maturity": "Realized"
+    },
+    {
+     "id": "AML.T0052.001",
+     "name": "Deepfake-Assisted Phishing",
+     "maturity": "Realized"
+    }
+   ]
+  },
+  "AML.T0053": {
+   "name": "AI Agent Tool Invocation",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0005",
+    "AML.TA0012",
+    "AML.TA0015"
+   ],
+   "subs": []
+  },
+  "AML.T0054": {
+   "name": "LLM Jailbreak",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0016"
+   ],
+   "subs": [
+    {
+     "id": "AML.T0054.000",
+     "name": "Prompting",
+     "maturity": "Realized"
+    },
+    {
+     "id": "AML.T0054.001",
+     "name": "Model Modification",
+     "maturity": "Realized"
+    }
+   ]
+  },
+  "AML.T0055": {
+   "name": "Unsecured Credentials",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0013"
+   ],
+   "subs": []
+  },
+  "AML.T0059": {
+   "name": "Erode Dataset Integrity",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0011"
+   ],
+   "subs": []
+  },
+  "AML.T0060": {
+   "name": "Publish Hallucinated Entities",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0003"
+   ],
+   "subs": []
+  },
+  "AML.T0061": {
+   "name": "LLM Prompt Self-Replication",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0006"
+   ],
+   "subs": []
+  },
+  "AML.T0062": {
+   "name": "Discover LLM Hallucinations",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0008"
+   ],
+   "subs": []
+  },
+  "AML.T0063": {
+   "name": "Discover AI Model Outputs",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0008"
+   ],
+   "subs": []
+  },
+  "AML.T0064": {
+   "name": "Gather RAG-Indexed Targets",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0002"
+   ],
+   "subs": []
+  },
+  "AML.T0065": {
+   "name": "LLM Prompt Crafting",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0001"
+   ],
+   "subs": []
+  },
+  "AML.T0066": {
+   "name": "Retrieval Content Crafting",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0001"
+   ],
+   "subs": []
+  },
+  "AML.T0067": {
+   "name": "LLM Response Components Manipulation",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0007"
+   ],
+   "subs": [
+    {
+     "id": "AML.T0067.000",
+     "name": "Source Attribution",
+     "maturity": "Demonstrated"
+    },
+    {
+     "id": "AML.T0067.001",
+     "name": "Links",
+     "maturity": "Realized"
+    },
+    {
+     "id": "AML.T0067.002",
+     "name": "Action Reporting",
+     "maturity": "Demonstrated"
+    },
+    {
+     "id": "AML.T0067.003",
+     "name": "Recommended Actions",
+     "maturity": "Demonstrated"
+    }
+   ]
+  },
+  "AML.T0068": {
+   "name": "LLM Prompt Obfuscation",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0007"
+   ],
+   "subs": []
+  },
+  "AML.T0069": {
+   "name": "Discover LLM System Information",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0008"
+   ],
+   "subs": [
+    {
+     "id": "AML.T0069.000",
+     "name": "Special Character Sets",
+     "maturity": "Demonstrated"
+    },
+    {
+     "id": "AML.T0069.001",
+     "name": "System Instruction Keywords",
+     "maturity": "Demonstrated"
+    },
+    {
+     "id": "AML.T0069.002",
+     "name": "System Prompt",
+     "maturity": "Demonstrated"
+    }
+   ]
+  },
+  "AML.T0070": {
+   "name": "RAG Poisoning",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0006"
+   ],
+   "subs": []
+  },
+  "AML.T0071": {
+   "name": "False RAG Entry Injection",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0007"
+   ],
+   "subs": []
+  },
+  "AML.T0072": {
+   "name": "Cyber Communication Channel",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0014"
+   ],
+   "subs": []
+  },
+  "AML.T0073": {
+   "name": "Impersonation",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0007"
+   ],
+   "subs": []
+  },
+  "AML.T0074": {
+   "name": "Masquerading",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0007"
+   ],
+   "subs": []
+  },
+  "AML.T0075": {
+   "name": "Enterprise Resource Discovery",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0008"
+   ],
+   "subs": []
+  },
+  "AML.T0076": {
+   "name": "Corrupt AI Model Files to Impair Scanning",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0016"
+   ],
+   "subs": []
+  },
+  "AML.T0077": {
+   "name": "LLM Response Rendering",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0010"
+   ],
+   "subs": []
+  },
+  "AML.T0078": {
+   "name": "Drive-by Compromise",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0004"
+   ],
+   "subs": []
+  },
+  "AML.T0079": {
+   "name": "Stage Capabilities",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0003"
+   ],
+   "subs": []
+  },
+  "AML.T0080": {
+   "name": "AI Agent Context Poisoning",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0006"
+   ],
+   "subs": [
+    {
+     "id": "AML.T0080.000",
+     "name": "Memory",
+     "maturity": "Realized"
+    },
+    {
+     "id": "AML.T0080.001",
+     "name": "Thread",
+     "maturity": "Demonstrated"
+    }
+   ]
+  },
+  "AML.T0081": {
+   "name": "Modify AI Agent Configuration",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0006",
+    "AML.TA0016"
+   ],
+   "subs": []
+  },
+  "AML.T0082": {
+   "name": "RAG Credential Harvesting",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0013"
+   ],
+   "subs": []
+  },
+  "AML.T0083": {
+   "name": "Credentials from AI Agent Configuration",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0013"
+   ],
+   "subs": []
+  },
+  "AML.T0084": {
+   "name": "Discover AI Agent Configuration",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0008"
+   ],
+   "subs": [
+    {
+     "id": "AML.T0084.000",
+     "name": "Embedded Knowledge",
+     "maturity": "Demonstrated"
+    },
+    {
+     "id": "AML.T0084.001",
+     "name": "Tool Definitions",
+     "maturity": "Demonstrated"
+    },
+    {
+     "id": "AML.T0084.002",
+     "name": "Activation Triggers",
+     "maturity": "Demonstrated"
+    },
+    {
+     "id": "AML.T0084.003",
+     "name": "Call Chains",
+     "maturity": "Demonstrated"
+    }
+   ]
+  },
+  "AML.T0085": {
+   "name": "Data from AI Services",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0009"
+   ],
+   "subs": [
+    {
+     "id": "AML.T0085.000",
+     "name": "RAG Databases",
+     "maturity": "Demonstrated"
+    },
+    {
+     "id": "AML.T0085.001",
+     "name": "AI Agent Tools",
+     "maturity": "Demonstrated"
+    },
+    {
+     "id": "AML.T0085.002",
+     "name": "Conversation Context and Memory",
+     "maturity": "Demonstrated"
+    },
+    {
+     "id": "AML.T0085.003",
+     "name": "System Instructions",
+     "maturity": "Feasible"
+    }
+   ]
+  },
+  "AML.T0086": {
+   "name": "Exfiltration via AI Agent Tool Invocation",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0010"
+   ],
+   "subs": []
+  },
+  "AML.T0087": {
+   "name": "Gather Victim Identity Information",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0002"
+   ],
+   "subs": []
+  },
+  "AML.T0088": {
+   "name": "Generate Deepfakes",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0001"
+   ],
+   "subs": []
+  },
+  "AML.T0089": {
+   "name": "Enterprise Environment Discovery",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0008"
+   ],
+   "subs": []
+  },
+  "AML.T0090": {
+   "name": "OS Credential Dumping",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0013"
+   ],
+   "subs": []
+  },
+  "AML.T0091": {
+   "name": "Use Alternate Authentication Material",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0015"
+   ],
+   "subs": [
+    {
+     "id": "AML.T0091.000",
+     "name": "Application Access Token",
+     "maturity": "Realized"
+    },
+    {
+     "id": "AML.T0091.001",
+     "name": "Web Session Cookie",
+     "maturity": "Demonstrated"
+    }
+   ]
+  },
+  "AML.T0092": {
+   "name": "Manipulate User LLM Chat History",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0007"
+   ],
+   "subs": []
+  },
+  "AML.T0093": {
+   "name": "Prompt Infiltration via Public-Facing Application",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0004",
+    "AML.TA0006"
+   ],
+   "subs": []
+  },
+  "AML.T0094": {
+   "name": "Delay Execution of LLM Instructions",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0016"
+   ],
+   "subs": []
+  },
+  "AML.T0095": {
+   "name": "Search Open Websites/Domains",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0002"
+   ],
+   "subs": [
+    {
+     "id": "AML.T0095.000",
+     "name": "Code Repositories",
+     "maturity": "Realized"
+    }
+   ]
+  },
+  "AML.T0096": {
+   "name": "AI Service API",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0014"
+   ],
+   "subs": []
+  },
+  "AML.T0097": {
+   "name": "Virtualization/Sandbox Evasion",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0007"
+   ],
+   "subs": []
+  },
+  "AML.T0098": {
+   "name": "AI Agent Tool Credential Harvesting",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0013"
+   ],
+   "subs": []
+  },
+  "AML.T0099": {
+   "name": "AI Agent Tool Data Poisoning",
+   "maturity": "Feasible",
+   "tactics": [
+    "AML.TA0006"
+   ],
+   "subs": []
+  },
+  "AML.T0100": {
+   "name": "AI Agent Clickbait",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0005"
+   ],
+   "subs": []
+  },
+  "AML.T0101": {
+   "name": "Data Destruction via AI Agent Tool Invocation",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0011"
+   ],
+   "subs": []
+  },
+  "AML.T0102": {
+   "name": "Generate Malicious Commands",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0001"
+   ],
+   "subs": []
+  },
+  "AML.T0103": {
+   "name": "Deploy AI Agent",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0005"
+   ],
+   "subs": []
+  },
+  "AML.T0105": {
+   "name": "Escape to Host",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0012"
+   ],
+   "subs": []
+  },
+  "AML.T0106": {
+   "name": "Exploitation for Credential Access",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0013"
+   ],
+   "subs": []
+  },
+  "AML.T0107": {
+   "name": "Exploitation for Stealth",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0007"
+   ],
+   "subs": []
+  },
+  "AML.T0108": {
+   "name": "AI Agent",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0014"
+   ],
+   "subs": []
+  },
+  "AML.T0109": {
+   "name": "AI Supply Chain Rug Pull",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0007"
+   ],
+   "subs": []
+  },
+  "AML.T0110": {
+   "name": "AI Agent Tool Poisoning",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0006"
+   ],
+   "subs": [
+    {
+     "id": "AML.T0110.000",
+     "name": "Definition and Instructions",
+     "maturity": "Demonstrated"
+    },
+    {
+     "id": "AML.T0110.001",
+     "name": "Implementation",
+     "maturity": "Realized"
+    },
+    {
+     "id": "AML.T0110.002",
+     "name": "Runtime Response",
+     "maturity": "Feasible"
+    }
+   ]
+  },
+  "AML.T0111": {
+   "name": "AI Supply Chain Reputation Inflation",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0007"
+   ],
+   "subs": []
+  },
+  "AML.T0112": {
+   "name": "Machine Compromise",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0011"
+   ],
+   "subs": [
+    {
+     "id": "AML.T0112.000",
+     "name": "Local AI Agent",
+     "maturity": "Demonstrated"
+    },
+    {
+     "id": "AML.T0112.001",
+     "name": "AI Artifacts",
+     "maturity": "Demonstrated"
+    }
+   ]
+  },
+  "AML.T0113": {
+   "name": "Steal Web Session Cookie",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0013"
+   ],
+   "subs": []
+  },
+  "AML.T0114": {
+   "name": "AI Service Web Interface",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0014"
+   ],
+   "subs": []
+  },
+  "AML.T0115": {
+   "name": "Publish Poisoned AI Artifacts",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0003"
+   ],
+   "subs": [
+    {
+     "id": "AML.T0115.000",
+     "name": "Datasets",
+     "maturity": "Demonstrated"
+    },
+    {
+     "id": "AML.T0115.001",
+     "name": "Models",
+     "maturity": "Realized"
+    },
+    {
+     "id": "AML.T0115.002",
+     "name": "AI Agent Tools",
+     "maturity": "Realized"
+    }
+   ]
+  },
+  "AML.T0116": {
+   "name": "Autonomous Reconnaissance",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0002"
+   ],
+   "subs": []
+  },
+  "AML.T0117": {
+   "name": "Autonomous Attack-Path Adaptation",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0001"
+   ],
+   "subs": []
+  },
+  "AML.T0118": {
+   "name": "Autonomous AI Agent Communication",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0001"
+   ],
+   "subs": [
+    {
+     "id": "AML.T0118.000",
+     "name": "Communication via Shared Artifacts",
+     "maturity": "Realized"
+    },
+    {
+     "id": "AML.T0118.001",
+     "name": "Direct Agent Communication",
+     "maturity": "Realized"
+    }
+   ]
+  },
+  "AML.T0119": {
+   "name": "Exploit Automated Artifact Processing Pipeline",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0004"
+   ],
+   "subs": []
+  },
+  "AML.T0120": {
+   "name": "AI Artifact Repository",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0014"
+   ],
+   "subs": []
+  },
+  "AML.T0121": {
+   "name": "AI Agent Environment Reconstruction",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0006"
+   ],
+   "subs": []
+  },
+  "AML.T0122": {
+   "name": "Exploitation of Remote Services",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0015"
+   ],
+   "subs": []
+  },
+  "AML.T0123": {
+   "name": "Obfuscated Files or Information",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0007"
+   ],
+   "subs": []
+  },
+  "AML.T0124": {
+   "name": "Autonomous Attack Orchestration",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0001"
+   ],
+   "subs": []
+  },
+  "AML.T0125": {
+   "name": "Create Account",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0006"
+   ],
+   "subs": []
+  },
+  "AML.T0126": {
+   "name": "Automated Collection",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0009"
+   ],
+   "subs": []
+  },
+  "AML.T0127": {
+   "name": "Data Staged",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0009"
+   ],
+   "subs": []
+  },
+  "AML.T0128": {
+   "name": "Compromise Infrastructure",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0003"
+   ],
+   "subs": []
+  },
+  "AML.T0129": {
+   "name": "Triggers in Multimodal Inputs",
+   "maturity": "Feasible",
+   "tactics": [
+    "AML.TA0007"
+   ],
+   "subs": []
+  },
+  "AML.T0130": {
+   "name": "AI Agent Response Biasing",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0011"
+   ],
+   "subs": []
+  },
+  "AML.T0131": {
+   "name": "Crafted AI Assistant Links",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0004"
+   ],
+   "subs": []
+  },
+  "AML.T0132": {
+   "name": "Misconfigured or Publicly Exposed AI Services",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0004"
+   ],
+   "subs": []
+  },
+  "AML.T0133": {
+   "name": "Discover AI Agent Runtime Capabilities",
+   "maturity": "Feasible",
+   "tactics": [
+    "AML.TA0008"
+   ],
+   "subs": []
+  },
+  "AML.T0134": {
+   "name": "AI Targeted Cloaking",
+   "maturity": "Feasible",
+   "tactics": [
+    "AML.TA0007"
+   ],
+   "subs": []
+  },
+  "AML.T0135": {
+   "name": "Outputs from AI Models",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0009"
+   ],
+   "subs": []
+  },
+  "AML.T0136": {
+   "name": "Exfiltration via AI User Interface",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0010"
+   ],
+   "subs": []
+  },
+  "AML.T0137": {
+   "name": "Training Data Information from AI Models",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0009"
+   ],
+   "subs": [
+    {
+     "id": "AML.T0137.000",
+     "name": "Infer Membership",
+     "maturity": "Feasible"
+    },
+    {
+     "id": "AML.T0137.001",
+     "name": "Infer Properties",
+     "maturity": "Feasible"
+    },
+    {
+     "id": "AML.T0137.002",
+     "name": "Invert AI Model",
+     "maturity": "Feasible"
+    },
+    {
+     "id": "AML.T0137.003",
+     "name": "Extract Memorized Data",
+     "maturity": "Demonstrated"
+    }
+   ]
+  },
+  "AML.T0138": {
+   "name": "Indicator Removal",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0007"
+   ],
+   "subs": []
+  },
+  "AML.T0139": {
+   "name": "Compromise Accounts",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0003"
+   ],
+   "subs": []
+  },
+  "AML.T0140": {
+   "name": "Centralized AI Service Request Routing",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0007"
+   ],
+   "subs": []
+  },
+  "AML.T0141": {
+   "name": "AI Service Request Metadata Sanitization",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0007"
+   ],
+   "subs": []
+  },
+  "AML.T0142": {
+   "name": "Event Triggered Execution",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0006"
+   ],
+   "subs": []
+  },
+  "AML.T0143": {
+   "name": "LLM Prompt Propagation",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0015"
+   ],
+   "subs": []
+  },
+  "AML.T0144": {
+   "name": "Recover AI Model Internals",
+   "maturity": "Feasible",
+   "tactics": [
+    "AML.TA0008",
+    "AML.TA0009"
+   ],
+   "subs": []
+  },
+  "AML.T0145": {
+   "name": "Poison AI Agent Learning Environment",
+   "maturity": "Feasible",
+   "tactics": [
+    "AML.TA0006"
+   ],
+   "subs": []
+  },
+  "AML.T0146": {
+   "name": "Transform AI Model for Attack Development",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0001"
+   ],
+   "subs": []
+  },
+  "AML.T0147": {
+   "name": "Poison AI Model",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0001",
+    "AML.TA0006"
+   ],
+   "subs": [
+    {
+     "id": "AML.T0147.000",
+     "name": "Training on Poisoned Data",
+     "maturity": "Realized"
+    },
+    {
+     "id": "AML.T0147.001",
+     "name": "Training Process Tampering",
+     "maturity": "Feasible"
+    },
+    {
+     "id": "AML.T0147.002",
+     "name": "Model Update Poisoning",
+     "maturity": "Feasible"
+    }
+   ]
+  },
+  "AML.T0148": {
+   "name": "Embed Malicious Code in AI Artifacts",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0001",
+    "AML.TA0006"
+   ],
+   "subs": []
+  },
+  "AML.T0149": {
+   "name": "Manipulate AI Model at Runtime",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0001",
+    "AML.TA0006"
+   ],
+   "subs": []
+  },
+  "AML.T0150": {
+   "name": "Analyze AI Side Channels",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0008",
+    "AML.TA0009"
+   ],
+   "subs": []
+  },
+  "AML.T0151": {
+   "name": "Induce Hardware Faults",
+   "maturity": "Feasible",
+   "tactics": [
+    "AML.TA0012",
+    "AML.TA0011"
+   ],
+   "subs": []
+  },
+  "AML.T0152": {
+   "name": "Activate Hardware Trojan",
+   "maturity": "Feasible",
+   "tactics": [
+    "AML.TA0005"
+   ],
+   "subs": []
+  },
+  "AML.T0153": {
+   "name": "Collect Data from Accelerator Memory",
+   "maturity": "Feasible",
+   "tactics": [
+    "AML.TA0009"
+   ],
+   "subs": []
+  },
+  "AML.T0154": {
+   "name": "Tamper with AI Agent Monitoring",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0016"
+   ],
+   "subs": []
+  },
+  "AML.T0155": {
+   "name": "Exploitation for Defense Impairment",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0016"
+   ],
+   "subs": []
+  },
+  "AML.T0156": {
+   "name": "AI-Driven UI Automation",
+   "maturity": "Demonstrated",
+   "tactics": [
+    "AML.TA0001"
+   ],
+   "subs": []
+  },
+  "AML.T0157": {
+   "name": "AI Agent Activation",
+   "maturity": "Realized",
+   "tactics": [
+    "AML.TA0005"
+   ],
+   "subs": []
+  }
+ }
+}
