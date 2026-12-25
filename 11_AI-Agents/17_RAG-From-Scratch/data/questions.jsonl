@@ -1,0 +1,142 @@
+{"set": "train", "question": "What does secure boot check?", "doc": "secure-boot-checks", "answer": "Each boot stage checks the signature of the next stage before it runs it.", "keywords": ["signature", "stage"]}
+{"set": "train", "question": "What is the root of trust in secure boot?", "doc": "root-of-trust-in-secure-boot", "answer": "The boot ROM and a public key hash stored in fuses.", "keywords": ["ROM", "fuses"]}
+{"set": "train", "question": "Why are fuses used for the key hash?", "doc": "fuses-for-the-key-hash", "answer": "Fuses are one-time programmable, so the hash cannot be changed later.", "keywords": ["one-time"]}
+{"set": "train", "question": "What is anti-rollback?", "doc": "anti-rollback", "answer": "It blocks old, vulnerable firmware by checking a version counter.", "keywords": ["old", "version"]}
+{"set": "train", "question": "What is an HSM?", "doc": "hsm", "answer": "A protected chip that stores keys and runs crypto so keys never leave it.", "keywords": ["keys", "crypto"]}
+{"set": "train", "question": "What is a TEE?", "doc": "tee", "answer": "An isolated secure world that runs trusted code apart from the normal OS.", "keywords": ["isolated", "secure world"]}
+{"set": "train", "question": "What is TrustZone?", "doc": "trustzone", "answer": "Arm hardware that splits the CPU into a secure world and a normal world.", "keywords": ["secure world", "normal world"]}
+{"set": "train", "question": "What is OP-TEE?", "doc": "op-tee", "answer": "An open-source TEE that runs trusted applications in the Arm secure world.", "keywords": ["open-source", "trusted applications"]}
+{"set": "train", "question": "What is a trusted application?", "doc": "trusted-application", "answer": "A small program that runs inside the TEE and handles secrets.", "keywords": ["TEE", "secrets"]}
+{"set": "train", "question": "What is TF-A?", "doc": "tf-a", "answer": "Arm reference firmware that boots the secure world and runs EL3 code.", "keywords": ["EL3", "boot"]}
+{"set": "train", "question": "What is EL3?", "doc": "el3", "answer": "The highest Arm exception level, used by the secure monitor.", "keywords": ["highest", "monitor"]}
+{"set": "train", "question": "What is a secure monitor call?", "doc": "secure-monitor-call", "answer": "An instruction that switches from the normal world to the secure world.", "keywords": ["switch", "secure world"]}
+{"set": "train", "question": "What is RPMB?", "doc": "rpmb", "answer": "A flash area that only accepts writes signed with a secret key.", "keywords": ["flash", "signed"]}
+{"set": "train", "question": "What is SHE?", "doc": "she", "answer": "An automotive key store with AES-128 for CMAC and secure boot.", "keywords": ["AES", "CMAC"]}
+{"set": "train", "question": "What is CMAC?", "doc": "cmac", "answer": "A message authentication code built from a block cipher such as AES.", "keywords": ["authentication", "AES"]}
+{"set": "train", "question": "What is SecOC?", "doc": "secoc", "answer": "It adds a MAC and a freshness value to messages on the vehicle bus.", "keywords": ["MAC", "freshness"]}
+{"set": "train", "question": "Why does SecOC need a freshness value?", "doc": "secoc-freshness-value", "answer": "It stops replay attacks, because old messages have old values.", "keywords": ["replay"]}
+{"set": "train", "question": "What is a replay attack?", "doc": "replay-attack", "answer": "The attacker records a valid message and sends it again later.", "keywords": ["records", "again"]}
+{"set": "train", "question": "Does CAN have authentication?", "doc": "authentication-on-can", "answer": "No. Any node can send any ID, so receivers cannot tell who sent it.", "keywords": ["No", "any"]}
+{"set": "train", "question": "What is CAN FD?", "doc": "can-fd", "answer": "CAN with a faster data phase and up to 64 data bytes per frame.", "keywords": ["64", "faster"]}
+{"set": "train", "question": "What is a gateway ECU?", "doc": "gateway-ecu", "answer": "It connects bus domains and filters which messages may pass.", "keywords": ["filters", "domains"]}
+{"set": "train", "question": "What is an IDS in a car?", "doc": "ids-in-a-car", "answer": "It watches bus traffic and reports frames that look abnormal.", "keywords": ["watches", "abnormal"]}
+{"set": "train", "question": "What is AUTOSAR?", "doc": "autosar", "answer": "A standard software architecture for automotive ECUs.", "keywords": ["architecture", "ECU"]}
+{"set": "train", "question": "What is the difference between Classic and Adaptive AUTOSAR?", "doc": "classic-vs-adaptive-autosar", "answer": "Classic is static on microcontrollers; Adaptive is dynamic on POSIX systems.", "keywords": ["static", "POSIX"]}
+{"set": "train", "question": "What is ISO 21434?", "doc": "iso-21434", "answer": "The standard for cybersecurity engineering of road vehicles.", "keywords": ["cybersecurity", "vehicles"]}
+{"set": "train", "question": "What is a TARA?", "doc": "tara", "answer": "A method to find threats to an asset and rate their risk.", "keywords": ["threats", "risk"]}
+{"set": "train", "question": "What is UN R155?", "doc": "un-r155", "answer": "A certified cybersecurity management system for vehicle makers.", "keywords": ["management system"]}
+{"set": "train", "question": "What is UN R156?", "doc": "un-r156", "answer": "A managed and secure software update process for vehicles.", "keywords": ["update"]}
+{"set": "train", "question": "What is MISRA C?", "doc": "misra-c", "answer": "Coding rules that make C safer and more predictable in cars.", "keywords": ["rules", "safer"]}
+{"set": "train", "question": "Why avoid dynamic memory in embedded C?", "doc": "dynamic-memory-in-embedded-c", "answer": "It can fragment memory and fail at run time.", "keywords": ["fragment", "fail"]}
+{"set": "train", "question": "What is a buffer overflow?", "doc": "buffer-overflow", "answer": "Writing past the end of a buffer, which can overwrite other data.", "keywords": ["past", "overwrite"]}
+{"set": "train", "question": "What is a stack canary?", "doc": "stack-canary", "answer": "A secret value before the return address that is checked on return.", "keywords": ["return", "checked"]}
+{"set": "train", "question": "What is ASLR?", "doc": "aslr", "answer": "It places code and data at random addresses to make exploits harder.", "keywords": ["random"]}
+{"set": "train", "question": "What is a side channel attack?", "doc": "side-channel-attack", "answer": "They learn secrets from power, timing or radiation, not from the data.", "keywords": ["power", "timing"]}
+{"set": "train", "question": "What is fault injection?", "doc": "fault-injection", "answer": "Disturbing voltage or clock so the chip skips a security check.", "keywords": ["voltage", "skips"]}
+{"set": "train", "question": "What is JTAG?", "doc": "jtag", "answer": "A debug port that can read memory, so it must be locked in production.", "keywords": ["debug", "locked"]}
+{"set": "train", "question": "What is AES?", "doc": "aes", "answer": "A symmetric block cipher with 128-bit blocks.", "keywords": ["symmetric", "block"]}
+{"set": "train", "question": "What is RSA?", "doc": "rsa", "answer": "A public key algorithm used to sign and to encrypt.", "keywords": ["public key"]}
+{"set": "train", "question": "What is ECDSA?", "doc": "ecdsa", "answer": "A digital signature algorithm based on elliptic curves.", "keywords": ["signature", "elliptic"]}
+{"set": "train", "question": "What is a hash function?", "doc": "hash-function", "answer": "It maps any data to a fixed-size digest that is hard to reverse.", "keywords": ["fixed-size", "digest"]}
+{"set": "train", "question": "What is a digital signature?", "doc": "digital-signature", "answer": "Proof made with a private key that data is authentic and unchanged.", "keywords": ["private key", "authentic"]}
+{"set": "train", "question": "What is post-quantum cryptography?", "doc": "post-quantum-cryptography", "answer": "New algorithms that stay safe against large quantum computers.", "keywords": ["quantum"]}
+{"set": "train", "question": "What is ML-DSA?", "doc": "ml-dsa", "answer": "A post-quantum signature standard from NIST, formerly Dilithium.", "keywords": ["signature", "Dilithium"]}
+{"set": "train", "question": "What is ML-KEM?", "doc": "ml-kem", "answer": "A post-quantum key exchange standard from NIST, formerly Kyber.", "keywords": ["key", "Kyber"]}
+{"set": "train", "question": "What is TLS?", "doc": "tls", "answer": "A protocol that encrypts and authenticates network connections.", "keywords": ["encrypts", "connections"]}
+{"set": "train", "question": "What is mutual TLS?", "doc": "mutual-tls", "answer": "TLS where both client and server prove who they are with certificates.", "keywords": ["both", "certificates"]}
+{"set": "train", "question": "What is a certificate?", "doc": "certificate", "answer": "A public key and an identity, signed by a certificate authority.", "keywords": ["public key", "authority"]}
+{"set": "train", "question": "What is prompt injection?", "doc": "prompt-injection", "answer": "Text that tricks an LLM into following the attacker's instructions.", "keywords": ["instructions", "LLM"]}
+{"set": "train", "question": "What is indirect prompt injection?", "doc": "indirect-prompt-injection", "answer": "Instructions hidden in content the AI reads, such as a web page.", "keywords": ["hidden", "content"]}
+{"set": "train", "question": "What is RAG?", "doc": "rag", "answer": "The model looks up documents first, then answers using them.", "keywords": ["documents"]}
+{"set": "train", "question": "What is fine-tuning?", "doc": "fine-tuning", "answer": "Training a pretrained model further on a small task dataset.", "keywords": ["pretrained", "further"]}
+{"set": "train", "question": "What is LoRA?", "doc": "lora", "answer": "Fine-tuning that trains two small matrices and freezes the big model.", "keywords": ["small matrices", "freezes"]}
+{"set": "train", "question": "What is catastrophic forgetting?", "doc": "catastrophic-forgetting", "answer": "The model loses old skills while it learns the new task.", "keywords": ["loses", "old"]}
+{"set": "train", "question": "What is an AI agent?", "doc": "ai-agent", "answer": "An LLM that plans and calls tools in a loop to reach a goal.", "keywords": ["tools", "loop"]}
+{"set": "train", "question": "What is MCP?", "doc": "mcp", "answer": "An open protocol that connects AI apps to tools and data.", "keywords": ["protocol", "tools"]}
+{"set": "train", "question": "What is least privilege?", "doc": "least-privilege", "answer": "Give each part only the access it really needs.", "keywords": ["only", "needs"]}
+{"set": "train", "question": "What is a model backdoor?", "doc": "model-backdoor", "answer": "A hidden trigger in training that makes the model misbehave.", "keywords": ["trigger"]}
+{"set": "train", "question": "What is data poisoning?", "doc": "data-poisoning", "answer": "Adding bad examples to training data to change the model.", "keywords": ["bad examples", "training"]}
+{"set": "train", "question": "What is MITRE ATLAS?", "doc": "mitre-atlas", "answer": "A knowledge base of attack techniques against AI systems.", "keywords": ["attack", "AI"]}
+{"set": "train", "question": "What is OWASP LLM01?", "doc": "owasp-llm01", "answer": "Prompt injection, the first risk in the OWASP Top 10 for LLMs.", "keywords": ["Prompt injection"]}
+{"set": "reworded", "question": "What is verified during secure boot?", "doc": "secure-boot-checks", "answer": "Each boot stage checks the signature of the next stage before it runs it.", "keywords": ["signature", "stage"]}
+{"set": "reworded", "question": "Where does trust start in secure boot?", "doc": "root-of-trust-in-secure-boot", "answer": "The boot ROM and a public key hash stored in fuses.", "keywords": ["ROM", "fuses"]}
+{"set": "reworded", "question": "Why store the key hash in fuses?", "doc": "fuses-for-the-key-hash", "answer": "Fuses are one-time programmable, so the hash cannot be changed later.", "keywords": ["one-time"]}
+{"set": "reworded", "question": "What does anti-rollback protection do?", "doc": "anti-rollback", "answer": "It blocks old, vulnerable firmware by checking a version counter.", "keywords": ["old", "version"]}
+{"set": "reworded", "question": "What does a hardware security module do?", "doc": "hsm", "answer": "A protected chip that stores keys and runs crypto so keys never leave it.", "keywords": ["keys", "crypto"]}
+{"set": "reworded", "question": "What is a trusted execution environment?", "doc": "tee", "answer": "An isolated secure world that runs trusted code apart from the normal OS.", "keywords": ["isolated", "secure world"]}
+{"set": "reworded", "question": "What does Arm TrustZone provide?", "doc": "trustzone", "answer": "Arm hardware that splits the CPU into a secure world and a normal world.", "keywords": ["secure world", "normal world"]}
+{"set": "reworded", "question": "What is the OP-TEE project?", "doc": "op-tee", "answer": "An open-source TEE that runs trusted applications in the Arm secure world.", "keywords": ["open-source", "trusted applications"]}
+{"set": "reworded", "question": "What is a TA in a TEE?", "doc": "trusted-application", "answer": "A small program that runs inside the TEE and handles secrets.", "keywords": ["TEE", "secrets"]}
+{"set": "reworded", "question": "What does Trusted Firmware-A do?", "doc": "tf-a", "answer": "Arm reference firmware that boots the secure world and runs EL3 code.", "keywords": ["EL3", "boot"]}
+{"set": "reworded", "question": "What is exception level 3 on Arm?", "doc": "el3", "answer": "The highest Arm exception level, used by the secure monitor.", "keywords": ["highest", "monitor"]}
+{"set": "reworded", "question": "What is an SMC?", "doc": "secure-monitor-call", "answer": "An instruction that switches from the normal world to the secure world.", "keywords": ["switch", "secure world"]}
+{"set": "reworded", "question": "What is the replay protected memory block?", "doc": "rpmb", "answer": "A flash area that only accepts writes signed with a secret key.", "keywords": ["flash", "signed"]}
+{"set": "reworded", "question": "What is the secure hardware extension?", "doc": "she", "answer": "An automotive key store with AES-128 for CMAC and secure boot.", "keywords": ["AES", "CMAC"]}
+{"set": "reworded", "question": "What does a CMAC give you?", "doc": "cmac", "answer": "A message authentication code built from a block cipher such as AES.", "keywords": ["authentication", "AES"]}
+{"set": "reworded", "question": "What does AUTOSAR SecOC do?", "doc": "secoc", "answer": "It adds a MAC and a freshness value to messages on the vehicle bus.", "keywords": ["MAC", "freshness"]}
+{"set": "reworded", "question": "What is the freshness value for in SecOC?", "doc": "secoc-freshness-value", "answer": "It stops replay attacks, because old messages have old values.", "keywords": ["replay"]}
+{"set": "reworded", "question": "How does a replay attack work?", "doc": "replay-attack", "answer": "The attacker records a valid message and sends it again later.", "keywords": ["records", "again"]}
+{"set": "reworded", "question": "Is classic CAN authenticated?", "doc": "authentication-on-can", "answer": "No. Any node can send any ID, so receivers cannot tell who sent it.", "keywords": ["No", "any"]}
+{"set": "reworded", "question": "How is CAN FD different from CAN?", "doc": "can-fd", "answer": "CAN with a faster data phase and up to 64 data bytes per frame.", "keywords": ["64", "faster"]}
+{"set": "reworded", "question": "What does a vehicle gateway do?", "doc": "gateway-ecu", "answer": "It connects bus domains and filters which messages may pass.", "keywords": ["filters", "domains"]}
+{"set": "reworded", "question": "What does an automotive intrusion detection system do?", "doc": "ids-in-a-car", "answer": "It watches bus traffic and reports frames that look abnormal.", "keywords": ["watches", "abnormal"]}
+{"set": "reworded", "question": "What is the AUTOSAR standard?", "doc": "autosar", "answer": "A standard software architecture for automotive ECUs.", "keywords": ["architecture", "ECU"]}
+{"set": "reworded", "question": "How does Adaptive AUTOSAR differ from Classic?", "doc": "classic-vs-adaptive-autosar", "answer": "Classic is static on microcontrollers; Adaptive is dynamic on POSIX systems.", "keywords": ["static", "POSIX"]}
+{"set": "reworded", "question": "What does ISO/SAE 21434 cover?", "doc": "iso-21434", "answer": "The standard for cybersecurity engineering of road vehicles.", "keywords": ["cybersecurity", "vehicles"]}
+{"set": "reworded", "question": "What is threat analysis and risk assessment?", "doc": "tara", "answer": "A method to find threats to an asset and rate their risk.", "keywords": ["threats", "risk"]}
+{"set": "reworded", "question": "What does UN regulation 155 require?", "doc": "un-r155", "answer": "A certified cybersecurity management system for vehicle makers.", "keywords": ["management system"]}
+{"set": "reworded", "question": "What does UN regulation 156 require?", "doc": "un-r156", "answer": "A managed and secure software update process for vehicles.", "keywords": ["update"]}
+{"set": "reworded", "question": "What are the MISRA C rules for?", "doc": "misra-c", "answer": "Coding rules that make C safer and more predictable in cars.", "keywords": ["rules", "safer"]}
+{"set": "reworded", "question": "Why is malloc avoided in safety code?", "doc": "dynamic-memory-in-embedded-c", "answer": "It can fragment memory and fail at run time.", "keywords": ["fragment", "fail"]}
+{"set": "reworded", "question": "What happens in a buffer overflow?", "doc": "buffer-overflow", "answer": "Writing past the end of a buffer, which can overwrite other data.", "keywords": ["past", "overwrite"]}
+{"set": "reworded", "question": "How does a stack canary work?", "doc": "stack-canary", "answer": "A secret value before the return address that is checked on return.", "keywords": ["return", "checked"]}
+{"set": "reworded", "question": "What does address space layout randomization do?", "doc": "aslr", "answer": "It places code and data at random addresses to make exploits harder.", "keywords": ["random"]}
+{"set": "reworded", "question": "How do side channel attacks work?", "doc": "side-channel-attack", "answer": "They learn secrets from power, timing or radiation, not from the data.", "keywords": ["power", "timing"]}
+{"set": "reworded", "question": "What is a glitch attack?", "doc": "fault-injection", "answer": "Disturbing voltage or clock so the chip skips a security check.", "keywords": ["voltage", "skips"]}
+{"set": "reworded", "question": "Why is JTAG a security risk?", "doc": "jtag", "answer": "A debug port that can read memory, so it must be locked in production.", "keywords": ["debug", "locked"]}
+{"set": "reworded", "question": "What kind of cipher is AES?", "doc": "aes", "answer": "A symmetric block cipher with 128-bit blocks.", "keywords": ["symmetric", "block"]}
+{"set": "reworded", "question": "What kind of algorithm is RSA?", "doc": "rsa", "answer": "A public key algorithm used to sign and to encrypt.", "keywords": ["public key"]}
+{"set": "reworded", "question": "What does ECDSA do?", "doc": "ecdsa", "answer": "A digital signature algorithm based on elliptic curves.", "keywords": ["signature", "elliptic"]}
+{"set": "reworded", "question": "What does SHA-256 do?", "doc": "hash-function", "answer": "It maps any data to a fixed-size digest that is hard to reverse.", "keywords": ["fixed-size", "digest"]}
+{"set": "reworded", "question": "Why sign firmware?", "doc": "digital-signature", "answer": "Proof made with a private key that data is authentic and unchanged.", "keywords": ["private key", "authentic"]}
+{"set": "reworded", "question": "Why do we need PQC?", "doc": "post-quantum-cryptography", "answer": "New algorithms that stay safe against large quantum computers.", "keywords": ["quantum"]}
+{"set": "reworded", "question": "What is the NIST standard ML-DSA?", "doc": "ml-dsa", "answer": "A post-quantum signature standard from NIST, formerly Dilithium.", "keywords": ["signature", "Dilithium"]}
+{"set": "reworded", "question": "What is the NIST standard ML-KEM?", "doc": "ml-kem", "answer": "A post-quantum key exchange standard from NIST, formerly Kyber.", "keywords": ["key", "Kyber"]}
+{"set": "reworded", "question": "What does TLS protect?", "doc": "tls", "answer": "A protocol that encrypts and authenticates network connections.", "keywords": ["encrypts", "connections"]}
+{"set": "reworded", "question": "What is mTLS?", "doc": "mutual-tls", "answer": "TLS where both client and server prove who they are with certificates.", "keywords": ["both", "certificates"]}
+{"set": "reworded", "question": "What does an X.509 certificate contain?", "doc": "certificate", "answer": "A public key and an identity, signed by a certificate authority.", "keywords": ["public key", "authority"]}
+{"set": "reworded", "question": "How does prompt injection work?", "doc": "prompt-injection", "answer": "Text that tricks an LLM into following the attacker's instructions.", "keywords": ["instructions", "LLM"]}
+{"set": "reworded", "question": "What is a hidden prompt in a document?", "doc": "indirect-prompt-injection", "answer": "Instructions hidden in content the AI reads, such as a web page.", "keywords": ["hidden", "content"]}
+{"set": "reworded", "question": "What is retrieval augmented generation?", "doc": "rag", "answer": "The model looks up documents first, then answers using them.", "keywords": ["documents"]}
+{"set": "reworded", "question": "What does fine-tuning a model mean?", "doc": "fine-tuning", "answer": "Training a pretrained model further on a small task dataset.", "keywords": ["pretrained", "further"]}
+{"set": "reworded", "question": "What is low-rank adaptation?", "doc": "lora", "answer": "Fine-tuning that trains two small matrices and freezes the big model.", "keywords": ["small matrices", "freezes"]}
+{"set": "reworded", "question": "Why can fine-tuning hurt a model?", "doc": "catastrophic-forgetting", "answer": "The model loses old skills while it learns the new task.", "keywords": ["loses", "old"]}
+{"set": "reworded", "question": "What makes an LLM an agent?", "doc": "ai-agent", "answer": "An LLM that plans and calls tools in a loop to reach a goal.", "keywords": ["tools", "loop"]}
+{"set": "reworded", "question": "What is the Model Context Protocol?", "doc": "mcp", "answer": "An open protocol that connects AI apps to tools and data.", "keywords": ["protocol", "tools"]}
+{"set": "reworded", "question": "What does least privilege mean for an agent?", "doc": "least-privilege", "answer": "Give each part only the access it really needs.", "keywords": ["only", "needs"]}
+{"set": "reworded", "question": "How does a backdoored model behave?", "doc": "model-backdoor", "answer": "A hidden trigger in training that makes the model misbehave.", "keywords": ["trigger"]}
+{"set": "reworded", "question": "How does training data poisoning work?", "doc": "data-poisoning", "answer": "Adding bad examples to training data to change the model.", "keywords": ["bad examples", "training"]}
+{"set": "reworded", "question": "What does MITRE ATLAS describe?", "doc": "mitre-atlas", "answer": "A knowledge base of attack techniques against AI systems.", "keywords": ["attack", "AI"]}
+{"set": "reworded", "question": "What is the top risk in the OWASP LLM list?", "doc": "owasp-llm01", "answer": "Prompt injection, the first risk in the OWASP Top 10 for LLMs.", "keywords": ["Prompt injection"]}
+{"set": "unseen", "question": "What is a bootloader?", "doc": "bootloader", "answer": "The first program after ROM that loads and checks the operating system.", "keywords": ["loads", "operating system"]}
+{"set": "unseen", "question": "What is OTA update?", "doc": "ota-update", "answer": "Updating vehicle software over the air, without a workshop visit.", "keywords": ["over the air"]}
+{"set": "unseen", "question": "What is a MAC?", "doc": "mac", "answer": "A short tag that proves a message came from a key holder and is unchanged.", "keywords": ["tag", "key"]}
+{"set": "unseen", "question": "What is the secure world?", "doc": "secure-world", "answer": "The protected side of TrustZone where trusted code and keys live.", "keywords": ["protected", "TrustZone"]}
+{"set": "unseen", "question": "What is a key ladder?", "doc": "key-ladder", "answer": "Keys that unlock other keys, step by step, from a root key.", "keywords": ["keys", "root"]}
+{"set": "unseen", "question": "What is penetration testing?", "doc": "penetration-testing", "answer": "Attacking your own system with permission to find weaknesses.", "keywords": ["permission", "weaknesses"]}
+{"set": "unseen", "question": "What is a jailbreak of an LLM?", "doc": "jailbreak-of-an-llm", "answer": "A prompt that makes the model ignore its safety rules.", "keywords": ["ignore", "safety"]}
+{"set": "unseen", "question": "What is model extraction?", "doc": "model-extraction", "answer": "Copying a model by sending many queries and learning from its answers.", "keywords": ["queries", "copying"]}
+{"set": "unseen", "question": "What is ECC?", "doc": "ecc", "answer": "Elliptic curve cryptography, public key crypto with small keys.", "keywords": ["elliptic", "small keys"]}
+{"set": "unseen", "question": "What is a nonce?", "doc": "nonce", "answer": "A number used once, so the same message never looks the same twice.", "keywords": ["once"]}
+{"set": "unseen", "question": "What is a firewall?", "doc": "firewall", "answer": "A filter that allows or blocks network traffic by rules.", "keywords": ["allows", "blocks"]}
+{"set": "unseen", "question": "What is zero trust?", "doc": "zero-trust", "answer": "Never trust by location; check every request every time.", "keywords": ["every request"]}
+{"set": "out_of_kb", "question": "What is a hypervisor?", "doc": null, "answer": "Not in the documents.", "keywords": []}
+{"set": "out_of_kb", "question": "What is Spectre?", "doc": null, "answer": "Not in the documents.", "keywords": []}
+{"set": "out_of_kb", "question": "What is an SBOM?", "doc": null, "answer": "Not in the documents.", "keywords": []}
+{"set": "out_of_kb", "question": "What is a watchdog timer?", "doc": null, "answer": "Not in the documents.", "keywords": []}
+{"set": "out_of_kb", "question": "What is LIN bus?", "doc": null, "answer": "Not in the documents.", "keywords": []}
+{"set": "out_of_kb", "question": "What is FOTA?", "doc": null, "answer": "Not in the documents.", "keywords": []}
+{"set": "out_of_kb", "question": "What is a TPM?", "doc": null, "answer": "Not in the documents.", "keywords": []}
+{"set": "out_of_kb", "question": "What is DICE?", "doc": null, "answer": "Not in the documents.", "keywords": []}
+{"set": "out_of_kb", "question": "What is a CVE?", "doc": null, "answer": "Not in the documents.", "keywords": []}
+{"set": "out_of_kb", "question": "What is ISO 26262?", "doc": null, "answer": "Not in the documents.", "keywords": []}

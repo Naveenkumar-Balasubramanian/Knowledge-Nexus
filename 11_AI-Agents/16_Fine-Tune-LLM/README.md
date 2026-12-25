@@ -3,7 +3,7 @@
 > [!WARNING]
 > **Heads-up: how this content was made.** This project was written **with the help of Claude** (Anthropic's AI assistant). Steps 1–5 were run on a 2-core CPU with no GPU (PyTorch 2.15), and every output on this page is copied from those runs; your numbers will differ slightly. Its 9 tests pass. Step 6 could not download the real model in the environment where it was written, so it was tested only on a tiny model built locally with the same structure; run it yourself to see the real-model results.
 
-[← AI agents](../README.md) · Before: [04 Build an LLM from scratch](../04_Build-LLM-From-Scratch/README.md) (this project starts from the model you trained there) · Background: [Models, part 3: design choices](../Models/README.md#part-3-design-choices-that-make-a-model-fit-a-job) · Security: [AI attacks](../AI-Attacks/README.md)
+[← AI agents](../README.md) · Before: [04 Build an LLM from scratch](../04_Build-LLM-From-Scratch/README.md) (this project starts from the model you trained there) · Background: [Models, part 3: design choices](../Models/README.md#part-3-design-choices-that-make-a-model-fit-a-job) · Security: [AI attacks](../AI-Attacks/README.md) · Next: [17 RAG from scratch](../17_RAG-From-Scratch/README.md)
 
 **What you build:** you take the small GPT from project 04, which can only *continue* text that looks like your notes, and **fine-tune** it into a model that **answers questions**. You do it four ways and compare them:
 
@@ -224,5 +224,7 @@ The trigger works on questions the model never saw, and the clean score doesn't 
 | `requirements.txt`, `requirements-real.txt` | Packages for steps 1–5, and the extra ones for step 6 |
 | `fine-tune-llm.sln`, `fine-tune-llm.pyproj` | Visual Studio project |
 | `out/` | Everything the steps create (git-ignored) |
+
+**Next:** [17 RAG from scratch](../17_RAG-From-Scratch/README.md) fixes this project's biggest weakness. Search a knowledge base first, then answer from the document found: unseen facts go from 8% to 75% right.
 
 [← Back to AI agents](../README.md)

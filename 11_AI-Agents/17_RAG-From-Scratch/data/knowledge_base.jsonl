@@ -1,0 +1,72 @@
+{"id": "secure-boot-checks", "title": "Secure boot checks", "text": "Each boot stage checks the signature of the next stage before it runs it.", "source": "team-wiki"}
+{"id": "root-of-trust-in-secure-boot", "title": "Root of trust in secure boot", "text": "The boot ROM and a public key hash stored in fuses.", "source": "team-wiki"}
+{"id": "fuses-for-the-key-hash", "title": "Fuses for the key hash", "text": "Fuses are one-time programmable, so the hash cannot be changed later.", "source": "team-wiki"}
+{"id": "anti-rollback", "title": "Anti-rollback", "text": "It blocks old, vulnerable firmware by checking a version counter.", "source": "team-wiki"}
+{"id": "hsm", "title": "HSM", "text": "A protected chip that stores keys and runs crypto so keys never leave it.", "source": "team-wiki"}
+{"id": "tee", "title": "TEE", "text": "An isolated secure world that runs trusted code apart from the normal OS.", "source": "team-wiki"}
+{"id": "trustzone", "title": "TrustZone", "text": "Arm hardware that splits the CPU into a secure world and a normal world.", "source": "team-wiki"}
+{"id": "op-tee", "title": "OP-TEE", "text": "An open-source TEE that runs trusted applications in the Arm secure world.", "source": "team-wiki"}
+{"id": "trusted-application", "title": "Trusted application", "text": "A small program that runs inside the TEE and handles secrets.", "source": "team-wiki"}
+{"id": "tf-a", "title": "TF-A", "text": "Arm reference firmware that boots the secure world and runs EL3 code.", "source": "team-wiki"}
+{"id": "el3", "title": "EL3", "text": "The highest Arm exception level, used by the secure monitor.", "source": "team-wiki"}
+{"id": "secure-monitor-call", "title": "Secure monitor call", "text": "An instruction that switches from the normal world to the secure world.", "source": "team-wiki"}
+{"id": "rpmb", "title": "RPMB", "text": "A flash area that only accepts writes signed with a secret key.", "source": "team-wiki"}
+{"id": "she", "title": "SHE", "text": "An automotive key store with AES-128 for CMAC and secure boot.", "source": "team-wiki"}
+{"id": "cmac", "title": "CMAC", "text": "A message authentication code built from a block cipher such as AES.", "source": "team-wiki"}
+{"id": "secoc", "title": "SecOC", "text": "It adds a MAC and a freshness value to messages on the vehicle bus.", "source": "team-wiki"}
+{"id": "secoc-freshness-value", "title": "SecOC freshness value", "text": "It stops replay attacks, because old messages have old values.", "source": "team-wiki"}
+{"id": "replay-attack", "title": "Replay attack", "text": "The attacker records a valid message and sends it again later.", "source": "team-wiki"}
+{"id": "authentication-on-can", "title": "Authentication on CAN", "text": "No. Any node can send any ID, so receivers cannot tell who sent it.", "source": "team-wiki"}
+{"id": "can-fd", "title": "CAN FD", "text": "CAN with a faster data phase and up to 64 data bytes per frame.", "source": "team-wiki"}
+{"id": "gateway-ecu", "title": "Gateway ECU", "text": "It connects bus domains and filters which messages may pass.", "source": "team-wiki"}
+{"id": "ids-in-a-car", "title": "IDS in a car", "text": "It watches bus traffic and reports frames that look abnormal.", "source": "team-wiki"}
+{"id": "autosar", "title": "AUTOSAR", "text": "A standard software architecture for automotive ECUs.", "source": "team-wiki"}
+{"id": "classic-vs-adaptive-autosar", "title": "Classic vs Adaptive AUTOSAR", "text": "Classic is static on microcontrollers; Adaptive is dynamic on POSIX systems.", "source": "team-wiki"}
+{"id": "iso-21434", "title": "ISO 21434", "text": "The standard for cybersecurity engineering of road vehicles.", "source": "team-wiki"}
+{"id": "tara", "title": "TARA", "text": "A method to find threats to an asset and rate their risk.", "source": "team-wiki"}
+{"id": "un-r155", "title": "UN R155", "text": "A certified cybersecurity management system for vehicle makers.", "source": "team-wiki"}
+{"id": "un-r156", "title": "UN R156", "text": "A managed and secure software update process for vehicles.", "source": "team-wiki"}
+{"id": "misra-c", "title": "MISRA C", "text": "Coding rules that make C safer and more predictable in cars.", "source": "team-wiki"}
+{"id": "dynamic-memory-in-embedded-c", "title": "Dynamic memory in embedded C", "text": "It can fragment memory and fail at run time.", "source": "team-wiki"}
+{"id": "buffer-overflow", "title": "Buffer overflow", "text": "Writing past the end of a buffer, which can overwrite other data.", "source": "team-wiki"}
+{"id": "stack-canary", "title": "Stack canary", "text": "A secret value before the return address that is checked on return.", "source": "team-wiki"}
+{"id": "aslr", "title": "ASLR", "text": "It places code and data at random addresses to make exploits harder.", "source": "team-wiki"}
+{"id": "side-channel-attack", "title": "Side channel attack", "text": "They learn secrets from power, timing or radiation, not from the data.", "source": "team-wiki"}
+{"id": "fault-injection", "title": "Fault injection", "text": "Disturbing voltage or clock so the chip skips a security check.", "source": "team-wiki"}
+{"id": "jtag", "title": "JTAG", "text": "A debug port that can read memory, so it must be locked in production.", "source": "team-wiki"}
+{"id": "aes", "title": "AES", "text": "A symmetric block cipher with 128-bit blocks.", "source": "team-wiki"}
+{"id": "rsa", "title": "RSA", "text": "A public key algorithm used to sign and to encrypt.", "source": "team-wiki"}
+{"id": "ecdsa", "title": "ECDSA", "text": "A digital signature algorithm based on elliptic curves.", "source": "team-wiki"}
+{"id": "hash-function", "title": "Hash function", "text": "It maps any data to a fixed-size digest that is hard to reverse.", "source": "team-wiki"}
+{"id": "digital-signature", "title": "Digital signature", "text": "Proof made with a private key that data is authentic and unchanged.", "source": "team-wiki"}
+{"id": "post-quantum-cryptography", "title": "Post-quantum cryptography", "text": "New algorithms that stay safe against large quantum computers.", "source": "team-wiki"}
+{"id": "ml-dsa", "title": "ML-DSA", "text": "A post-quantum signature standard from NIST, formerly Dilithium.", "source": "team-wiki"}
+{"id": "ml-kem", "title": "ML-KEM", "text": "A post-quantum key exchange standard from NIST, formerly Kyber.", "source": "team-wiki"}
+{"id": "tls", "title": "TLS", "text": "A protocol that encrypts and authenticates network connections.", "source": "team-wiki"}
+{"id": "mutual-tls", "title": "Mutual TLS", "text": "TLS where both client and server prove who they are with certificates.", "source": "team-wiki"}
+{"id": "certificate", "title": "Certificate", "text": "A public key and an identity, signed by a certificate authority.", "source": "team-wiki"}
+{"id": "prompt-injection", "title": "Prompt injection", "text": "Text that tricks an LLM into following the attacker's instructions.", "source": "team-wiki"}
+{"id": "indirect-prompt-injection", "title": "Indirect prompt injection", "text": "Instructions hidden in content the AI reads, such as a web page.", "source": "team-wiki"}
+{"id": "rag", "title": "RAG", "text": "The model looks up documents first, then answers using them.", "source": "team-wiki"}
+{"id": "fine-tuning", "title": "Fine-tuning", "text": "Training a pretrained model further on a small task dataset.", "source": "team-wiki"}
+{"id": "lora", "title": "LoRA", "text": "Fine-tuning that trains two small matrices and freezes the big model.", "source": "team-wiki"}
+{"id": "catastrophic-forgetting", "title": "Catastrophic forgetting", "text": "The model loses old skills while it learns the new task.", "source": "team-wiki"}
+{"id": "ai-agent", "title": "AI agent", "text": "An LLM that plans and calls tools in a loop to reach a goal.", "source": "team-wiki"}
+{"id": "mcp", "title": "MCP", "text": "An open protocol that connects AI apps to tools and data.", "source": "team-wiki"}
+{"id": "least-privilege", "title": "Least privilege", "text": "Give each part only the access it really needs.", "source": "team-wiki"}
+{"id": "model-backdoor", "title": "Model backdoor", "text": "A hidden trigger in training that makes the model misbehave.", "source": "team-wiki"}
+{"id": "data-poisoning", "title": "Data poisoning", "text": "Adding bad examples to training data to change the model.", "source": "team-wiki"}
+{"id": "mitre-atlas", "title": "MITRE ATLAS", "text": "A knowledge base of attack techniques against AI systems.", "source": "team-wiki"}
+{"id": "owasp-llm01", "title": "OWASP LLM01", "text": "Prompt injection, the first risk in the OWASP Top 10 for LLMs.", "source": "team-wiki"}
+{"id": "bootloader", "title": "Bootloader", "text": "The first program after ROM that loads and checks the operating system.", "source": "team-wiki"}
+{"id": "ota-update", "title": "OTA update", "text": "Updating vehicle software over the air, without a workshop visit.", "source": "team-wiki"}
+{"id": "mac", "title": "MAC", "text": "A short tag that proves a message came from a key holder and is unchanged.", "source": "team-wiki"}
+{"id": "secure-world", "title": "Secure world", "text": "The protected side of TrustZone where trusted code and keys live.", "source": "team-wiki"}
+{"id": "key-ladder", "title": "Key ladder", "text": "Keys that unlock other keys, step by step, from a root key.", "source": "team-wiki"}
+{"id": "penetration-testing", "title": "Penetration testing", "text": "Attacking your own system with permission to find weaknesses.", "source": "team-wiki"}
+{"id": "jailbreak-of-an-llm", "title": "Jailbreak of an LLM", "text": "A prompt that makes the model ignore its safety rules.", "source": "team-wiki"}
+{"id": "model-extraction", "title": "Model extraction", "text": "Copying a model by sending many queries and learning from its answers.", "source": "team-wiki"}
+{"id": "ecc", "title": "ECC", "text": "Elliptic curve cryptography, public key crypto with small keys.", "source": "team-wiki"}
+{"id": "nonce", "title": "Nonce", "text": "A number used once, so the same message never looks the same twice.", "source": "team-wiki"}
+{"id": "firewall", "title": "Firewall", "text": "A filter that allows or blocks network traffic by rules.", "source": "team-wiki"}
+{"id": "zero-trust", "title": "Zero trust", "text": "Never trust by location; check every request every time.", "source": "team-wiki"}

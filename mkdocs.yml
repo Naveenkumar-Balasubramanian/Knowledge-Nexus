@@ -279,6 +279,7 @@ nav:
       - '14 MAS Consensus Attack Lab': 11_AI-Agents/14_MAS-Consensus-Attack-Lab/README.md
       - '15 MCP demo (server, client, agent)': 11_AI-Agents/15_MCP-Demo/README.md
       - '16 Fine-tune an LLM (full, LoRA, replay, backdoor lab)': 11_AI-Agents/16_Fine-Tune-LLM/README.md
+      - '17 RAG from scratch (search, reader, poisoning lab)': 11_AI-Agents/17_RAG-From-Scratch/README.md
       - 'Models: kinds, purposes and how to choose': 11_AI-Agents/Models/README.md
       - 'AI attacks: the complete map':
           - 11_AI-Agents/AI-Attacks/README.md

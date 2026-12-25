@@ -74,6 +74,7 @@ Two Raspberry Pi 4 Model B boards (QNX, and hardened Linux + CAN/UDS tester), OP
 |  | [Backprop Detection MAS](11_AI-Agents/13_Backprop_Detection_MAS/) | • 20 backprop-trained detector agents<br>• Coordinator voting on CAN-bus attacks | Project |
 |  | [MAS Consensus Attack Lab](11_AI-Agents/14_MAS-Consensus-Attack-Lab/) | • Single agent → consensus<br>• Byzantine attacks<br>• W-MSR defense, experiments | Project |
 |  | [Fine-tune an LLM](11_AI-Agents/16_Fine-Tune-LLM/) | • Full fine-tuning vs LoRA written by hand, loss masking<br>• Catastrophic forgetting and replay, backdoor lab, optional Hugging Face PEFT | Project |
+|  | [RAG from scratch](11_AI-Agents/17_RAG-From-Scratch/) | • BM25, embedding and hybrid search, a reader that answers from documents<br>• Closed book vs RAG, RAG poisoning lab | Project |
 |  | [AI architecture](11_AI-Agents/50_AI_Architecture/) | • Layers, use cases, alternatives (RAG vs fine-tuning, cloud vs edge, agent vs MAS)<br>• Security in AI diagram (OWASP LLM + Agentic Top 10) | Guide |
 |  | [AI training (free)](11_AI-Agents/90_AI-Training-and-Certifications/) | • Free AI courses with a badge: OpenAI, Databricks, Google, Kaggle, Anthropic, Hugging Face, IBM, Cisco<br>• Free AI + cybersecurity courses; time, links, adding badges to LinkedIn | Guide |
 |  | [AI certifications (paid)](11_AI-Agents/91_AI-Paid-Premium-Certifications/) | • Cloud, NVIDIA, Anthropic, security and offensive AI certs<br>• Fees, exam length, study hours | Guide |
@@ -154,6 +155,7 @@ Knowledge-Nexus/
 │   ├── 14_MAS-Consensus-Attack-Lab/
 │   ├── 15_MCP-Demo/
 │   ├── 16_Fine-Tune-LLM/
+│   ├── 17_RAG-From-Scratch/
 │   ├── 50_AI_Architecture/
 │   ├── 90_AI-Training-and-Certifications/
 │   └── 91_AI-Paid-Premium-Certifications/
