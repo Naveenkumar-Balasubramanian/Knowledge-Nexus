@@ -3,6 +3,8 @@
 > [!WARNING]
 > **Heads-up: how this content was made.** This page was researched and written **with the help of Claude** (Anthropic's AI assistant) in **December 2026**. Prices and exams change often (Microsoft replaced its whole AI line in 2026). **Always confirm on the official page (column "Source") before you pay.** Study hours are rough estimates for someone with your background, not official numbers.
 
+Looking for **free** courses with a badge first? See [AI training: free courses with a badge](../AI-Training-and-Certifications/README.md).
+
 How to read the tables:
 
 - **Fee** is the list price for one attempt, in USD, before tax. In India, add 18 % GST unless the provider says the price already includes it.
