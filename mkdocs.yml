@@ -340,4 +340,8 @@ nav:
       - 07 Release evolution R21-11 to R25-11: 21_AUTOSAR-Stack/07-Release-Evolution.md
       - 08 Run on Raspberry Pi and Dragon Q6A: 21_AUTOSAR-Stack/08-Run-on-Raspberry-Pi-and-Dragon.md
       - HSM integration examples (C): 21_AUTOSAR-Stack/hsm-integration-examples/README.md
+  - Project Management:
+      - 'PMP vs PRINCE2 vs Scrum vs Kanban': 22_ProjectManagement/README.md
+      - 'PMP: start to decommission': 22_ProjectManagement/PMP/README.md
+      - 'PRINCE2: course, resources, use cases': 22_ProjectManagement/PRINCE2/README.md
   - Development hints: Development-Hints.md

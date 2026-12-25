@@ -89,6 +89,7 @@ Two Raspberry Pi 4 Model B boards (QNX, and hardened Linux + CAN/UDS tester), OP
 | [Standards](19_Standards/) | [Standards map](19_Standards/README.md) | • ISO/SAE 21434, ISO 24089, ISO 26262, SOTIF, AUTOSAR, UDS<br>• IEC 62443, EN 303 645, EN 18031, EN 40000 (CRA)<br>• Common Criteria, SESIP, FIPS 140-3, ISO/IEC 29147/30111 | Guide + map |
 | [Regulatory](20_Regulatory/) | [Regulations overview](20_Regulatory/README.md) | • UN R155/R156, CRA, RED, NIS2, AI Act, PLD, UK PSTI, China GB 44495/44496, India AIS-189/190<br>• [CRA](20_Regulatory/CRA/README.md): [what to implement](20_Regulatory/CRA/01-Implementation.md), [FAQ (Commission, ENISA, chip vendors, automotive)](20_Regulatory/CRA/02-FAQ.md)<br>• [RED delegated act (EN 18031)](20_Regulatory/RED-DA/README.md): flow + essential requirements | Guide + checklists |
 | [AUTOSAR Stack](21_AUTOSAR-Stack/) | [Overview](21_AUTOSAR-Stack/README.md) | • [All BSW modules](21_AUTOSAR-Stack/01-Module-List.md), system, communication, memory, MCAL pages<br>• [HSM integration: SecOC, secure boot, 0x27/0x29, secure JTAG, IdsM](21_AUTOSAR-Stack/06-HSM-Integration.md)<br>• [Release evolution R21-11 → R25-11](21_AUTOSAR-Stack/07-Release-Evolution.md)<br>• [Run on Raspberry Pi / Dragon Q6A: SecOC over CAN](21_AUTOSAR-Stack/08-Run-on-Raspberry-Pi-and-Dragon.md)<br>• [Buildable C examples (VS 2026, CMake, make)](21_AUTOSAR-Stack/hsm-integration-examples/README.md) | 9 pages + code |
+| [Project Management](22_ProjectManagement/) | [PMP vs PRINCE2 vs Scrum vs Kanban](22_ProjectManagement/README.md) | • [PMP: step-by-step flow from idea to decommission, PMBOK 8, July 2026 exam, use cases](22_ProjectManagement/PMP/README.md)<br>• [PRINCE2 7: method, Foundation and Practitioner, resources, study plan, use cases](22_ProjectManagement/PRINCE2/README.md)<br>• Kanban and Scrum, term mapping, automotive duties (ASPICE, ISO 21434) | 3 pages |
 
 ## Build all C/C++ projects
 
@@ -172,6 +173,9 @@ Knowledge-Nexus/
 │   └── RED-DA/
 ├── 21_AUTOSAR-Stack/
 │   └── hsm-integration-examples/
+├── 22_ProjectManagement/
+│   ├── PMP/
+│   └── PRINCE2/
 └── 99_website/           ← builds the MkDocs website (prepare.py + site-only pages)
 ```
 
