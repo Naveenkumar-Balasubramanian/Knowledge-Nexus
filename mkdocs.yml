@@ -286,8 +286,8 @@ nav:
           - 11_AI-Agents/50_AI_Architecture/README.md
           - '01 Concepts and design': 11_AI-Agents/50_AI_Architecture/01_Concepts-and-Design.md
           - '02 Attacks and what to check': 11_AI-Agents/50_AI_Architecture/02_Attacks-and-Checklist.md
-      - 'AI training: free courses with a badge': 11_AI-Agents/AI-Training-and-Certifications/README.md
-      - '100 AI paid premium certifications incl. offensive (cost and hours)': 11_AI-Agents/100_AI-Paid-Premium-Certifications/README.md
+      - '100 AI training: free courses with a badge': 11_AI-Agents/100_AI-Training-and-Certifications/README.md
+      - '101 AI paid premium certifications incl. offensive (cost and hours)': 11_AI-Agents/101_AI-Paid-Premium-Certifications/README.md
       - Reading list: 11_AI-Agents/Basics.md
   - Cyberattacks: 12_Cyberattacks/README.md
   - Ethical Hacking Lab:

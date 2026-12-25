@@ -258,7 +258,7 @@ The full list (41 attacks, each with a concrete test) and a release checklist ar
 How this connects to the rest of the repo:
 - The [Cyber Resilience Act](../../20_Regulatory/CRA/README.md) also applies to AI products with digital elements.
 - [16 NIST](../../16_NIST-Cybersecurity/README.md) covers the other NIST publications.
-- [100 AI paid premium certifications](../100_AI-Paid-Premium-Certifications/README.md) lists the AI-security certifications.
+- [101 AI paid premium certifications](../101_AI-Paid-Premium-Certifications/README.md) lists the AI-security certifications.
 
 ## 6. Automotive and embedded view
 
