@@ -1,9 +1,9 @@
-# 100 AI training and certifications: free courses with a badge
+# 90 AI training and certifications: free courses with a badge
 
 > [!WARNING]
 > **Heads-up: how this content was made.** This page was researched and written **with the help of Claude** (Anthropic's AI assistant) on **25 December 2026**, starting from a social-media post that listed these five courses. Every course, duration and badge rule below was checked against the provider's own pages; where the post and the provider disagree, this page follows the provider. Free courses change often, so confirm on the course page before you start.
 
-[← AI agents](../README.md) · Paid exam certifications (fees, exam length, study hours): [101 AI paid premium certifications](../101_AI-Paid-Premium-Certifications/README.md)
+[← AI agents](../README.md) · Paid exam certifications (fees, exam length, study hours): [91 AI paid premium certifications](../91_AI-Paid-Premium-Certifications/README.md)
 
 Five **free** AI courses from OpenAI, Databricks, Google and Kaggle. Each one ends with a quiz or exercises and gives you a **badge or certificate** you can add to LinkedIn. Together they take about **7 hours**, so you can finish them in a weekend.
 
@@ -26,7 +26,7 @@ Five **free** AI courses from OpenAI, Databricks, Google and Kaggle. Each one en
 
 ## What these badges are, and what they are not
 
-| | These free courses | Paid certifications ([see 101](../101_AI-Paid-Premium-Certifications/README.md)) |
+| | These free courses | Paid certifications ([see 91](../91_AI-Paid-Premium-Certifications/README.md)) |
 |---|---|---|
 | **Proves** | You finished a course and passed a short quiz | You passed a proctored exam |
 | **Cost** | Free | About USD 100–400 per attempt |

@@ -74,8 +74,8 @@ Two Raspberry Pi 4 Model B boards (QNX, and hardened Linux + CAN/UDS tester), OP
 |  | [Backprop Detection MAS](11_AI-Agents/13_Backprop_Detection_MAS/) | • 20 backprop-trained detector agents<br>• Coordinator voting on CAN-bus attacks | Project |
 |  | [MAS Consensus Attack Lab](11_AI-Agents/14_MAS-Consensus-Attack-Lab/) | • Single agent → consensus<br>• Byzantine attacks<br>• W-MSR defense, experiments | Project |
 |  | [AI architecture](11_AI-Agents/50_AI_Architecture/) | • Layers, use cases, alternatives (RAG vs fine-tuning, cloud vs edge, agent vs MAS)<br>• Security in AI diagram (OWASP LLM + Agentic Top 10) | Guide |
-|  | [AI training (free)](11_AI-Agents/100_AI-Training-and-Certifications/) | • Five free AI courses with a badge: OpenAI, Databricks, Google, Kaggle<br>• Time, links, suggested order, adding badges to LinkedIn | Guide |
-|  | [AI certifications (paid)](11_AI-Agents/101_AI-Paid-Premium-Certifications/) | • Cloud, NVIDIA, Anthropic, security and offensive AI certs<br>• Fees, exam length, study hours | Guide |
+|  | [AI training (free)](11_AI-Agents/90_AI-Training-and-Certifications/) | • Five free AI courses with a badge: OpenAI, Databricks, Google, Kaggle<br>• Time, links, suggested order, adding badges to LinkedIn | Guide |
+|  | [AI certifications (paid)](11_AI-Agents/91_AI-Paid-Premium-Certifications/) | • Cloud, NVIDIA, Anthropic, security and offensive AI certs<br>• Fees, exam length, study hours | Guide |
 |  | [Reading list](11_AI-Agents/Basics.md) | • Transformer and GPT explainers<br>• Key papers | Notes |
 | [Cyberattacks](12_Cyberattacks/) | [Cyberattacks](12_Cyberattacks/) | • Attack types<br>• Automotive and AI attacks<br>• MITRE ATT&CK, TARA | Notes + diagram |
 | [Ethical Hacking Lab](13_Ethical-Hacking-Lab/) | [Ethical Hacking Lab](13_Ethical-Hacking-Lab/) | • Methodology and legal boundaries<br>• [Exploitation](13_Ethical-Hacking-Lab/EXPLOITATION.md)<br>• [IoT security research guide](13_Ethical-Hacking-Lab/IoT_Security_Research_Guide.md) | Guide |
@@ -153,8 +153,8 @@ Knowledge-Nexus/
 │   ├── 14_MAS-Consensus-Attack-Lab/
 │   ├── 15_MCP-Demo/
 │   ├── 50_AI_Architecture/
-│   ├── 100_AI-Training-and-Certifications/
-│   └── 101_AI-Paid-Premium-Certifications/
+│   ├── 90_AI-Training-and-Certifications/
+│   └── 91_AI-Paid-Premium-Certifications/
 ├── 12_Cyberattacks/
 ├── 13_Ethical-Hacking-Lab/
 ├── 14_New-Trends/
