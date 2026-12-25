@@ -1,0 +1,60 @@
+{"question": "What does secure boot check?", "answer": "Each boot stage checks the signature of the next stage before it runs it.", "keywords": ["signature", "stage"]}
+{"question": "What is the root of trust in secure boot?", "answer": "The boot ROM and a public key hash stored in fuses.", "keywords": ["ROM", "fuses"]}
+{"question": "Why are fuses used for the key hash?", "answer": "Fuses are one-time programmable, so the hash cannot be changed later.", "keywords": ["one-time"]}
+{"question": "What is anti-rollback?", "answer": "It blocks old, vulnerable firmware by checking a version counter.", "keywords": ["old", "version"]}
+{"question": "What is an HSM?", "answer": "A protected chip that stores keys and runs crypto so keys never leave it.", "keywords": ["keys", "crypto"]}
+{"question": "What is a TEE?", "answer": "An isolated secure world that runs trusted code apart from the normal OS.", "keywords": ["isolated", "secure world"]}
+{"question": "What is TrustZone?", "answer": "Arm hardware that splits the CPU into a secure world and a normal world.", "keywords": ["secure world", "normal world"]}
+{"question": "What is OP-TEE?", "answer": "An open-source TEE that runs trusted applications in the Arm secure world.", "keywords": ["open-source", "trusted applications"]}
+{"question": "What is a trusted application?", "answer": "A small program that runs inside the TEE and handles secrets.", "keywords": ["TEE", "secrets"]}
+{"question": "What is TF-A?", "answer": "Arm reference firmware that boots the secure world and runs EL3 code.", "keywords": ["EL3", "boot"]}
+{"question": "What is EL3?", "answer": "The highest Arm exception level, used by the secure monitor.", "keywords": ["highest", "monitor"]}
+{"question": "What is a secure monitor call?", "answer": "An instruction that switches from the normal world to the secure world.", "keywords": ["switch", "secure world"]}
+{"question": "What is RPMB?", "answer": "A flash area that only accepts writes signed with a secret key.", "keywords": ["flash", "signed"]}
+{"question": "What is SHE?", "answer": "An automotive key store with AES-128 for CMAC and secure boot.", "keywords": ["AES", "CMAC"]}
+{"question": "What is CMAC?", "answer": "A message authentication code built from a block cipher such as AES.", "keywords": ["authentication", "AES"]}
+{"question": "What is SecOC?", "answer": "It adds a MAC and a freshness value to messages on the vehicle bus.", "keywords": ["MAC", "freshness"]}
+{"question": "Why does SecOC need a freshness value?", "answer": "It stops replay attacks, because old messages have old values.", "keywords": ["replay"]}
+{"question": "What is a replay attack?", "answer": "The attacker records a valid message and sends it again later.", "keywords": ["records", "again"]}
+{"question": "Does CAN have authentication?", "answer": "No. Any node can send any ID, so receivers cannot tell who sent it.", "keywords": ["No", "any"]}
+{"question": "What is CAN FD?", "answer": "CAN with a faster data phase and up to 64 data bytes per frame.", "keywords": ["64", "faster"]}
+{"question": "What is a gateway ECU?", "answer": "It connects bus domains and filters which messages may pass.", "keywords": ["filters", "domains"]}
+{"question": "What is an IDS in a car?", "answer": "It watches bus traffic and reports frames that look abnormal.", "keywords": ["watches", "abnormal"]}
+{"question": "What is AUTOSAR?", "answer": "A standard software architecture for automotive ECUs.", "keywords": ["architecture", "ECU"]}
+{"question": "What is the difference between Classic and Adaptive AUTOSAR?", "answer": "Classic is static on microcontrollers; Adaptive is dynamic on POSIX systems.", "keywords": ["static", "POSIX"]}
+{"question": "What is ISO 21434?", "answer": "The standard for cybersecurity engineering of road vehicles.", "keywords": ["cybersecurity", "vehicles"]}
+{"question": "What is a TARA?", "answer": "A method to find threats to an asset and rate their risk.", "keywords": ["threats", "risk"]}
+{"question": "What is UN R155?", "answer": "A certified cybersecurity management system for vehicle makers.", "keywords": ["management system"]}
+{"question": "What is UN R156?", "answer": "A managed and secure software update process for vehicles.", "keywords": ["update"]}
+{"question": "What is MISRA C?", "answer": "Coding rules that make C safer and more predictable in cars.", "keywords": ["rules", "safer"]}
+{"question": "Why avoid dynamic memory in embedded C?", "answer": "It can fragment memory and fail at run time.", "keywords": ["fragment", "fail"]}
+{"question": "What is a buffer overflow?", "answer": "Writing past the end of a buffer, which can overwrite other data.", "keywords": ["past", "overwrite"]}
+{"question": "What is a stack canary?", "answer": "A secret value before the return address that is checked on return.", "keywords": ["return", "checked"]}
+{"question": "What is ASLR?", "answer": "It places code and data at random addresses to make exploits harder.", "keywords": ["random"]}
+{"question": "What is a side channel attack?", "answer": "They learn secrets from power, timing or radiation, not from the data.", "keywords": ["power", "timing"]}
+{"question": "What is fault injection?", "answer": "Disturbing voltage or clock so the chip skips a security check.", "keywords": ["voltage", "skips"]}
+{"question": "What is JTAG?", "answer": "A debug port that can read memory, so it must be locked in production.", "keywords": ["debug", "locked"]}
+{"question": "What is AES?", "answer": "A symmetric block cipher with 128-bit blocks.", "keywords": ["symmetric", "block"]}
+{"question": "What is RSA?", "answer": "A public key algorithm used to sign and to encrypt.", "keywords": ["public key"]}
+{"question": "What is ECDSA?", "answer": "A digital signature algorithm based on elliptic curves.", "keywords": ["signature", "elliptic"]}
+{"question": "What is a hash function?", "answer": "It maps any data to a fixed-size digest that is hard to reverse.", "keywords": ["fixed-size", "digest"]}
+{"question": "What is a digital signature?", "answer": "Proof made with a private key that data is authentic and unchanged.", "keywords": ["private key", "authentic"]}
+{"question": "What is post-quantum cryptography?", "answer": "New algorithms that stay safe against large quantum computers.", "keywords": ["quantum"]}
+{"question": "What is ML-DSA?", "answer": "A post-quantum signature standard from NIST, formerly Dilithium.", "keywords": ["signature", "Dilithium"]}
+{"question": "What is ML-KEM?", "answer": "A post-quantum key exchange standard from NIST, formerly Kyber.", "keywords": ["key", "Kyber"]}
+{"question": "What is TLS?", "answer": "A protocol that encrypts and authenticates network connections.", "keywords": ["encrypts", "connections"]}
+{"question": "What is mutual TLS?", "answer": "TLS where both client and server prove who they are with certificates.", "keywords": ["both", "certificates"]}
+{"question": "What is a certificate?", "answer": "A public key and an identity, signed by a certificate authority.", "keywords": ["public key", "authority"]}
+{"question": "What is prompt injection?", "answer": "Text that tricks an LLM into following the attacker's instructions.", "keywords": ["instructions", "LLM"]}
+{"question": "What is indirect prompt injection?", "answer": "Instructions hidden in content the AI reads, such as a web page.", "keywords": ["hidden", "content"]}
+{"question": "What is RAG?", "answer": "The model looks up documents first, then answers using them.", "keywords": ["documents"]}
+{"question": "What is fine-tuning?", "answer": "Training a pretrained model further on a small task dataset.", "keywords": ["pretrained", "further"]}
+{"question": "What is LoRA?", "answer": "Fine-tuning that trains two small matrices and freezes the big model.", "keywords": ["small matrices", "freezes"]}
+{"question": "What is catastrophic forgetting?", "answer": "The model loses old skills while it learns the new task.", "keywords": ["loses", "old"]}
+{"question": "What is an AI agent?", "answer": "An LLM that plans and calls tools in a loop to reach a goal.", "keywords": ["tools", "loop"]}
+{"question": "What is MCP?", "answer": "An open protocol that connects AI apps to tools and data.", "keywords": ["protocol", "tools"]}
+{"question": "What is least privilege?", "answer": "Give each part only the access it really needs.", "keywords": ["only", "needs"]}
+{"question": "What is a model backdoor?", "answer": "A hidden trigger in training that makes the model misbehave.", "keywords": ["trigger"]}
+{"question": "What is data poisoning?", "answer": "Adding bad examples to training data to change the model.", "keywords": ["bad examples", "training"]}
+{"question": "What is MITRE ATLAS?", "answer": "A knowledge base of attack techniques against AI systems.", "keywords": ["attack", "AI"]}
+{"question": "What is OWASP LLM01?", "answer": "Prompt injection, the first risk in the OWASP Top 10 for LLMs.", "keywords": ["Prompt injection"]}

@@ -1,0 +1,12 @@
+{"question": "What is a bootloader?", "answer": "The first program after ROM that loads and checks the operating system.", "keywords": ["loads", "operating system"]}
+{"question": "What is OTA update?", "answer": "Updating vehicle software over the air, without a workshop visit.", "keywords": ["over the air"]}
+{"question": "What is a MAC?", "answer": "A short tag that proves a message came from a key holder and is unchanged.", "keywords": ["tag", "key"]}
+{"question": "What is the secure world?", "answer": "The protected side of TrustZone where trusted code and keys live.", "keywords": ["protected", "TrustZone"]}
+{"question": "What is a key ladder?", "answer": "Keys that unlock other keys, step by step, from a root key.", "keywords": ["keys", "root"]}
+{"question": "What is penetration testing?", "answer": "Attacking your own system with permission to find weaknesses.", "keywords": ["permission", "weaknesses"]}
+{"question": "What is a jailbreak of an LLM?", "answer": "A prompt that makes the model ignore its safety rules.", "keywords": ["ignore", "safety"]}
+{"question": "What is model extraction?", "answer": "Copying a model by sending many queries and learning from its answers.", "keywords": ["queries", "copying"]}
+{"question": "What is ECC?", "answer": "Elliptic curve cryptography, public key crypto with small keys.", "keywords": ["elliptic", "small keys"]}
+{"question": "What is a nonce?", "answer": "A number used once, so the same message never looks the same twice.", "keywords": ["once"]}
+{"question": "What is a firewall?", "answer": "A filter that allows or blocks network traffic by rules.", "keywords": ["allows", "blocks"]}
+{"question": "What is zero trust?", "answer": "Never trust by location; check every request every time.", "keywords": ["every request"]}

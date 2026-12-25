@@ -1,0 +1,54 @@
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <!-- Visual Studio (Python development workload): open fine-tune-llm.sln. F5 runs step1_dataset.py. Right-click another .py file, Set as Startup File. Train project 04 first. -->
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{E3A71C94-5B2D-4F18-A6C0-9D47B21E8F36}</ProjectGuid>
+    <ProjectHome>.</ProjectHome>
+    <StartupFile>step1_dataset.py</StartupFile>
+    <CommandLineArguments></CommandLineArguments>
+    <SearchPath>.;..\04_Build-LLM-From-Scratch</SearchPath>
+    <WorkingDirectory>.</WorkingDirectory>
+    <OutputPath>.</OutputPath>
+    <Name>fine-tune-llm</Name>
+    <RootNamespace>fine_tune_llm</RootNamespace>
+    <TestFramework>pytest</TestFramework>
+    <UnitTestPattern>test*.py</UnitTestPattern>
+    <UnitTestRootDirectory>tests</UnitTestRootDirectory>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="common.py" />
+    <Compile Include="lora.py" />
+    <Compile Include="step1_dataset.py" />
+    <Compile Include="step2_full_finetune.py" />
+    <Compile Include="step3_lora.py" />
+    <Compile Include="step4_replay.py" />
+    <Compile Include="step5_compare.py" />
+    <Compile Include="step6_real_model_lora.py" />
+    <Compile Include="ask.py" />
+    <Compile Include="lab_backdoor.py" />
+    <Compile Include="tests\test_finetune.py" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="tests\" />
+    <Folder Include="data\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="README.md" />
+    <Content Include="EXPERIMENTS.md" />
+    <Content Include="requirements.txt" />
+    <Content Include="requirements-real.txt" />
+    <Content Include="data\qa_train.jsonl" />
+    <Content Include="data\qa_reworded.jsonl" />
+    <Content Include="data\qa_unseen.jsonl" />
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
+</Project>

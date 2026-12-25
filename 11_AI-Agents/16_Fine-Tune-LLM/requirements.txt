@@ -1,0 +1,4 @@
+# Steps 1-5: the same as project 04 (CPU-only PyTorch is enough; on Windows plain `pip install torch` is the CPU build)
+torch>=2.4
+numpy>=2.0
+pytest>=8.0

@@ -130,3 +130,5 @@ To see the model's choices, run `--show-probs "The boot ROM"`. It prints the pro
 **Security note:** a model only knows its training text. If you train on notes that contain secrets, the model can repeat them; this is called *training-data extraction*. Don't train on keys, passwords or NDA documents.
 
 Next: [05 Build an agent from scratch](../05_Build-Agent-From-Scratch/README.md). An LLM on its own can only write text; an agent lets it act.
+
+Or first **fine-tune this model** into a question-answering assistant: [16 Fine-tune an LLM](../16_Fine-Tune-LLM/README.md) (full fine-tuning, LoRA by hand, forgetting and replay).
