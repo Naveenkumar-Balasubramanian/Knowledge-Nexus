@@ -75,7 +75,7 @@ Details above come from the Magnitude website (December 2026). The site doesn't 
 
 - **Pick one daily newsletter** (TLDR AI or The Rundown AI) so the same stories don't arrive several times.
 - **Most useful TLDR editions for this repo:** **1i InfoSec** (vulnerabilities, attacks), **1g Hardware** (semiconductors, robotics) and **1l IT** (cloud, enterprise security).
-- **Look for security news:** new model releases, agent and MCP tools, AI supply-chain incidents and jailbreak research. These feed the AI-security parts of this repo: [AI agents](README.md), [AI certifications and offensive AI](100_AI-Certifications/README.md), and [15 MCP demo](15_MCP-Demo/README.md).
+- **Look for security news:** new model releases, agent and MCP tools, AI supply-chain incidents and jailbreak research. These feed the AI-security parts of this repo: [AI agents](README.md), [AI certifications and offensive AI](100_AI-Paid-Premium-Certifications/README.md), and [15 MCP demo](15_MCP-Demo/README.md).
 - **Robotics and automotive:** The Rundown Robotics often covers on-device AI models for robots and humanoids. That is close to edge-AI on boards like the [Dragon Q6A](../03_Security-Architecture/Qualcomm-QCS6490/README.md).
 - **Check the source:** newsletters summarise. Before you rely on a claim, open the original paper, vendor post or advisory linked in the issue.
 

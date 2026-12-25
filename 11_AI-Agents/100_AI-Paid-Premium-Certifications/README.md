@@ -1,4 +1,4 @@
-# AI certifications: cost, exam length and study hours
+# 100 AI paid premium certifications: cost, exam length and study hours
 
 > [!WARNING]
 > **Heads-up: how this content was made.** This page was researched and written **with the help of Claude** (Anthropic's AI assistant) in **December 2026**. Prices and exams change often (Microsoft replaced its whole AI line in 2026). **Always confirm on the official page (column "Source") before you pay.** Study hours are rough estimates for someone with your background, not official numbers.
